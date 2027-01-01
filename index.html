@@ -13,7 +13,7 @@
 --sky:light-dark(#f9b99a,#13343d);--teal:light-dark(#0e4b50,#082a2f);--straw:light-dark(#f4d684,#d9b65c);--red:light-dark(#b92b27,#f0786c);--bar:light-dark(#0e6b72,#5fb7b8);--pale:light-dark(#cfe2e0,#27494e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:20px}
+html{scroll-padding-top:60px}@media(max-width:860px){html{scroll-padding-top:48px}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
 .in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
 section{padding-block:clamp(40px,6vw,76px)}
@@ -33,9 +33,13 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 
 <style>
 .hero{background:var(--sky);color:light-dark(#14282b,#f3ece0);overflow:hidden}
-.top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;padding-block:14px}
-.bar{background:var(--sky);color:light-dark(#14282b,#f3ece0)}.top b a{text-decoration:none}.top b{font-size:21px;font-weight:800;letter-spacing:-.01em;margin-right:auto}
-.top nav{display:flex;flex-wrap:wrap;gap:0 20px}.top nav a{padding-block:11px;font-size:16px;font-weight:500;text-decoration:none}.top nav a:hover{text-decoration:underline}
+.bar{position:sticky;top:0;z-index:5;background:var(--sky);color:light-dark(#14282b,#f3ece0);border-bottom:1px solid transparent}.bar.on{border-color:currentColor}
+.top{display:flex;align-items:center;gap:0 20px;min-height:60px}.top b{font-size:21px;font-weight:800;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}.top b a{text-decoration:none}
+.top nav{display:flex;gap:0 20px;overflow-x:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
+.top nav a{flex:none;padding-block:11px 8px;border-bottom:3px solid transparent;font-size:16px;font-weight:500;text-decoration:none;white-space:nowrap}.top nav a:hover{border-color:currentColor}.top nav a[aria-current]{font-weight:700;border-color:currentColor}.top nav a:focus-visible{outline-offset:-3px}
+#up{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 0 0 16px;border:0;border-left:1px solid currentColor;background:none;color:inherit;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}#up:hover{text-decoration:underline}#up svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.bar:not(.on) #up{visibility:hidden}
+@media(max-width:860px){.bar{top:-46px}.top{flex-wrap:wrap;gap:0 14px;min-height:0}.top b{flex:0 0 100%;height:46px;line-height:50px}.top nav{flex:1}.bar:not(.on) #up{display:none}}
 .lead{padding-block:clamp(24px,4vw,52px) 8px;display:grid;gap:20px}
 .lead p{font-size:clamp(18px,2vw,21px);line-height:1.42;max-width:52ch}
 .go{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:light-dark(#14282b,#f4d684);color:light-dark(#fff,#14282b);font-weight:700;border-radius:6px;text-decoration:none}.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}.acts a:not(.go){font-size:17px;font-weight:700;padding-block:10px}.go:hover{text-decoration:underline}
@@ -48,7 +52,7 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 .hs{fill:light-dark(#fff3e6,#b9b6a8)}.hs2{fill:light-dark(#e3cdbd,#8c8d84)}.rf{fill:light-dark(#4d4549,#172b2f)}
 .lb{font:700 21px "Schibsted Grotesk",system-ui,sans-serif;fill:#14282b}.tag{fill:#fff}
 </style>
-<div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><nav aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#people">Who decides</a></nav></div></div>
+<div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><nav aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#people">Who decides</a></nav><button id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 13V1M2 6l5-5 5 5"/></svg>Top</button></div></div>
 <main id="home">
 <header class="hero" id="top">
 <div class="in">
@@ -301,7 +305,15 @@ const S=[
 ['Vernon Grove, Cornerstone and Arbor Green','Township',158,158,'Affordable homes only: 72 at Vernon Grove, 62 at Cornerstone and 24 at Arbor Green.',[['2025','Listed as completed or occupied in the Township’s plan.']],[['Township housing plan',TP]]]]]];
 const sites=t=>{$('st').innerHTML=S.map(([h,d,l])=>{const a=l.filter(x=>!t||x[1]===t);return a.length?`<div class="stg"><h2>${h}</h2>${d?`<p>${d}</p>`:''}${a.map(([n,w,u,f,c,e,k,g,z,q=''])=>`<article class="site"><div><h3>${n}</h3><p class="c">${w}. ${q}${f===u?`${u} affordable homes`:`${u} homes, ${f} affordable`}</p><div class="u${z?' z':''}" role="img" aria-label="${f} of ${u} homes are affordable">${'<i class="a"></i>'.repeat(f)+'<i></i>'.repeat(u-f)}</div><p>${c}</p>${g?'<p style="margin-top:10px"><span class="flag">From news reports, official minutes not reviewed</span></p>':''}</div><div><ol>${e.map(([x,y])=>`<li><time>${x}</time><span>${y}</span></li>`).join('')}</ol><p class="src">Sources: ${k.map(([x,y])=>`<a href="${y}">${x}</a>`).join(', ')}</p></div></article>`).join('')}</div>`:''}).join('');document.querySelectorAll('.flt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t))};
 document.querySelector('.flt').addEventListener('click',e=>{const b=e.target.closest('button');if(b)sites(b.dataset.t)});sites('');
-const route=()=>{const h=location.hash.slice(1),v=h==='homes';$('homes').hidden=!v;$('home').hidden=v;if(v)scrollTo(0,0);else if(h&&$(h))$(h).scrollIntoView()};addEventListener('hashchange',route);
+const route=()=>{const h=location.hash.slice(1),v=h==='homes';$('homes').hidden=!v;$('home').hidden=v;if(v)scrollTo(0,0);else if(h&&$(h))$(h).scrollIntoView()};addEventListener('hashchange',()=>{route();spy()});
+const bar=document.querySelector('.bar'),nav=bar.querySelector('nav'),links=[...nav.children];let cur;
+const spy=()=>{bar.classList.toggle('on',scrollY>60);
+const line=bar.getBoundingClientRect().bottom+120,end=innerHeight+scrollY>=document.documentElement.scrollHeight-4;
+let k='';if(!$('homes').hidden)k='homes';else if(end&&scrollY>60)k='people';else for(const i of['vote','news','taxes','housing','dates','people'])if($(i).getBoundingClientRect().top<=line)k=i==='housing'?'homes':i;
+if(scrollY<60&&k!=='homes')k='';if(k===cur)return;cur=k;
+for(const a of links){const y=a.hash==='#'+k;y?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(y)nav.scrollLeft=a.offsetLeft-nav.offsetLeft-(nav.clientWidth-a.offsetWidth)/2}if(!k)nav.scrollLeft=0};
+addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);
+$('up').addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
 const now=new Date(),day=new Date(now.getFullYear(),now.getMonth(),now.getDate()),W=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],M=['Jan.','Feb.','Mar.'];
 const D=[[0,4,'Borough Council reorganization','7:30 p.m., Borough Hall, 54 Fairmount Avenue'],[0,5,'Township Committee reorganization','7:30 p.m., Municipal Building, 58 Meyersville Road'],[0,5,'Borough pay petition deadline','Last day for voters to sign'],[0,6,'Borough Planning Board','7:30 p.m.'],[0,10,'Township revaluation list due','Goes to the county tax board'],[0,20,'Sample ballots mailed by this date','For the school bond vote'],[0,25,'Borough Council meeting','7:30 p.m.'],[0,26,'School bond vote','7 a.m. to 8 p.m., both towns',1],[1,1,'Borough property tax due','First quarter. In the Township, check your bill for the date.'],[1,8,'Borough Council meeting','7:30 p.m.'],[1,9,'Township watershed comments due','Email the public works department'],[1,22,'Borough Council meeting','7:30 p.m.'],[2,8,'Borough Council meeting','7:30 p.m.']].filter(d=>new Date(2027,d[0],d[1])>=day).slice(0,12);
 $('dl').innerHTML=D.map(([m,d,a,b,k])=>`<li class="${k?'k':''}"><time datetime="2027-0${m+1}-${String(d).padStart(2,'0')}">${M[m]} ${d}<small>${W[new Date(2027,m,d).getDay()]}</small></time><div><h3>${a}</h3><p>${b}</p></div></li>`).join('')||'<li><p>No dates listed after March 8, 2027.</p></li>';
@@ -332,7 +344,7 @@ for(const i of['val-2026','val-2027'])$(i).addEventListener('blur',e=>{const n=n
 $('rs').addEventListener('click',()=>{tf.reset();calc()});calc();
 const left=Math.round((new Date(2027,0,26)-day)/864e5);
 if(left>0){$('cd').textContent=left+(left===1?' day':' days');$('cdt').textContent='to go. Tuesday, January 26, 7 a.m. to 8 p.m.'}else if(left===0){$('cd').textContent='Today';$('cdt').textContent='Polls are open 7 a.m. to 8 p.m.'}else{$('ap').hidden=true;$('cdt').textContent='Voting has ended. Check the county for results.';$('hh').textContent='Every home in Chatham Township is getting a new tax value';$('hp').textContent='The estimated tax rate falls from 2.173 to about 1.259 in 2027. That doesn’t mean your bill will fall. It depends on how much your own value rose.';$('hg').textContent='Estimate your tax bill';$('hg').href='#taxes';$('ha').textContent='School vote details';$('ha').href='#vote'}
-route();
+route();spy();
 }</script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
