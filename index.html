@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shape Chatham</title>
+<meta name="claude:search" content="A local civic homepage for Chatham Borough and Chatham Township, New Jersey. It leads with the January 26 school bond vote and has a calculator that estimates a 2027 property tax bill for either town. It also has a local news section and covers the Township revaluation, tax rates, every planned housing site on its own view, meeting dates and who sits on each governing body. It opens with an illustrated winter valley with a train crossing a river, above charts and linked sources. Also a town dashboard, voter guide or local news page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0b1f24);--ink:light-dark(#14282b,#eaf1ee);--soft:light-dark(#4b5f61,#a9bcb9);--line:light-dark(#c9d3d1,#2b464b);
+--sky:light-dark(#f9b99a,#13343d);--teal:light-dark(#0e4b50,#082a2f);--straw:light-dark(#f4d684,#d9b65c);--red:light-dark(#b92b27,#f0786c);--bar:light-dark(#0e6b72,#5fb7b8);--pale:light-dark(#cfe2e0,#27494e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
+section{padding-block:clamp(40px,6vw,76px)}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}ul,ol{padding:0;list-style:none}
+h1{font-size:clamp(34px,5.4vw,58px);line-height:1.03;font-weight:800;letter-spacing:-.022em;max-width:17ch;text-wrap:balance}
+h2{font-size:clamp(28px,3.8vw,42px);line-height:1.07;font-weight:800;letter-spacing:-.018em;max-width:22ch;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;font-weight:700}
+p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.src{font-size:14px;color:var(--soft);margin-top:18px}
+.flag{display:inline-block;font-size:13px;font-weight:500;line-height:1.3;border:1px dashed currentColor;border-radius:4px;padding:2px 7px}
+.b{height:22px;background:var(--bar);border-radius:0 4px 4px 0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sky);color:light-dark(#14282b,#f3ece0);overflow:hidden}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;padding-block:14px}
+.bar{background:var(--sky);color:light-dark(#14282b,#f3ece0)}.top b a{text-decoration:none}.top b{font-size:21px;font-weight:800;letter-spacing:-.01em;margin-right:auto}
+.top nav{display:flex;flex-wrap:wrap;gap:0 20px}.top nav a{padding-block:11px;font-size:16px;font-weight:500;text-decoration:none}.top nav a:hover{text-decoration:underline}
+.lead{padding-block:clamp(24px,4vw,52px) 8px;display:grid;gap:20px}
+.lead p{font-size:clamp(18px,2vw,21px);line-height:1.42;max-width:52ch}
+.go{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:light-dark(#14282b,#f4d684);color:light-dark(#fff,#14282b);font-weight:700;border-radius:6px;text-decoration:none}.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}.acts a:not(.go){font-size:17px;font-weight:700;padding-block:10px}.go:hover{text-decoration:underline}
+.hero svg{display:block;width:100%;height:clamp(250px,33vw,430px)}
+.r1{fill:light-dark(#efa08a,#1a434c)}.r2{fill:light-dark(#c97f78,#1f4f55)}.r3{fill:light-dark(#8d6468,#1b454a)}
+.water{fill:light-dark(#2f7d86,#0c2a33)}.wl{stroke:light-dark(#8fc3c4,#3b6d75);stroke-width:3;fill:none;stroke-linecap:round}
+.marsh{fill:light-dark(#e6bd62,#8b7339)}.marsh2{fill:light-dark(#cf9d45,#6c5a2d)}.reed{stroke:light-dark(#8a5f22,#c6a75b);stroke-width:3;fill:none;stroke-linecap:round}.rt{fill:light-dark(#6b4218,#3f3016)}
+.stone{fill:light-dark(#b7a79f,#5d6a6a)}.stone2{fill:light-dark(#93827c,#465353)}.bank{fill:light-dark(#6f5a50,#25393a)}
+.bk1{fill:light-dark(#a63a2e,#6d2c28)}.bk2{fill:light-dark(#c4553f,#833a30)}.bk3{fill:light-dark(#e9d9c4,#8f8878)}.win{fill:light-dark(#fff0cf,#ffd980)}.tr{fill:light-dark(#4a2f2b,#1f2524)}
+.hs{fill:light-dark(#fff3e6,#b9b6a8)}.hs2{fill:light-dark(#e3cdbd,#8c8d84)}.rf{fill:light-dark(#4d4549,#172b2f)}
+.lb{font:700 21px "Schibsted Grotesk",system-ui,sans-serif;fill:#14282b}.tag{fill:#fff}
+</style>
+<div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><nav aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#people">Who decides</a></nav></div></div>
+<main id="home">
+<header class="hero" id="top">
+<div class="in">
+<div class="lead">
+<h1 id="hh">Chatham votes January 26 on $54.2 million for schools</h1>
+<p id="hp">Voters in both towns will decide three questions on school repairs, new turf and a field house. The district estimates $37 a month for a Borough home assessed at $1 million, and $47 for a Township one.</p>
+<p class="acts"><a class="go" id="hg" href="#vote">See the three questions</a><a id="ha" href="#taxes">Estimate your tax bill</a></p>
+</div>
+</div>
+<svg viewBox="0 0 1440 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of a winter valley: marsh, hillside houses and a brick school on the left, a train crossing a stone bridge over the Passaic River, and brick shops on the right.">
+<defs>
+<g id="h"><path class="hs" d="M0 0V-34L26-58 52-34V0Z"/><path class="hs2" d="M52 0V-34H96V0Z"/><path class="rf" d="M-6-31 26-62 70-62 102-31 52-31 26-55 2-31Z"/><path class="win" d="M18-28h16v18H18ZM64-24h16v14H64Z"/></g>
+<g id="rd"><path class="reed" d="M0 0C2-30-2-52 4-84M14 0C14-24 18-40 26-66M-12 0C-12-22-16-38-22-58"/><path class="rt" d="M1-104q7-4 7 0v20q-4 5-8 0ZM23-85q7-4 7 0v18q-4 5-8 0ZM-26-77q7-4 7 0v18q-4 5-8 0Z"/></g>
+<g id="t"><path d="M-3 0-2-40-16-62M-2-36 12-66M-2-44-1-82M-9-52-22-54M6-52 20-58" style="stroke:light-dark(#5b3b3b,#0f2c31);stroke-width:4;fill:none;stroke-linecap:round"/></g>
+</defs>
+<circle cx="1010" cy="96" r="52" style="fill:light-dark(#fff1cf,#f4e6bd)"/>
+<path class="r1" d="M0 190C160 120 300 150 450 118S760 150 900 126s330-30 540 34V430H0Z"/>
+<path class="r2" d="M0 224C140 160 300 176 430 208s230 40 360 24 380-60 650-6V430H0Z"/>
+<path class="r3" d="M0 262C160 196 330 222 470 262s150 30 240 30H0Z"/>
+<use href="#t" x="96" y="240"/><use href="#t" x="276" y="238"/><use href="#t" x="470" y="268"/><use href="#t" x="1390" y="236"/>
+<use href="#h" x="128" y="254"/><g transform="translate(296 254)"><path class="bk1" d="M0 0V-44H132V0Z"/><path class="bk2" d="M44 0V-50L66-70 88-50V0Z"/><path class="tr" d="M-5-50H44V-43H-5ZM88-50H137V-43H88ZM38-49 66-76 94-49 88-45 66-66 44-45Z"/><path class="win" d="M8-34h12v18H8ZM26-34h12v18H26ZM94-34h12v18H94ZM112-34h12v18H112ZM60-46h12v12H60Z"/><path class="tr" d="M57 0V-24H75V0Z"/><path d="M66-74V-112" style="stroke:#4a2f2b;stroke-width:3"/><path d="M67-111H92L86-103 92-95H67Z" style="fill:var(--red)"/></g><use href="#h" x="18" y="280"/>
+<!-- river -->
+<path class="bank" d="M0 286C220 268 400 282 560 292H1440V430H0Z"/>
+<path class="water" d="M640 292H842C850 330 930 372 1010 430H470C560 380 632 340 640 292Z"/>
+<path class="wl" d="M690 366h70M560 402h60M862 404h66M742 342h46"/>
+<!-- bridge -->
+<path class="stone" d="M520 236H980V330H930C930 282 862 282 862 330H806C806 270 676 270 676 330H620C620 282 560 282 560 330H520Z"/>
+<path class="stone2" d="M508 226H992V240H508Z"/><path class="stone2" d="M676 330C676 270 806 270 806 330H796C796 282 686 282 686 330Z"/>
+<!-- train -->
+<g><path d="M560 222V178q0-8 8-8H712V222ZM718 222V170H862V222ZM868 222V170H992q22 2 30 30l4 22Z" style="fill:light-dark(#e8ecec,#9fb0b1)"/>
+<path d="M560 206H1023l2 8H560Z" style="fill:var(--red)"/>
+<path class="tr" d="M574 180h124v18H574ZM732 180h116v18H732ZM882 180h92v18H882ZM984 180h8q10 3 15 18h-23Z"/>
+<path d="M606 180v18M640 180v18M672 180v18M762 180v18M792 180v18M820 180v18M912 180v18M944 180v18" style="stroke:light-dark(#e8ecec,#9fb0b1);stroke-width:5"/>
+<path class="tr" d="M580 222h34v6h-34ZM662 222h34v6h-34ZM738 222h34v6h-34ZM812 222h34v6h-34ZM888 222h34v6h-34ZM968 222h34v6h-34Z"/></g>
+<!-- shops -->
+<path class="bank" d="M990 236H1440V430H1060Z"/>
+<path class="bk2" d="M1060 336V196H1152V336Z"/><path class="bk3" d="M1152 336V216H1232V336Z"/><path class="bk1" d="M1232 336V182H1336V336Z"/><path class="bk2" d="M1336 336V204H1440V336Z"/>
+<path class="tr" d="M1054 190H1158V200H1054ZM1148 210H1236V220H1148ZM1226 174H1342V186H1226ZM1332 198H1440V208H1332Z"/>
+<path class="win" d="M1074 216h18v28h-18ZM1102 216h18v28h-18ZM1126 216h14v28h-14ZM1166 234h18v24h-18ZM1200 234h18v24h-18ZM1248 204h18v34h-18ZM1276 204h18v34h-18ZM1304 204h18v34h-18ZM1352 222h18v28h-18ZM1382 222h18v28h-18ZM1412 222h18v28h-18ZM1070 288h48v48h-48ZM1162 292h40v44h-40ZM1244 284h54v52h-54ZM1346 288h60v48h-60Z"/>
+<path class="tr" d="M1124 290h18v46h-18ZM1208 294h16v42h-16ZM1306 288h20v48h-20ZM1414 292h18v44h-18Z"/>
+<path d="M1062 268H1150L1156 290H1056ZM1338 268H1440V290H1332Z" style="fill:var(--teal)"/><path d="M1234 264H1334L1340 286H1228ZM1154 274H1230L1234 292H1150Z" style="fill:var(--straw)"/>
+<path style="fill:light-dark(#d9c7b8,#3a4b4b)" d="M1010 336H1440V356H1030Z"/>
+<!-- marsh -->
+<path class="marsh2" d="M0 318C150 298 330 312 470 334s90 40 40 96H0Z"/><path class="marsh" d="M0 350C160 330 300 346 420 372s50 40 20 58H0Z"/>
+<use href="#rd" x="52" y="424"/><use href="#rd" x="112" y="404"/><use href="#rd" x="470" y="424"/><use href="#rd" x="404" y="412"/><use href="#rd" x="190" y="428"/>
+<path d="M286 418v-44M298 418v-44" style="stroke:#14282b;stroke-width:3"/><path d="M268 380c2-26 26-32 44-26 8-16-2-30 6-44 6-9 18-8 20 0l26 7-27 3c-7 10 2 28-6 44-8 18-32 24-63 16Z" style="fill:light-dark(#5f7f8c,#8fb0ba)"/>
+<!-- labels -->
+<g><rect class="tag" x="652" y="384" width="178" height="32" rx="4"/><text class="lb" x="741" y="407" text-anchor="middle">Passaic River</text></g>
+<g><rect class="tag" x="110" y="298" width="164" height="32" rx="4"/><text class="lb" x="192" y="321" text-anchor="middle">Great Swamp</text></g>
+<g><rect class="tag" x="1076" y="372" width="148" height="32" rx="4"/><text class="lb" x="1150" y="395" text-anchor="middle">Main Street</text></g>
+</svg>
+</header>
+
+<style>
+#vote{background:var(--teal);color:#fff}#vote .src{color:#c4d9d6}#vote :focus-visible{outline-color:#f4d684}
+.when{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:18px;font-size:19px}.when strong{font-size:clamp(44px,7vw,76px);line-height:1;font-weight:800;color:#f4d684;letter-spacing:-.02em}
+.q{display:grid;gap:26px;margin-top:36px}.q li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr);gap:6px 36px;align-items:center}
+.q p{font-size:16px;color:#dbe8e6}.q .b{background:#f4d684;height:28px}.qb{display:grid;grid-template-columns:minmax(0,1fr) 84px;gap:12px;align-items:center}.qb b{font-size:20px}
+.cost{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px 40px;margin-top:40px;padding-top:26px;border-top:1px solid #4d7d80}
+.cost strong{display:block;font-size:36px;line-height:1.1;font-weight:800}
+details{margin-top:26px;border-top:1px solid #4d7d80;border-bottom:1px solid #4d7d80}summary{cursor:pointer;padding:13px 0;font-weight:700;min-height:44px}
+.pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 40px;padding-bottom:22px}.pl li{padding:5px 0;font-size:16px}
+@media(max-width:640px){.q li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="vote"><div class="in">
+<h2>Three questions on the school ballot</h2>
+<p class="when"><strong id="cd">Jan. 26</strong><span id="cdt">Tuesday, polls open 7 a.m. to 8 p.m.</span></p>
+<p id="ap" style="margin-top:14px">The district’s <a href="https://www.chatham-nj.org/page/referendum/">referendum page</a> still says “Pending NJ DOE Approval,” meaning the state Department of Education. It also says the vote is scheduled for January 26, and the county has posted its official notice. We couldn’t confirm whether the approval has come through.</p>
+<ol class="q" id="q"></ol>
+<div class="cost">
+<div><strong>$37.38 a month</strong>Borough home assessed at $1 million</div>
+<div><strong>$46.51 a month</strong>Township home assessed at $1 million</div>
+<div><p>These are the school district’s estimates for the bond plan. By our calculation, the Township figure uses 2026 assessments. With the new ones, it comes to about $27 a month for each $1 million. The district expects state aid to cover about a fifth of the cost.</p></div>
+</div>
+<details><summary>Where to vote on January 26</summary><div class="pl">
+<div><h3>Chatham Borough</h3><ul><li>Districts 1 and 2: Chatham Borough Fire Department</li><li>Districts 3, 4, 6 and 8: ECLC</li><li>Districts 5, 7 and 9: Washington Avenue School</li></ul></div>
+<div><h3>Chatham Township</h3><ul><li>District 1: Green Village Fire Department</li><li>Districts 2 to 5: Corpus Christi</li><li>District 6: Chatham Senior Center</li><li>Districts 7 to 9: Township Municipal Building</li><li>District 10: Briarwood Coachlight Clubhouse</li></ul></div>
+</div></details>
+<p class="src">Sources: <a href="https://www.morriscountynj.gov/Home/Tabs/Public-Legal-Notices/Public-Legal-Notices/PUBLIC-NOTICE-TO-VOTERS-IN-THE-SCHOOL-DISTRICT-OF-THE-CHATHAMS-Chatham-Borough-Chatham-Township">Morris County election notice</a>, <a href="https://www.chatham-nj.org/page/referendum/">school district referendum page</a>. Questions about voting: Morris County Board of Elections, 973-285-6715. Checked January 1, 2027.</p>
+</div></section>
+<style>
+#news{background:var(--sky);color:light-dark(#14282b,#f3ece0)}#news .src{color:inherit;opacity:.86}
+.top1{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px clamp(32px,5vw,72px);align-items:end;margin-top:28px;padding-bottom:36px}
+.top1 h3{font-size:clamp(24px,2.8vw,32px);line-height:1.12;font-weight:800;letter-spacing:-.012em;text-wrap:balance}.top1 p{margin-top:12px}.top1 a{font-weight:700}
+.sg{display:grid;gap:14px}.sg div{font-size:16px}.sg b{display:block;font-size:30px;line-height:1.1;font-weight:800}.sg i{display:block;height:24px;margin-top:6px;border-radius:0 4px 4px 0;background:light-dark(#14282b,#f4d684)}
+.ns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 clamp(28px,4vw,56px)}
+.ns li{border-top:2px solid currentColor;padding:14px 0 26px}.ns a{display:block;font-size:19px;line-height:1.25;font-weight:700;text-decoration:none;padding-block:4px}.ns a:hover{text-decoration:underline}.ns p{font-size:16px;margin-top:4px}.ns small{display:block;font-size:14px;margin-top:8px}
+</style>
+<section id="news"><div class="in">
+<h2>Local news</h2>
+<div class="top1"><div><h3>Over 600 Borough voters sign petition on pay for the mayor and council</h3>
+<p>Former mayor Thaddeus Kobylarz and other residents delivered it on December 31. If enough signatures are verified, the pay would wait for a public vote, likely in November 2027.</p>
+<p>The council approved the option of paying $0 to $3,000 a year on December 14. The Borough says 20 of 25 nearby towns it surveyed offer, allow or have proposed pay. Supporters of the petition say voters should decide.</p>
+<p><a href="https://www.tapinto.net/towns/chatham/sections/government/articles/600-plus-chatham-borough-voters-sign-petition-challenging-whether-mayor-and-council-members-should-have-salaried-positions">Petition story at TAPinto</a><br><a href="https://patch.com/new-jersey/chatham/chatham-borough-approves-pay-mayor-council">Council vote at Patch</a></p></div>
+<div class="sg"><div><b>600+</b>signatures, according to the organizers<i style="width:100%"></i></div><div><b>368</b>valid signatures needed, or 5% of Borough voters<i style="width:61%"></i></div></div></div>
+<ul class="ns" id="nw"></ul>
+<p class="src" style="margin-top:0">Summaries are ours. Links go to the original stories. News checked January 1, 2027.</p>
+</div></section>
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:32px clamp(32px,5vw,72px);align-items:start}
+.stackd>*+*{margin-top:16px}
+.tool{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));margin-top:32px;border:2px solid var(--ink);border-radius:8px;overflow:hidden}
+.tool>*{padding:clamp(20px,3vw,34px)}.tin{background:light-dark(#f4d684,#4d431f);display:grid;gap:22px;align-content:start}
+fieldset{border:0;padding:0;margin:0}legend,.fl{font-weight:700;padding:0;display:block;margin-bottom:7px}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink);border-radius:6px;overflow:hidden}.seg label{position:relative;display:grid;place-items:center;min-height:46px;font-weight:700;cursor:pointer}
+.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}.seg label:has(:checked){background:var(--ink);color:var(--bg)}.seg label:has(:focus-visible){outline:3px solid var(--red);outline-offset:-5px}
+.mon{display:flex;align-items:center;background:var(--bg);border:2px solid var(--ink);border-radius:6px;padding-left:13px;font-size:20px;font-weight:700}.mon:focus-within{outline:3px solid var(--red);outline-offset:2px}
+.mon input{flex:1;width:100%;border:0;background:none;color:inherit;font:inherit;min-height:48px;padding:0 10px 0 4px;outline:0}
+.hint{font-size:15px;margin-top:6px}.sl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;font-size:16px}.sl+.sl{margin-top:10px}.sl output{font-weight:700}.sl input{grid-column:1/-1;width:100%;height:36px;margin:0;accent-color:light-dark(#14282b,#f4d684);cursor:pointer}
+.ck{display:grid;grid-template-columns:24px 1fr;gap:12px;font-size:16px;cursor:pointer;padding-block:4px}.ck input{width:24px;height:24px;margin:0;accent-color:light-dark(#14282b,#f4d684)}
+.rs{font:700 16px "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:6px;background:none;color:inherit;cursor:pointer;justify-self:start}
+.out{display:grid;gap:22px;align-content:start}.out .n{font-size:clamp(44px,6.4vw,64px);line-height:1;font-weight:800;letter-spacing:-.025em;margin-top:6px}.out .v{font-size:20px;line-height:1.35;font-weight:700}
+.cmp{display:grid;gap:10px}.cmp div{display:grid;grid-template-columns:48px minmax(0,1fr) 78px;gap:10px;align-items:center;font-size:16px}.cmp b,.pt b{text-align:right;font-variant-numeric:tabular-nums}.cmp .y{background:var(--pale)}.cmp i{display:block;height:26px;border-radius:0 4px 4px 0;background:var(--bar)}
+.pt{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}.pt th{font-weight:500;color:var(--soft);font-size:15px;text-align:right;padding-bottom:6px}.pt td{border-top:1px solid var(--line);padding:9px 0;text-align:right}.pt td:first-child,.pt th:first-child{text-align:left}.pt td:last-child{font-weight:700}.pt td+td,.pt th+th{padding-left:12px}@media(max-width:420px){.pt{font-size:15px}}
+[hidden]{display:none!important}
+</style>
+<section id="taxes"><div class="in">
+<h2>Estimate your 2027 tax bill</h2>
+<p style="margin-top:14px">Choose your town and enter your home’s assessed value. Then test what happens if local taxes go up or down.</p>
+<form class="tool" id="tf">
+<div class="tin">
+<fieldset><legend>Your town</legend><div class="seg"><label><input type="radio" name="town" id="town-borough" value="b">Borough</label><label><input type="radio" name="town" id="town-township" value="t" checked>Township</label></div></fieldset>
+<div><label class="fl" for="val-2026">2026 assessed value</label><div class="mon">$<input id="val-2026" inputmode="numeric" autocomplete="off" value="800,000"></div><p class="hint">It’s on your tax bill. Don’t use the market price.</p></div>
+<div id="nw27"><label class="fl" for="val-2027">New 2027 assessed value</label><div class="mon">$<input id="val-2027" inputmode="numeric" autocomplete="off" value="1,300,000"></div><p class="hint">It’s in the revaluation letter mailed in November.</p></div>
+<fieldset><legend>What if these taxes change in 2027?</legend>
+<div class="sl"><label for="chg-school" id="ls">Schools</label><output id="os" for="chg-school">0%</output><input type="range" id="chg-school" min="-5" max="10" step="0.5" value="0"></div>
+<div class="sl"><label for="chg-town" id="lt">Township government</label><output id="ot" for="chg-town">0%</output><input type="range" id="chg-town" min="-5" max="15" step="0.5" value="0"></div>
+<div class="sl" id="cw"><label for="chg-county">County</label><output id="oc" for="chg-county">0%</output><input type="range" id="chg-county" min="-5" max="10" step="0.5" value="0"></div></fieldset>
+<label class="ck"><input type="checkbox" id="add-bond"><span>Add the district’s cost estimate for the January 26 school bond</span></label>
+<button class="rs" type="button" id="rs">Reset</button>
+</div>
+<div class="out" aria-live="polite"><div><p id="t1">Estimated 2027 bill</p><p class="n" id="n1"></p></div><p class="v" id="v1"></p><div class="cmp" id="cm"></div><table class="pt"><thead><tr><th scope="col">Where it goes</th><th scope="col">2026</th><th scope="col">2027</th></tr></thead><tbody id="pt"></tbody></table><p class="hint" id="nt" style="margin:0;color:var(--soft)"></p></div>
+</form>
+<p class="src">This is an estimate, not a bill. It starts with $800,000 and $1.3 million as examples and leaves out exemptions, deductions and credits. What you type isn’t sent to us.</p>
+<div class="two" style="margin-top:clamp(36px,5vw,60px)">
+<div class="stackd"><h3>Why a lower Township rate may not mean a lower bill</h3>
+<p>The Township last reset its assessments in 2004, according to <a href="https://gerriperezhomes.com/blog/what-chatham-townships-revaluation-shows-about-which-homes-gained-most-since-2004">a local real estate blog</a>. Values are now moving up to market level, and the total is expected to grow 73%, from $3.51 billion to $6.06 billion. The estimated rate falls from 2.173 to about 1.259.</p>
+<p>If your assessment rose by less than 73%, your bill would likely fall. If it rose by more, your bill would likely go up. This assumes the total tax collected stays the same.</p></div>
+<div class="stackd"><h3>What we don’t know yet</h3>
+<p>The final 2027 rates aren’t set, and we found no official date for them. We found no reset planned for Borough assessments, so the tool keeps them the same.</p>
+<p>The revaluation consultant reportedly told the Township Committee that about 51% of properties would see a lower bill and 49% a higher one. <span class="flag">Reported, not yet confirmed</span></p></div></div>
+<p class="src">Sources: <a href="https://www.morriscountynj.gov/Departments/Board-of-Taxation">county tax rates</a>, <a href="https://chathamborough.org/departments/tax">Borough tax office</a>, <a href="https://chathamtownship.org/departments/tax-assessor/">Township assessor</a>, <a href="https://chathamtownship.org/legal-notices/introduction-of-2026-municipal-budget/">Township budget notice</a>, <a href="https://gerriperezhomes.com/blog/what-chatham-townships-revaluation-shows-about-which-homes-gained-most-since-2004">summary of the impact study</a> on a local real estate blog. We worked out the Township’s split from its March 2026 budget, so it may differ slightly from your bill.</p>
+</div></section>
+
+
+<style>
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:44px clamp(32px,5vw,64px);margin-top:36px}
+.figs>div{border-top:3px solid var(--ink);padding-top:16px}.figs p{font-size:16px;margin-top:10px}
+.pair{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:12px}.pair div{font-size:15px;color:var(--soft)}.pair strong,.big{display:block;font-size:36px;line-height:1.1;font-weight:800;color:var(--ink);letter-spacing:-.02em}.big{margin-top:12px}
+.sp{display:grid;gap:12px;margin-top:16px}.sp li{display:grid;grid-template-columns:92px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:16px}.sp b{text-align:right}
+</style>
+<section style="padding-bottom:clamp(20px,3vw,36px)"><div class="in">
+<h2>What the numbers say about your taxes</h2>
+<div class="figs">
+<div><h3>The two towns tax homes almost equally</h3><div class="pair"><div><strong>$14,600</strong>Borough</div><div><strong>$14,400</strong>Township</div></div><p>Estimated 2026 tax on a home worth $1 million on the market. The Township’s rate looks higher only because its assessments were older.</p></div>
+<div><h3>Most of a Borough tax dollar goes to schools</h3><ul class="sp" id="sp"></ul><p>Share of the 2026 Borough rate of 1.744.</p></div>
+<div><h3>The Township planned to raise 11% more in local tax</h3><strong class="big">$13.2 million</strong><p>Up from $11.9 million in 2025. Total spending grew about 1%, but the budget counted on $1.25 million less from other revenue.</p><p><span class="flag">Budget as introduced in March 2026</span></p></div>
+</div>
+<p class="src">Sources: <a href="https://www.morriscountynj.gov/Departments/Board-of-Taxation">county tax rates</a>, <a href="https://www.nj.gov/treasury/taxation/pdf/lpt/chap123/2026CH123.pdf">state assessment ratios</a>, <a href="https://chathamborough.org/departments/tax">Borough tax office</a>, <a href="https://chathamtownship.org/legal-notices/introduction-of-2026-municipal-budget/">Township budget notice</a>. Market-value figures are our estimates.</p>
+</div></section>
+
+<style>
+.hs3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:30px clamp(28px,4vw,56px);margin:30px 0 30px}.hs3 div{border-top:3px solid var(--ink);padding-top:14px}.hs3 strong{display:block;font-size:clamp(44px,6vw,64px);line-height:1;font-weight:800;letter-spacing:-.025em}.hs3 h3{margin-top:8px}.hs3 p{font-size:16px;margin-top:6px}
+.go2{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:light-dark(#14282b,#f4d684);color:light-dark(#fff,#14282b);font-weight:700;border-radius:6px;text-decoration:none}.go2:hover{text-decoration:underline}
+</style>
+<section id="housing"><div class="in">
+<h2>New homes, from approved to only allowed</h2>
+<div class="hs3"><div><strong>129</strong><h3>approved in 2026</h3><p>Two Borough projects, on River Road and South Passaic Avenue. 19 of the homes are affordable.</p></div>
+<div><strong>15</strong><h3>started, then stopped</h3><p>All affordable, at Post Office Plaza in the Borough. Work had stopped by June 2026.</p></div>
+<div><strong>383</strong><h3>allowed by new zoning</h3><p>An estimate for two business areas, one in each town. No one has to build there.</p></div></div>
+<a class="go2" href="#homes">See every site</a>
+</div></section>
+
+<style>
+.st{background:light-dark(#f4d684,#4d431f)}.st .src{color:light-dark(#4f4520,#dccf9f)}
+.st li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid light-dark(#cfae52,#7a6b35)}.st ul{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:0 clamp(32px,5vw,72px)}
+.st time{font-weight:800;line-height:1.3}.st time small{display:block;font-weight:500;font-size:14px}.st li p{font-size:16px}.st a{font-weight:700}
+.st .k time{color:light-dark(#9c1f1c,#ffb0a5)}
+</style>
+<section class="st" id="dates"><div class="in"><h2>Coming up</h2><ul id="dl"></ul><p class="src">Dates can change. Check the <a href="https://chathamborough.org/government/mayor">Borough</a> or <a href="https://chathamtownship.org/">Township</a> website before you go.</p></div></section>
+
+<style>
+.gv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px clamp(28px,4vw,56px);margin-top:32px}
+.gv li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:16px}.gv ul{margin-top:12px}.gv li span{color:var(--soft);text-align:right}
+footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-size:16px;margin-top:12px}footer b{font-size:21px;font-weight:800}footer a:focus-visible{outline-color:#f4d684}
+</style>
+<section id="people"><div class="in">
+<h2>Who decides</h2>
+<div class="gv" id="gv"></div>
+<p class="src">Year each term ends. New terms reflect the November 2026 election. Sources: <a href="https://www.morriscountyclerk.org/files/sharedassets/clerk/v/15/elections/2026-municipal-elected-officials-080726.pdf">county list of officials</a>, <a href="https://www.morriscountyclerk.org/files/sharedassets/clerk/v/7/elections/past-results/2026-general-summary-report-official.pdf">official election results</a>, <a href="https://www.chatham-nj.org/page/board-of-education-members">school district board list</a>.</p>
+</div></section>
+</main>
+<main id="homes" hidden>
+<style>
+.hh{background:var(--sky);color:light-dark(#14282b,#f3ece0);padding-block:clamp(24px,4vw,48px) clamp(36px,5vw,64px)}.hh h1{max-width:20ch}.hh p{font-size:clamp(18px,2vw,21px);line-height:1.42;margin-top:18px;max-width:58ch}
+.flt{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}.flt button{font:700 16px "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:6px;background:none;color:inherit;cursor:pointer}.flt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.kk{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:16px;margin-bottom:34px}.kk span{display:flex;align-items:center;gap:8px}
+.u{display:flex;flex-wrap:wrap;gap:3px;margin:16px 0 18px;max-width:640px}.u i,.kk i{display:block;width:13px;height:14px;background:var(--bar);clip-path:polygon(50% 0,100% 36%,100% 100%,0 100%,0 36%)}.u i.a,.kk i.a{background:var(--red)}.u.z i{opacity:.34}.kk i.z{opacity:.34}
+.stg{padding-top:clamp(20px,3vw,32px);margin-top:clamp(28px,4vw,48px);border-top:3px solid var(--ink)}.stg:first-of-type{margin-top:0}.stg>h2+p{margin-top:10px}
+.site{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:6px clamp(28px,5vw,64px);padding-block:26px;border-bottom:1px solid var(--line)}.site:last-child{border-bottom:0}.site h3{font-size:23px}.site .c{font-size:17px;margin-top:3px}.site ol{display:grid;gap:10px}.site ol li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;font-size:16px}.site time{font-weight:700}.site .src{margin-top:12px}
+.court{background:var(--teal);color:#fff}.court .src{color:#c4d9d6}.court ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px 32px;margin-top:30px}.court li{border-top:3px solid #f4d684;padding-top:12px;font-size:16px}.court time{display:block;font-weight:800;font-size:20px;margin-bottom:4px}.court h2+p{margin-top:14px}.court :focus-visible{outline-color:#f4d684}
+@media(max-width:760px){.site{grid-template-columns:minmax(0,1fr)}}@media(max-width:420px){.site ol li{grid-template-columns:84px minmax(0,1fr)}}
+</style>
+<header class="hh"><div class="in"><h1>129 homes approved in the Borough in 2026, 19 of them affordable</h1>
+<p>This page tracks every housing site we could find in both towns: what’s approved, what has stalled and what zoning only allows.</p></div></header>
+<section><div class="in">
+<div class="flt" role="group" aria-label="Filter by town"><button type="button" data-t="" aria-pressed="true">Both towns</button><button type="button" data-t="Borough" aria-pressed="false">Borough</button><button type="button" data-t="Township" aria-pressed="false">Township</button></div>
+<div class="kk"><span><i class="a"></i>Affordable home</span><span><i></i>Other home</span><span><i class="z"></i>Faded: allowed, not planned</span></div>
+<div id="st"></div></div></section>
+<section class="court"><div class="in"><h2>River Road is still in court</h2>
+<p>The state requires towns to make room for affordable homes. A judge oversees how the Borough meets that duty, and the dispute is over whether River Road zoning allows enough homes for anyone to build.</p>
+<ol><li><time>June 22, 2026</time>The council reportedly voted 5 to 1 against a larger River Road plan. The mayor said a new building proposal had changed the picture.</li><li><time>August 4 and 5</time>Two developers objected. They want zoning closer to the plan the council turned down.</li><li><time>August 28</time>Fair Share Housing Center, a housing advocacy group, also objected and asked the judge to hold a conference.</li><li><time>December 14</time>The council’s closed-session agenda still listed pending affordable housing litigation. We found no ruling.</li></ol>
+<p class="src">Sources: <a href="https://chathamchoice.org/wp-content/uploads/2026/06/Fair-Share-objects.-8-28-26.pdf">Fair Share court filing</a> and <a href="https://chathamchoice.org/wp-content/uploads/2026/06/AJDM-objection.pdf">developer’s filing</a>, both posted by a residents’ group, <a href="https://citizenportal.ai/articles/8312659/new-jersey/morris-county/chatham/chatham-council-votes-51-to-halt-gateway-1-2-river-road-redevelopment-plan">Citizen Portal on the council vote</a>, <a href="https://d3n9y02raazwpg.cloudfront.net/chathamborough/b6eeb5c4-f2fa-11f0-bb28-005056a89546-87c420e4-d6a2-4396-b701-70ff66871099-1797262245.pdf">December 14 council packet</a>.</p></div></section>
+<section><div class="in two"><div class="stackd"><h2>How the state numbers work</h2>
+<p>For 2025 to 2035, the state process assigns 181 affordable homes to the Borough and 141 to the Township.</p>
+<p>Towns with little vacant land can ask for a lower “realistic” number. For the Township it’s 4. For the Borough, a <a href="https://chathamchoice.org/wp-content/uploads/2026/06/6-14-26-CB-letter.pdf">draft court settlement</a> from June 2026 says 5, while the Borough’s May 2025 update said 6. Each town still has to make it possible to build part of the rest, mostly through zoning.</p></div>
+<div class="stackd"><h2>What we couldn’t confirm</h2>
+<p>The River Road approval comes from news reports and an official hearing notice. We haven’t read the official minutes, so check them before relying on the vote.</p>
+<p>We didn’t find the result of the December 14 hearing on Post Office Plaza, or the status and total number of homes at 246 Main Street.</p></div></div>
+<div class="in"><p class="src">Sources: <a href="https://www.chathamborough.org/government/documents/forms-documents/redevelopment-projects-documents/general-documents/2857-2025-05-13-chatham-borough-affordable-housing-update/file">Borough housing update</a>, <a href="https://chathamborough.org/government/redevelopment">Borough redevelopment page</a>, <a href="https://chathamchoice.org/wp-content/uploads/2026/06/6-14-26-CB-letter.pdf">Borough attorney’s letter</a>, <a href="https://chathamtownship.org/wp-content/uploads/Chatham-Township-%E2%80%93-Fourth-Round-Housing-Element-Fair-Share-Plan-Final-Adopted-2025-06-16.pdf">Township housing plan</a>. Checked January 1, 2027.</p></div></section>
+</main>
+<footer><div class="in"><b>Shape Chatham</b>
+<p>An independent draft. Not affiliated with Chatham Borough, Chatham Township or the School District of the Chathams.</p>
+<p>Figures were checked on January 1, 2027 and don’t update by themselves. Anything marked “reported” still needs an official record behind it. Nothing here is tax or legal advice.</p></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),fill=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
+fill('q',[['Question 1: school repairs and upgrades','Work at all six schools, a Lafayette Avenue School addition and replacement turf at two fields.',41.1],['Question 2: new turf at Cougar Field','Turns the grass soccer field into synthetic turf, with stormwater work.',4.1],['Question 3: Cougar Field building','A new field house and storage building.',9.1]],([a,b,v])=>`<li><div><h3>${a}</h3><p>${b}</p></div><div class="qb"><div class="b" style="width:${v/41.1*100}%"></div><b>$${v}M</b></div></li>`);
+fill('sp',[['Schools',64],['Borough',19],['County',15],['Library',2]],([a,v])=>`<li>${a}<div class="b" style="width:${v/64*100}%"></div><b>${v}¢</b></li>`);
+const Q='https://www.chathamborough.org/forms-documents/forms/affordable-housing/2987-affordable-housing-questions-answers/file',CR='https://www.morriscountynj.gov/files/sharedassets/public/v/2/departments/planning-amp-preservation/planning-board/planning-board-reports/master-plan-amp-zoning-reports/march-2026-land-development-ordinance-report.pdf',TP='https://chathamtownship.org/wp-content/uploads/Chatham-Township-%E2%80%93-Fourth-Round-Housing-Element-Fair-Share-Plan-Final-Adopted-2025-06-16.pdf',LT='https://chathamchoice.org/wp-content/uploads/2026/06/6-14-26-CB-letter.pdf',BL='https://karentorrente.com/blog/chatham-borough-is-adding-apartments-not-houses';
+const S=[
+['Approved','The Planning Board has signed off. We found no reports that building has started.',[
+['29–39 River Road','Borough',100,15,'A four-story rental building with shops on the ground floor.',[['June 3, 2026','The Planning Board heard testimony.'],['July 16, 2026','The board approved it, according to news reports.']],[['Hearing notice','https://www.chathamborough.org/forms-documents/forms/borough-legal-notices/3057-pb-special-meeting-notice-7-16/file'],['Citizen Portal','https://citizenportal.ai/articles/8571307/New-Jersey/Morris-County/Chatham/Chatham-planning-board-approves-100unit-inclusionary-housing-project-on-River-Road'],['local real estate blog',BL]],1],
+['17, 23 and 33 South Passaic Avenue','Borough',29,4,'A three-story apartment building with parking on the lower level.',[['Sept. 2, 2026','The Planning Board approved it, according to news reports.'],['Sept. 15, 2026','The historic commission said its advice to lower the height wasn’t followed.'],['Oct. 7, 2026','The board’s written approval is dated this day.']],[['Board resolution','https://d3n9y02raazwpg.cloudfront.net/chathamborough/7ff683ee-090f-11f1-bb28-005056a89546-21f92362-28af-4727-9270-fd5a12163dfa-1791415276.pdf'],['Citizen Portal','https://citizenportal.ai/articles/11897920/new-jersey/morris-county/chatham/hpc-says-developers-ignored-recommendation-to-lower-height-on-south-passaic-avenue-proposal']]]]],
+['Started, then stopped','',[
+['Post Office Plaza, Bowers Lane','Borough',15,15,'Three-story family rentals by an affiliate of Bergen County United Way, on Borough land.',[['June 2026','The Borough’s attorney told the court that work had stopped because of state agency actions.'],['Aug. 10, 2026','The council approved a revised agreement with the builder.'],['Dec. 14, 2026','A hearing was scheduled on transferring the land to the builder.'],['End of 2028','Deadline to finish under the Borough’s housing settlement.']],[['Borough attorney’s letter',LT],['December council packet','https://d3n9y02raazwpg.cloudfront.net/chathamborough/b6eeb5c4-f2fa-11f0-bb28-005056a89546-87c420e4-d6a2-4396-b701-70ff66871099-1797262245.pdf'],['Borough Q&A',Q]]]]],
+['Zoned for specific homes','The zoning is in place, but we found no approved building plans.',[
+['311 Main Street','Borough',9,1,'Up to nine townhouses or apartments.',[['March 2026','Zoning adopted.']],[['County report',CR],['Borough Q&A',Q]]],
+['589 Main Street','Borough',9,2,'Up to nine apartments.',[['March 2026','Zoning adopted.']],[['County report',CR],['Borough Q&A',Q]]],
+['58 North Passaic Avenue','Borough',4,4,'Borough-owned lot next to Memorial Park. The Borough says other sites cost too much or would take too long. Some residents want the lot kept green.',[['March 2026','Zoning adopted.']],[['Borough Q&A',Q],['residents’ group','https://chathamchoice.org/tag/housing-element/']]],
+['Southern Boulevard','Township',3,3,'Family rentals on Township land, to be built by a nonprofit. The zoning sets a minimum of three homes, so there could be more.',[['March 2026','The Township adopted zoning for an all-affordable site.']],[['Township housing plan',TP],['Ordinance 2026-06','https://chathamtownship.org/legal-notices/final-passage-ordinance-2026-06/']],0,0,'At least ']]],
+['Status not confirmed','An official letter mentions these homes, but we couldn’t find where the project stands.',[
+['246 Main Street','Borough',3,3,'Three affordable homes come from the Borough’s set-aside rule. They may already be approved or built.',[['June 2026','The Borough’s attorney mentioned them in a letter to the court.']],[['Borough attorney’s letter',LT]]]]],
+['Allowed, not planned','These rules let owners build homes in business areas. The counts are the towns’ estimates.',[
+['Main Street business area, near University Avenue','Borough',206,41,'Apartments allowed alongside shops.',[['March 2026','Zoning adopted.']],[['County report',CR],['Borough Q&A',Q]],0,1],
+['Township business areas','Township',177,35,'Four areas covering 17.7 acres, with up to 10 homes an acre.',[['March 10, 2026','The Township Committee adopted the zoning.']],[['Ordinance 2026-07','https://chathamtownship.org/document/24198/'],['Township housing plan',TP]],0,1]]],
+['Already built','These count toward earlier state requirements.',[
+['The Ivy, River Road','Borough',245,37,'Apartments built under an earlier River Road plan.',[['2018','Redevelopment of the area began.']],[['Borough redevelopment page','https://chathamborough.org/government/redevelopment'],['residents’ group (total homes)','https://chathamchoice.org/tag/redevelopment/']]],
+['Vernon Grove, Cornerstone and Arbor Green','Township',158,158,'Affordable homes only: 72 at Vernon Grove, 62 at Cornerstone and 24 at Arbor Green.',[['2025','Listed as completed or occupied in the Township’s plan.']],[['Township housing plan',TP]]]]]];
+const sites=t=>{$('st').innerHTML=S.map(([h,d,l])=>{const a=l.filter(x=>!t||x[1]===t);return a.length?`<div class="stg"><h2>${h}</h2>${d?`<p>${d}</p>`:''}${a.map(([n,w,u,f,c,e,k,g,z,q=''])=>`<article class="site"><div><h3>${n}</h3><p class="c">${w}. ${q}${f===u?`${u} affordable homes`:`${u} homes, ${f} affordable`}</p><div class="u${z?' z':''}" role="img" aria-label="${f} of ${u} homes are affordable">${'<i class="a"></i>'.repeat(f)+'<i></i>'.repeat(u-f)}</div><p>${c}</p>${g?'<p style="margin-top:10px"><span class="flag">From news reports, official minutes not reviewed</span></p>':''}</div><div><ol>${e.map(([x,y])=>`<li><time>${x}</time><span>${y}</span></li>`).join('')}</ol><p class="src">Sources: ${k.map(([x,y])=>`<a href="${y}">${x}</a>`).join(', ')}</p></div></article>`).join('')}</div>`:''}).join('');document.querySelectorAll('.flt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t))};
+document.querySelector('.flt').addEventListener('click',e=>{const b=e.target.closest('button');if(b)sites(b.dataset.t)});sites('');
+const route=()=>{const h=location.hash.slice(1),v=h==='homes';$('homes').hidden=!v;$('home').hidden=v;if(v)scrollTo(0,0);else if(h&&$(h))$(h).scrollIntoView()};addEventListener('hashchange',route);
+const now=new Date(),day=new Date(now.getFullYear(),now.getMonth(),now.getDate()),W=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],M=['Jan.','Feb.','Mar.'];
+const D=[[0,4,'Borough Council reorganization','7:30 p.m., Borough Hall, 54 Fairmount Avenue'],[0,5,'Township Committee reorganization','7:30 p.m., Municipal Building, 58 Meyersville Road'],[0,5,'Borough pay petition deadline','Last day for voters to sign'],[0,6,'Borough Planning Board','7:30 p.m.'],[0,10,'Township revaluation list due','Goes to the county tax board'],[0,20,'Sample ballots mailed by this date','For the school bond vote'],[0,25,'Borough Council meeting','7:30 p.m.'],[0,26,'School bond vote','7 a.m. to 8 p.m., both towns',1],[1,1,'Borough property tax due','First quarter. In the Township, check your bill for the date.'],[1,8,'Borough Council meeting','7:30 p.m.'],[1,9,'Township watershed comments due','Email the public works department'],[1,22,'Borough Council meeting','7:30 p.m.'],[2,8,'Borough Council meeting','7:30 p.m.']].filter(d=>new Date(2027,d[0],d[1])>=day).slice(0,12);
+$('dl').innerHTML=D.map(([m,d,a,b,k])=>`<li class="${k?'k':''}"><time datetime="2027-0${m+1}-${String(d).padStart(2,'0')}">${M[m]} ${d}<small>${W[new Date(2027,m,d).getDay()]}</small></time><div><h3>${a}</h3><p>${b}</p></div></li>`).join('')||'<li><p>No dates listed after March 8, 2027.</p></li>';
+fill('nw',[
+['Banner program for local veterans opens','https://patch.com/new-jersey/chatham/chatham-opens-2027-hometown-heroes-banner-submissions','It’s open to veterans from both towns and their relatives. Forms are due March 5, with a $150 payment.','Dec. 29, Patch'],
+['Borough police force could reach 28 officers','https://www.tapinto.net/towns/chatham/sections/police-and-fire/articles/chatham-borough-beefs-up-police-dept-with-promotions-new-hires-4-more-officers-in-2027-will-put-force-at-all-time-high-of-28','Four more officers in 2027 would bring the department to its largest size yet.','Dec. 15, TAPinto'],
+['Township asks for comments on flooding and water','https://patch.com/new-jersey/chatham/chatham-township-seeks-public-input-watershed-report','Its watershed report will guide future projects. Comments are due February 9.','Dec. 4, Patch'],
+['State gives the towns $530,000 for road work','https://patch.com/new-jersey/chatham/chatham-borough-township-awarded-more-530k-road-improvements','The grants cover Washington Avenue in the Borough and Lafayette Avenue in the Township.','Nov. 19, Patch'],
+['Library still has $4.25 million to raise','https://chathamlibraryfoundation.org/wp-content/uploads/2026/06/LibraryRenovationProject.html','The renovation would cost about $12 million. Both towns have pledged money from their 2027 budgets, which aren’t adopted yet.','August 2026, Chatham Library Foundation']
+],([t,h,b,m])=>`<li><a href="${h}">${t}</a><p>${b}</p><small>${m}</small></li>`);
+fill('gv',[['Borough Council',[['Carolyn Dempsey, mayor',2027],['Nicholas C. Eck',2029],['Miles Gilmore',2028],['Katherine Hay',2027],['Arianna “Sophia” Hull',2029],['Karen Koronkiewicz',2028],['Jocelyn Mathiasen',2027]],'Eck and Hull won seats in November.'],['Township Committee',[['Craig Alperowitz',2027],['Michael Choi',2028],['Stacey Ewald',2028],['Martin McHugh',2029],['Jennifer Rowland',2029]],'Rowland was mayor in 2026. The 2027 mayor isn’t confirmed yet.'],['School board',[['Sally Allen, Township',2027],['Ann Ciccarelli, Borough',2027],['Chris Delsandro, Borough',2028],['Katherine Peck, Township',2027],['Susan Ross, Township',2028],['Michael Ryan, Borough',2029],['Bradley Smith, Township',2029],['Jill Critchley Weber, Borough',2029],['Yinglu Zhang, Township',2028]],'Ryan, Smith and Weber won new terms in November. The district lists Ciccarelli as president and Ross as vice president. We haven’t confirmed the 2027 officers.']],([t,l,n])=>`<div><h3>${t}</h3><ul>${l.map(([a,b])=>`<li>${a}<span>${b}</span></li>`).join('')}</ul><p style="font-size:15px;margin-top:12px;color:var(--soft)">${n}</p></div>`);
+const V0=3513808400,V1=6064565000,K=V0/V1,mu=13208490.46/V0*100,lib=1577786.55/V0*100;
+const T={b:{r:[['Schools',1.112,'s'],['Borough government',.323,'t'],['County',.27,'c'],['Library',.039]],bond:.045,k:1},t:{r:[['Schools and county',2.173-mu-lib-.015,'s'],['Township government',mu,'t'],['Library',lib],['Open space',.015]],bond:.056,k:K}};
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US'),num=e=>+e.value.replace(/[^\d.]/g,'')||0,pc=n=>(n>0?'+':n<0?'−':'')+Math.abs(n)+'%';
+const calc=()=>{const b=$('town-borough').checked,t=T[b?'b':'t'],o=num($('val-2026')),n=b?o:num($('val-2027')),c={s:+$('chg-school').value,t:+$('chg-town').value,c:+$('chg-county').value};
+$('nw27').hidden=b;$('cw').hidden=!b;$('ls').textContent=b?'Schools':'Schools and county';$('lt').textContent=b?'Borough government':'Township government';
+$('os').textContent=pc(c.s);$('ot').textContent=pc(c.t);$('oc').textContent=pc(c.c);
+const ok=o>=1000&&n>=1000;for(const i of['cm'])$(i).hidden=!ok;document.querySelector('.pt').hidden=!ok;
+if(!ok){$('n1').textContent='–';$('v1').textContent=b?'Enter your assessed value to see an estimate.':'Enter both assessed values to see an estimate.';$('nt').textContent='';return}
+const P=t.r.map(([l,q,g])=>[l,o*q/100,n*q*t.k*(1+(g?c[g]:0)/100)/100]);if($('add-bond').checked)P.push(['School bond',0,n*t.bond*t.k/100]);
+const A=P.reduce((x,y)=>x+y[1],0),B=P.reduce((x,y)=>x+y[2],0),d=Math.round(B)-Math.round(A),mx=Math.max(A,B);
+$('n1').textContent=usd(B);$('v1').textContent=Math.abs(d)<A*.0015?'About the same as your 2026 bill':`${usd(Math.abs(d))} ${d>0?'more':'less'} than 2026, or ${usd(Math.abs(d)/12)} a month`;
+$('cm').innerHTML=`<div>2026<i class="y" style="width:${A/mx*100}%"></i><b>${usd(A)}</b></div><div>2027<i style="width:${B/mx*100}%"></i><b>${usd(B)}</b></div>`;
+$('pt').innerHTML=P.map(([l,x,y])=>`<tr><td>${l}</td><td>${usd(x)}</td><td>${usd(y)}</td></tr>`).join('');
+$('nt').textContent=b?'With no changes, the 2027 estimate matches 2026, because the new rates aren’t set.':`Your value rose ${Math.round((n/o-1)*100)}%. With no tax changes, your bill would stay the same at a new value of about ${usd(Math.round(o/K/1000)*1000)}.`};
+const tf=$('tf');tf.addEventListener('input',calc);tf.addEventListener('change',calc);tf.addEventListener('submit',e=>e.preventDefault());
+for(const i of['val-2026','val-2027'])$(i).addEventListener('blur',e=>{const n=num(e.target);if(n)e.target.value=Math.round(n).toLocaleString('en-US')});
+$('rs').addEventListener('click',()=>{tf.reset();calc()});calc();
+const left=Math.round((new Date(2027,0,26)-day)/864e5);
+if(left>0){$('cd').textContent=left+(left===1?' day':' days');$('cdt').textContent='to go. Tuesday, January 26, 7 a.m. to 8 p.m.'}else if(left===0){$('cd').textContent='Today';$('cdt').textContent='Polls are open 7 a.m. to 8 p.m.'}else{$('ap').hidden=true;$('cdt').textContent='Voting has ended. Check the county for results.';$('hh').textContent='Every home in Chatham Township is getting a new tax value';$('hp').textContent='The estimated tax rate falls from 2.173 to about 1.259 in 2027. That doesn’t mean your bill will fall. It depends on how much your own value rose.';$('hg').textContent='Estimate your tax bill';$('hg').href='#taxes';$('ha').textContent='School vote details';$('ha').href='#vote'}
+route();
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
