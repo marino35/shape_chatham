@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Shape Chatham</title>
-<meta name="claude:search" content="A local civic homepage for Chatham Borough and Chatham Township, New Jersey. It leads with the January 26 school bond vote and has a calculator that estimates a 2027 property tax bill for either town. It also has a local news section and covers the Township revaluation, tax rates, every planned housing site on its own view, meeting dates and who sits on each governing body. It opens with an illustrated winter valley with a train crossing a river, above charts and linked sources. Also a town dashboard, voter guide or local news page.">
+<meta name="claude:search" content="A local civic homepage for Chatham Borough and Chatham Township, New Jersey. It leads with the January 26 school bond vote and has a calculator that estimates a 2027 property tax bill for either town. It also has a local news section, a travel section on trains to New York, station parking and the drive to Newark Airport, and covers the Township revaluation, tax rates, every planned housing site on its own view, meeting dates and who sits on each governing body. It opens with an illustrated winter valley with a train crossing a river, above charts and linked sources. Also a town dashboard, voter guide or local news page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
 <style>
@@ -13,7 +13,7 @@
 --sky:light-dark(#f9b99a,#13343d);--teal:light-dark(#0e4b50,#082a2f);--straw:light-dark(#f4d684,#d9b65c);--red:light-dark(#b92b27,#f0786c);--bar:light-dark(#0e6b72,#5fb7b8);--pale:light-dark(#cfe2e0,#27494e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:60px}@media(max-width:860px){html{scroll-padding-top:48px}}
+html{scroll-padding-top:60px}@media(max-width:1000px){html{scroll-padding-top:48px}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
 .in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
 section{padding-block:clamp(40px,6vw,76px)}
@@ -39,7 +39,7 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 .top nav a{flex:none;padding-block:11px 8px;border-bottom:3px solid transparent;font-size:16px;font-weight:500;text-decoration:none;white-space:nowrap}.top nav a:hover{border-color:currentColor}.top nav a[aria-current]{font-weight:700;border-color:currentColor}.top nav a:focus-visible{outline-offset:-3px}
 #up{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 0 0 16px;border:0;border-left:1px solid currentColor;background:none;color:inherit;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}#up:hover{text-decoration:underline}#up svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .bar:not(.on) #up{visibility:hidden}
-@media(max-width:860px){.bar{top:-46px}.top{flex-wrap:wrap;gap:0 14px;min-height:0}.top b{flex:0 0 100%;height:46px;line-height:50px}.top nav{flex:1}.bar:not(.on) #up{display:none}}
+@media(max-width:1000px){.bar{top:-46px}.top{flex-wrap:wrap;gap:0 14px;min-height:0}.top b{flex:0 0 100%;height:46px;line-height:50px}.top nav{flex:1}.bar:not(.on) #up{display:none}}
 .lead{padding-block:clamp(24px,4vw,52px) 8px;display:grid;gap:20px}
 .lead p{font-size:clamp(18px,2vw,21px);line-height:1.42;max-width:52ch}
 .go{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:light-dark(#14282b,#f4d684);color:light-dark(#fff,#14282b);font-weight:700;border-radius:6px;text-decoration:none}.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}.acts a:not(.go){font-size:17px;font-weight:700;padding-block:10px}.go:hover{text-decoration:underline}
@@ -52,7 +52,7 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 .hs{fill:light-dark(#fff3e6,#b9b6a8)}.hs2{fill:light-dark(#e3cdbd,#8c8d84)}.rf{fill:light-dark(#4d4549,#172b2f)}
 .lb{font:700 21px "Schibsted Grotesk",system-ui,sans-serif;fill:#14282b}.tag{fill:#fff}
 </style>
-<div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><nav aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#people">Who decides</a></nav><button id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 13V1M2 6l5-5 5 5"/></svg>Top</button></div></div>
+<div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><nav aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#travel">Getting around</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#people">Who decides</a></nav><button id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 13V1M2 6l5-5 5 5"/></svg>Top</button></div></div>
 <main id="home">
 <header class="hero" id="top">
 <div class="in">
@@ -150,6 +150,35 @@ details{margin-top:26px;border-top:1px solid #4d7d80;border-bottom:1px solid #4d
 <div class="sg"><div><b>600+</b>signatures, according to the organizers<i style="width:100%"></i></div><div><b>368</b>valid signatures needed, or 5% of Borough voters<i style="width:61%"></i></div></div></div>
 <ul class="ns" id="nw"></ul>
 <p class="src" style="margin-top:0">Summaries are ours. Links go to the original stories. News checked January 1, 2027.</p>
+</div></section>
+<style>
+#travel{background:light-dark(#efe3d2,#102a31)}#travel .src{color:inherit;opacity:.86}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px clamp(36px,6vw,84px);margin-top:34px}
+.ways h3{font-size:clamp(23px,2.5vw,29px);line-height:1.14;font-weight:800;letter-spacing:-.012em}
+.rt{display:flex;margin:22px 0 24px}.rt li{flex:1;position:relative;padding-top:28px;font-size:15px;line-height:1.25;font-weight:500;padding-right:8px}
+.rt li::before{content:"";position:absolute;left:0;top:7px;width:100%;height:6px;background:var(--rc)}.rt li:last-child{flex:0 0 auto}.rt li:last-child::before{width:9px}
+.rt li::after{box-sizing:border-box;content:"";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;border:4px solid var(--rc);background:light-dark(#efe3d2,#102a31)}.rt li:first-child::after,.rt li:last-child::after{background:var(--rc)}.rt li:first-child,.rt li:last-child{font-weight:700}
+.rt.car li:nth-child(2)::after,.rt.car li:nth-child(3)::after{border-radius:4px}
+.ways .acts{margin-bottom:10px}.al{margin-top:16px}.al li{border-top:1px solid light-dark(#b9a88f,#35525a);padding:14px 0 16px}.al h4{margin:0;font-size:18px;line-height:1.3;font-weight:700}.al p{font-size:16px;margin-top:4px}.al .flag{margin-top:8px}
+.pk{margin-top:44px;border-top:2px solid currentColor;padding-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px clamp(28px,4vw,56px)}.pk h3{grid-column:1/-1;font-size:clamp(21px,2.2vw,25px);font-weight:800}.pk strong{display:block;font-size:30px;line-height:1.1;font-weight:800;letter-spacing:-.01em;margin-bottom:4px}.pk div{font-size:16px}
+</style>
+<section id="travel"><div class="in">
+<h2>Getting to New York and Newark Airport</h2>
+<div class="ways">
+<div><h3>Trains to New York</h3>
+<ol class="rt" style="--rc:var(--bar)" aria-label="Main stops from Chatham"><li>Chatham</li><li>Newark Broad St.</li><li>Secaucus</li><li>New York<br>Penn Station</li></ol>
+<p class="acts"><a class="go" href="https://www.njtransit.com/dv-to/Chatham%20Station">See live departures</a><a href="https://www.njtransit.com/travel-alerts-to?tab=Rail&amp;line=MNE">Check train alerts</a></p>
+<ul class="al" id="tr"></ul></div>
+<div><h3>Newark Airport by car</h3>
+<ol class="rt car" style="--rc:var(--red)" aria-label="Usual route from Chatham"><li>Chatham</li><li>Route 24 east</li><li>I-78 east</li><li>Newark<br>Airport</li></ol>
+<p class="acts"><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;origin=Chatham%2C%20NJ%2007928&amp;destination=Newark%20Liberty%20International%20Airport&amp;travelmode=driving">See live drive time</a><a href="https://511nj.org/">Check road alerts</a></p>
+<ul class="al" id="ar"></ul></div>
+</div>
+<div class="pk"><h3>Parking at Chatham station</h3>
+<div><strong>$8 a day</strong>Open to everyone. Pay at the meter or with ParkMobile: zone 7801 for the north lot, 7802 for the south.</div>
+<div><strong>$625 a year</strong>Permits are for Borough residents only, and there’s a waiting list.</div>
+<div><strong>7 a.m. to 4 p.m.</strong>When parking rules are enforced, Monday to Friday except holidays.</div></div>
+<p class="src">This page doesn’t show live delays, so use the buttons before you leave. Sources: <a href="https://www.njtransit.com/service-advisory/2222975">NJ Transit advisory</a>, <a href="https://media.amtrak.com/2026/11/nj-transit-and-amtrak-mark-historic-milestone-as-portal-north-bridge-enters-full-service/">Amtrak on the new bridge</a>, <a href="https://www.newarkairport.com/transportation/airtrain">Newark Airport</a>, <a href="https://deeparrival.com/news/newark-airtrain-weekday-outages-resume-january-15-2027/">DeepArrival on the AirTrain</a>, <a href="https://chathamborough.org/resident/parking">Borough parking page</a>. NJ Transit’s site lists lower parking prices than the Borough’s. Checked January 1, 2027.</p>
 </div></section>
 <style>
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:32px clamp(32px,5vw,72px);align-items:start}
@@ -309,7 +338,7 @@ const route=()=>{const h=location.hash.slice(1),v=h==='homes';$('homes').hidden=
 const bar=document.querySelector('.bar'),nav=bar.querySelector('nav'),links=[...nav.children];let cur;
 const spy=()=>{bar.classList.toggle('on',scrollY>60);
 const line=bar.getBoundingClientRect().bottom+120,end=innerHeight+scrollY>=document.documentElement.scrollHeight-4;
-let k='';if(!$('homes').hidden)k='homes';else if(end&&scrollY>60)k='people';else for(const i of['vote','news','taxes','housing','dates','people'])if($(i).getBoundingClientRect().top<=line)k=i==='housing'?'homes':i;
+let k='';if(!$('homes').hidden)k='homes';else if(end&&scrollY>60)k='people';else for(const i of['vote','news','travel','taxes','housing','dates','people'])if($(i).getBoundingClientRect().top<=line)k=i==='housing'?'homes':i;
 if(scrollY<60&&k!=='homes')k='';if(k===cur)return;cur=k;
 for(const a of links){const y=a.hash==='#'+k;y?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(y)nav.scrollLeft=a.offsetLeft-nav.offsetLeft-(nav.clientWidth-a.offsetWidth)/2}if(!k)nav.scrollLeft=0};
 addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);
@@ -324,6 +353,13 @@ fill('nw',[
 ['State gives the towns $530,000 for road work','https://patch.com/new-jersey/chatham/chatham-borough-township-awarded-more-530k-road-improvements','The grants cover Washington Avenue in the Borough and Lafayette Avenue in the Township.','Nov. 19, Patch'],
 ['Library still has $4.25 million to raise','https://chathamlibraryfoundation.org/wp-content/uploads/2026/06/LibraryRenovationProject.html','The renovation would cost about $12 million. Both towns have pledged money from their 2027 budgets, which aren’t adopted yet.','August 2026, Chatham Library Foundation']
 ],([t,h,b,m])=>`<li><a href="${h}">${t}</a><p>${b}</p><small>${m}</small></li>`);
+const due=a=>a.filter(x=>!x[3]||new Date(...x[3])>=day),alr=([t,b,g])=>`<li><h4>${t}</h4><p>${b}</p>${g?`<span class="flag">${g}</span>`:''}</li>`;
+fill('tr',due([
+['January 9 to 11: no trains between Newark Broad Street and Hoboken','Bridge repairs run from 5 a.m. Saturday to 3 a.m. Monday. Going to Hoboken? Change at Secaucus instead, at no extra cost. Trains between Dover and New York keep their normal times, except one that leaves six minutes late, at 1:25 a.m.','',[2027,0,11]],
+['Direct weekday trains to Penn Station are back','Regular service returned on November 16, when the new Portal North Bridge fully opened. During the work, weekday trains had gone to Hoboken instead.']]),alr);
+fill('ar',due([
+['Meeting the train? AirTrain shutdowns may return after January 15','Construction paused for the holidays. In 2026, weekday work cut the AirTrain off from the airport’s train station from 5 a.m. to 3 p.m., with shuttle buses instead. Allow at least 15 extra minutes.','Reported, 2027 hours not announced'],
+['Taking the train to the airport?','The AirTrain costs $8.75 if you don’t already have an NJ Transit or Amtrak ticket. It doesn’t reach Terminal A directly, so allow for a 15-minute walk or a short shuttle ride.']]),alr);
 fill('gv',[['Borough Council',[['Carolyn Dempsey, mayor',2027],['Nicholas C. Eck',2029],['Miles Gilmore',2028],['Katherine Hay',2027],['Arianna “Sophia” Hull',2029],['Karen Koronkiewicz',2028],['Jocelyn Mathiasen',2027]],'Eck and Hull won seats in November.'],['Township Committee',[['Craig Alperowitz',2027],['Michael Choi',2028],['Stacey Ewald',2028],['Martin McHugh',2029],['Jennifer Rowland',2029]],'Rowland was mayor in 2026. The 2027 mayor isn’t confirmed yet.'],['School board',[['Sally Allen, Township',2027],['Ann Ciccarelli, Borough',2027],['Chris Delsandro, Borough',2028],['Katherine Peck, Township',2027],['Susan Ross, Township',2028],['Michael Ryan, Borough',2029],['Bradley Smith, Township',2029],['Jill Critchley Weber, Borough',2029],['Yinglu Zhang, Township',2028]],'Ryan, Smith and Weber won new terms in November. The district lists Ciccarelli as president and Ross as vice president. We haven’t confirmed the 2027 officers.']],([t,l,n])=>`<div><h3>${t}</h3><ul>${l.map(([a,b])=>`<li>${a}<span>${b}</span></li>`).join('')}</ul><p style="font-size:15px;margin-top:12px;color:var(--soft)">${n}</p></div>`);
 const V0=3513808400,V1=6064565000,K=V0/V1,mu=13208490.46/V0*100,lib=1577786.55/V0*100;
 const T={b:{r:[['Schools',1.112,'s'],['Borough government',.323,'t'],['County',.27,'c'],['Library',.039]],bond:.045,k:1},t:{r:[['Schools and county',2.173-mu-lib-.015,'s'],['Township government',mu,'t'],['Library',lib],['Open space',.015]],bond:.056,k:K}};
