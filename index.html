@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Shape Chatham</title>
-<meta name="claude:search" content="A local civic homepage for Chatham Borough and Chatham Township, New Jersey. It leads with the January 26 school bond vote and has a calculator that estimates a 2027 property tax bill for either town. It also has a local news section, a travel section on trains to New York, station parking and the drive to Newark Airport, and covers the Township revaluation, tax rates, every planned housing site on its own view, meeting dates and who sits on each governing body. It opens with an illustrated winter valley with a train crossing a river, above charts and linked sources. Also a town dashboard, voter guide or local news page.">
+<meta name="claude:search" content="A local civic homepage for Chatham Borough and Chatham Township, New Jersey. It leads with the January 26 school bond vote and has a calculator that estimates a 2027 property tax bill for either town. It also has a local news section, a live weather forecast with storm alerts, a travel section on trains to New York, station parking and the drive to Newark Airport, and covers the Township revaluation, tax rates, every planned housing site on its own view, meeting dates and who sits on each governing body. It opens with an illustrated winter valley with a train crossing a river, above charts and linked sources. Also a town dashboard, voter guide or local news page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Roboto&display=swap">
 <style>
@@ -13,7 +13,7 @@
 --sky:light-dark(#f9b99a,#13343d);--teal:light-dark(#0e4b50,#082a2f);--straw:light-dark(#f4d684,#d9b65c);--red:light-dark(#b92b27,#f0786c);--bar:light-dark(#0e6b72,#5fb7b8);--pale:light-dark(#cfe2e0,#27494e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:60px}@media(max-width:1000px){html{scroll-padding-top:48px}}
+html{scroll-padding-top:60px}@media(max-width:1100px){html{scroll-padding-top:48px}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
 .in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
 section{padding-block:clamp(40px,6vw,76px)}
@@ -39,7 +39,7 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 .top nav a{flex:none;padding-block:11px 8px;border-bottom:3px solid transparent;font-size:16px;font-weight:500;text-decoration:none;white-space:nowrap}.top nav a:hover{border-color:currentColor}.top nav a[aria-current]{font-weight:700;border-color:currentColor}.top nav a:focus-visible{outline-offset:-3px}
 #up{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 0 0 16px;border:0;border-left:1px solid currentColor;background:none;color:inherit;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}#up:hover{text-decoration:underline}#up svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .bar:not(.on) #up{visibility:hidden}
-@media(max-width:1000px){.bar{top:-46px}.top{flex-wrap:wrap;gap:0 14px;min-height:0}.top b{flex:0 0 100%;height:46px;line-height:50px}.top nav{flex:1}.bar:not(.on) #up{display:none}}
+@media(max-width:1100px){.bar{top:-46px}.top{flex-wrap:wrap;gap:0 14px;min-height:0}.top b{flex:0 0 100%;height:46px;line-height:50px}.top nav{flex:1}.bar:not(.on) #up{display:none}}
 .lead{padding-block:clamp(24px,4vw,52px) 8px;display:grid;gap:20px}
 .lead p{font-size:clamp(18px,2vw,21px);line-height:1.42;max-width:52ch}
 .go{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:light-dark(#14282b,#f4d684);color:light-dark(#fff,#14282b);font-weight:700;border-radius:6px;text-decoration:none}.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}.acts a:not(.go){font-size:17px;font-weight:700;padding-block:10px}.go:hover{text-decoration:underline}
@@ -52,9 +52,34 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 .hs{fill:light-dark(#fff3e6,#b9b6a8)}.hs2{fill:light-dark(#e3cdbd,#8c8d84)}.rf{fill:light-dark(#4d4549,#172b2f)}
 .lb{font:700 21px "Schibsted Grotesk",system-ui,sans-serif;fill:#14282b}.tag{fill:#fff}
 </style>
-<div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><nav aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#travel">Getting around</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#people">Who decides</a></nav><button id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 13V1M2 6l5-5 5 5"/></svg>Top</button></div></div>
+<style>
+#wa{font-size:16px;line-height:1.35}#wa .al1{background:#f6c945;color:#14282b}#wa .al1.w{background:#a82320;color:#fff}#wa .al1.n{background:light-dark(#14282b,#eaf1ee);color:light-dark(#fff,#14282b)}#wa .al1+.al1{border-top:1px solid currentColor}
+#wa .in{display:flex;flex-wrap:wrap;align-items:center;gap:2px 20px;padding-block:9px}#wa strong{font-size:18px;font-weight:800}#wa a{font-weight:700;padding-block:6px;margin-left:auto}@media(max-width:700px){#wa a{margin-left:0;flex-basis:100%}}
+#wa :focus-visible{outline-color:currentColor}
+#weather{background:light-dark(#d9e9ee,#0f2f3b)}#weather .src{color:inherit;opacity:.86}
+.wx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:30px clamp(36px,6vw,84px);margin-top:26px;align-items:start}@media(max-width:860px){.wx{grid-template-columns:minmax(0,1fr)}}
+.nx b{display:block;font-size:clamp(25px,3vw,34px);line-height:1.13;font-weight:800;letter-spacing:-.015em;text-wrap:balance}.nx p{margin-top:12px}.nx .acts{margin-top:20px}
+.wk{min-height:440px}.wk li{display:grid;grid-template-columns:100px 38px minmax(0,1fr) auto;gap:4px 14px;padding:12px 0;border-top:1px solid light-dark(#a3bcc4,#35555f);align-items:start}.wk li:first-child{border-top:2px solid currentColor}
+.wk strong{font-weight:700;line-height:1.3}.wk small{display:block;font-size:14px;font-weight:400}.wk svg{width:38px;height:38px;display:block;margin-top:-6px}.wk i{font-style:normal}.wk .sh{display:none}.wk p{font-size:16px;line-height:1.4}.wk p+p{font-size:15px;margin-top:2px}.wk .wet{font-weight:700}
+.wk .hl{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.3}.wk .hl b{font-weight:800;font-size:18px}
+@media(max-width:460px){.wk li{grid-template-columns:54px 32px minmax(0,1fr) auto;gap:4px 10px}.wk svg{width:32px;height:32px;margin-top:-4px}.wk .lg{display:none}.wk .sh{display:inline}}
+.i-s{fill:light-dark(#d98e04,#f6c945)}.i-c{fill:light-dark(#fff,#a9c0c6);stroke:light-dark(#3d5961,#a9c0c6);stroke-width:1.6}.i-l{fill:none;stroke:light-dark(#0e6b72,#8fd3d4);stroke-width:2.2;stroke-linecap:round}.i-b{fill:light-dark(#d98e04,#f6c945)}.i-m{fill:light-dark(#4b5f61,#d7e2e0)}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="i-cl" d="M9 20a5 5 0 0 1-.4-10A7.500 7.500 0 0 1 23 8.600 5.700 5.700 0 0 1 23.500 20Z"/>
+<symbol id="w-sun" viewBox="0 0 32 32"><circle class="i-s" cx="16" cy="16" r="6.500"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4M6.800 6.800l2.800 2.800M22.400 22.400l2.800 2.800M6.800 25.200l2.800-2.800M22.400 9.600l2.800-2.800" style="stroke:light-dark(#d98e04,#f6c945);stroke-width:2.400;stroke-linecap:round"/></symbol>
+<symbol id="w-moon" viewBox="0 0 32 32"><path class="i-m" d="M20 4a12 12 0 1 0 8 16A10 10 0 0 1 20 4Z"/></symbol>
+<symbol id="w-part" viewBox="0 0 32 32"><circle class="i-s" cx="22" cy="10" r="6.500"/><use class="i-c" href="#i-cl" y="7"/></symbol>
+<symbol id="w-cloud" viewBox="0 0 32 32"><use class="i-c" href="#i-cl" y="4"/></symbol>
+<symbol id="w-rain" viewBox="0 0 32 32"><use class="i-c" href="#i-cl"/><path class="i-l" d="M10 24l-1.500 4M16 24l-1.500 4M22 24l-1.500 4"/></symbol>
+<symbol id="w-snow" viewBox="0 0 32 32"><use class="i-c" href="#i-cl"/><path class="i-l" d="M8 24.500v4M6.200 25.500l3.600 2M9.800 25.500l-3.600 2M16 24.500v4M14.200 25.500l3.600 2M17.800 25.500l-3.600 2M24 24.500v4M22.200 25.500l3.600 2M25.800 25.500l-3.600 2" style="stroke-width:1.500"/></symbol>
+<symbol id="w-mix" viewBox="0 0 32 32"><use class="i-c" href="#i-cl"/><path class="i-l" d="M9 24l-1.500 4M23 24l-1.500 4"/><path class="i-l" d="M16 24.500v4M14.200 25.500l3.600 2M17.800 25.500l-3.600 2" style="stroke-width:1.500"/></symbol>
+<symbol id="w-storm" viewBox="0 0 32 32"><use class="i-c" href="#i-cl"/><path class="i-b" d="M17 18l-5 7h4l-2 6 6-8h-4l3-5Z"/></symbol>
+</defs></svg>
+<div id="wa" role="region" aria-label="Storm alerts" aria-live="polite"></div>
+<div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><nav aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#weather">Weather</a><a href="#travel">Getting around</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#people">Who decides</a></nav><button id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 13V1M2 6l5-5 5 5"/></svg>Top</button></div></div>
 <main id="home">
-<header class="hero" id="top">
+<header class="hero">
 <div class="in">
 <div class="lead">
 <h1 id="hh">Chatham votes January 26 on $54.2 million for schools</h1>
@@ -151,6 +176,11 @@ details{margin-top:26px;border-top:1px solid #4d7d80;border-bottom:1px solid #4d
 <ul class="ns" id="nw"></ul>
 <p class="src" style="margin-top:0">Summaries are ours. Links go to the original stories. News checked January 1, 2027.</p>
 </div></section>
+<section id="weather"><div class="in">
+<h2>Chatham weather</h2>
+<div class="wx"><div class="nx" id="nx" aria-live="polite"><b>Loading the forecast</b></div><ul class="wk" id="wk"></ul></div>
+<p class="src"><span id="wt"></span> Forecast and alerts: <a href="https://forecast.weather.gov/MapClick.php?lat=40.7401&amp;lon=-74.3848">National Weather Service</a>. Alerts here can lag or fail to load, so don’t rely on this page in an emergency.</p>
+</div></section>
 <style>
 #travel{background:light-dark(#efe3d2,#102a31)}#travel .src{color:inherit;opacity:.86}
 .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px clamp(36px,6vw,84px);margin-top:34px}
@@ -201,7 +231,7 @@ fieldset{border:0;padding:0;margin:0}legend,.fl{font-weight:700;padding:0;displa
 .out{display:grid;gap:22px;align-content:start}.out .n{font-size:clamp(44px,6.4vw,64px);line-height:1;font-weight:800;letter-spacing:-.025em;margin-top:6px}.out .v{font-size:20px;line-height:1.35;font-weight:700}
 .cmp{display:grid;gap:10px}.cmp div{display:grid;grid-template-columns:48px minmax(0,1fr) 78px;gap:10px;align-items:center;font-size:16px}.cmp b,.pt b{text-align:right;font-variant-numeric:tabular-nums}.cmp .y{background:var(--pale)}.cmp i{display:block;height:26px;border-radius:0 4px 4px 0;background:var(--bar)}
 .pt{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}.pt th{font-weight:500;color:var(--soft);font-size:15px;text-align:right;padding-bottom:6px}.pt td{border-top:1px solid var(--line);padding:9px 0;text-align:right}.pt td:first-child,.pt th:first-child{text-align:left}.pt td:last-child{font-weight:700}.pt td+td,.pt th+th{padding-left:12px}@media(max-width:420px){.pt{font-size:15px}}
-[hidden]{display:none!important}
+[hidden]{display:none!important}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 </style>
 <section id="taxes"><div class="in">
 <h2>Estimate your 2027 tax bill</h2>
@@ -310,12 +340,12 @@ footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-s
 </main>
 <footer><div class="in"><b>Shape Chatham</b>
 <p>An independent, resident-run site. Not affiliated with Chatham Borough, Chatham Township or the School District of the Chathams.</p>
-<p>Figures were checked on January 1, 2027 and don’t update by themselves. Anything marked “reported” still needs an official record behind it. Nothing here is tax or legal advice.</p>
+<p>Weather and airport drive times update live. Other figures were checked on January 1, 2027 and don’t update by themselves. Anything marked “reported” still needs an official record behind it. Nothing here is tax or legal advice.</p>
 <p>Found a mistake? <a href="https://github.com/marino35/shape_chatham/issues/new">Report it on GitHub</a>. You’ll need a free account, and reports are public.</p>
 <details id="privacy" style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;padding-block:8px">Privacy and terms</summary>
 <p>This site has no accounts, no ads and no visitor tracking of its own. What you type in the tax tool stays in your browser.</p>
-<p>To show the page, your browser contacts other companies, which receive technical details such as your IP address. GitHub hosts the site. Google provides the fonts and, when they’re shown, the live drive times. Google’s <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a> apply to those, along with the <a href="https://www.google.com/help/terms_maps/">Google Maps terms</a>.</p>
-<p>The site is free to use and comes with no guarantees. Drive times are estimates, so check conditions and follow road signs.</p></details></div></footer>
+<p>To show the page, your browser contacts other companies, which receive technical details such as your IP address. GitHub hosts the site. The National Weather Service provides the forecast and alerts. Google provides the fonts and, when they’re shown, the live drive times. Google’s <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a> apply to its services, along with the <a href="https://www.google.com/help/terms_maps/">Google Maps terms</a>.</p>
+<p>The site is free to use and comes with no guarantees. Drive times and forecasts are estimates, so check conditions and follow road signs and official warnings.</p></details></div></footer>
 
 <script>{
 const $=i=>document.getElementById(i),fill=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
@@ -347,7 +377,7 @@ const route=()=>{const h=location.hash.slice(1),v=h==='homes';$('homes').hidden=
 const bar=document.querySelector('.bar'),nav=bar.querySelector('nav'),links=[...nav.children];let cur;
 const spy=()=>{bar.classList.toggle('on',scrollY>60);
 const line=bar.getBoundingClientRect().bottom+120,end=innerHeight+scrollY>=document.documentElement.scrollHeight-4;
-let k='';if(!$('homes').hidden)k='homes';else if(end&&scrollY>60)k='people';else for(const i of['vote','news','travel','taxes','housing','dates','people'])if($(i).getBoundingClientRect().top<=line)k=i==='housing'?'homes':i;
+let k='';if(!$('homes').hidden)k='homes';else if(end&&scrollY>60)k='people';else for(const i of['vote','news','weather','travel','taxes','housing','dates','people'])if($(i).getBoundingClientRect().top<=line)k=i==='housing'?'homes':i;
 if(scrollY<60&&k!=='homes')k='';if(k===cur)return;cur=k;
 for(const a of links){const y=a.hash==='#'+k;y?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(y)nav.scrollLeft=a.offsetLeft-nav.offsetLeft-(nav.clientWidth-a.offsetWidth)/2}if(!k)nav.scrollLeft=0};
 addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);
@@ -379,6 +409,59 @@ $('dt').innerHTML=[['To the airport',o],['Back to Chatham',h]].map(([n,l])=>{con
 $('dn').textContent=`As of ${new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'})}, if you leave now. Green adds less than 5 minutes to a clear road, yellow 5 to 14, red 15 or more. Measured between Chatham station and the terminals.`;
 $('rc').style.setProperty('--rc',`var(--${lvl(o.x)[0]})`);dv.hidden=false}catch{dv.hidden=true;$('rc').style.setProperty('--rc','light-dark(#14282b,#eaf1ee)')}busy=0};
 if(/^https?:$/.test(location.protocol))fetch('traffic-key.txt').then(q=>q.ok?q.text():'').then(k=>{k=k.trim();if(!/^[\w-]{20,80}$/.test(k))return;key=k;new IntersectionObserver(e=>{seen=e.at(-1).isIntersecting;drive()}).observe($('rc'));document.addEventListener('visibilitychange',drive)}).catch(()=>{});
+// Weather: National Weather Service, loaded by each visitor's browser
+const NW='https://api.weather.gov/',FP='https://forecast.weather.gov/MapClick.php?lat=40.7401&lon=-74.3848',AP2='https://forecast.weather.gov/showsigwx.php?warnzone=NJZ008&warncounty=NJC027&firewxzone=NJZ008&local_place1=Chatham%20NJ',NY='America/New_York';
+const esc=x=>String(x).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`),cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
+const today=()=>new Date().toLocaleDateString('en-CA',{timeZone:NY}),wd=(k,o={weekday:'long'})=>new Date(k+'T12:00Z').toLocaleDateString('en-US',{timeZone:'UTC',...o}),addD=(k,n)=>new Date(Date.parse(k+'T12:00Z')+n*864e5).toISOString().slice(0,10);
+const clock=d=>new Date(d).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:NY}).replace(':00','').replace(/\s?AM/,' a.m.').replace(/\s?PM/,' p.m.').replace(/^12 p\.m\.$/,'noon');
+const whenAt=d=>{const k=new Date(d).toLocaleDateString('en-CA',{timeZone:NY}),n=Math.round((Date.parse(k)-Date.parse(today()))/864e5);return`${n===0?'today':n>0&&n<7?wd(k):wd(k,{weekday:'long',month:'long',day:'numeric'})} at ${clock(d)}`};
+const dot2=x=>x.replace(/\.?$/,'.');
+const get=async u=>{for(let n=0;;n++)try{const q=await fetch(u,{headers:{Accept:'application/geo+json'},signal:AbortSignal.timeout(12e3)});if(!q.ok)throw 0;return await q.json()}catch(e){if(n)throw e;await new Promise(z=>setTimeout(z,1500))}};
+// A warning drawn on a map counts only if its area reaches either town
+const PTS=[[-74.3848,40.7401],[-74.37,40.733],[-74.40,40.745],[-74.40,40.722],[-74.4283,40.7273],[-74.45,40.738],[-74.43,40.708],[-74.455,40.718]];
+const inP=([x,y],g)=>{let c=false;for(let i=0,j=g.length-1;i<g.length;j=i++){const[a,b]=g[i],[d,e]=g[j];if((b>y)!==(e>y)&&x<(d-a)*(y-b)/(e-b)+a)c=!c}return c};
+const near=g=>{if(!g)return true;const P=g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:null;return!P||P.some(([o])=>PTS.some(p=>inP(p,o))||o.some(([x,y])=>x>-74.465&&x<-74.36&&y>40.7&&y<40.752))};
+let AL=null,bad=false;
+const showA=()=>{const now=Date.now(),L=(AL||[]).filter(a=>!(Date.parse(a.ends||a.expires)<now)),rank=a=>/Emergency|Warning/.test(a.event)?0:/Watch/.test(a.event)?1:2;
+const seen=new Set,U=L.sort((a,b)=>rank(a)-rank(b)||Date.parse(a.onset||a.effective)-Date.parse(b.onset||b.effective)).filter(a=>{const k=a.event+a.onset+a.ends;return!seen.has(k)&&seen.add(k)});
+const line=a=>{const st=Date.parse(a.onset||a.effective);return[st>now?dot2(`Starts ${whenAt(st)}`):'In effect now.',a.ends?dot2(`Ends ${whenAt(a.ends)}`):''].join(' ')};
+const h=U.slice(0,3).map((a,i)=>`<div class="al1${rank(a)?'':' w'}"><div class="in"><strong>${esc(a.event)}</strong><span>${line(a)}</span>${i===Math.min(U.length,3)-1?`<a href="${AP2}">${U.length>1?`See all ${U.length} official alerts`:'See the official alert'}</a>`:''}</div></div>`).join('')+(bad?`<div class="al1 n"><div class="in"><span>We couldn’t check for storm alerts just now.</span><a href="${FP}">Check the National Weather Service</a></div></div>`:'');
+if($('wa').dataset.h!==h){$('wa').innerHTML=h;$('wa').dataset.h=h}
+$('wt').textContent=bad?'We couldn’t check for alerts.':U.length?'':`No storm alerts for Chatham as of ${clock(chk)}.`.replace('..','.')};
+let chk=0,ta=0,tf0=0;
+const alerts=async()=>{if(document.hidden||Date.now()-ta<24e4)return;ta=Date.now();try{const j=await get(NW+'alerts/active?zone=NJZ008,NJC027');if(!Array.isArray(j.features))throw 0;
+AL=j.features.filter(f=>near(f.geometry)).map(f=>f.properties).filter(a=>a.status==='Actual'&&a.messageType!=='Cancel'&&/Warning|Watch|Advisory|Alert|Statement|Emergency/.test(a.event)&&!/Test/.test(a.event));bad=false;chk=Date.now()}catch{bad=true}showA();settle()};
+// Forecast
+const KD=[['thunderstorms',/thunder|t-?storm/],['snow',/snow|flurr|blizzard/],['sleet',/sleet/],['freezing rain',/freezing (rain|drizzle)/],['rain',/rain|shower|drizzle/],['a wintry mix',/wintry mix/]];
+const kinds=p=>{let t=(p.shortForecast+'. '+p.detailedForecast).toLowerCase().replace(/(patchy|areas of|widespread)? ?(blowing|drifting) snow/g,'').replace(/snow showers?/g,'snow');const fz=KD[3][1].test(t),b=t.replace(/freezing (rain|drizzle)/g,'');const k=KD.filter(([n,x])=>n==='freezing rain'?fz:x.test(b)).map(x=>x[0]);return k.length?k:[p.temperature<36?'snow':'rain']};
+const pop=p=>Math.round((p.probabilityOfPrecipitation?.value||0)/10)*10,uni=a=>KD.map(x=>x[0]).filter(k=>a.some(p=>kinds(p).includes(k)));
+const list=(k,w)=>k.length<2?k[0]:k.slice(0,-1).join(', ')+` ${w} `+k.at(-1);
+const lv=m=>m<30?0:m<60?1:m<80?2:3,top=a=>{const m=Math.max(...a.map(pop));return a.filter(p=>lv(pop(p))===lv(m))};
+const like=(a,m=Math.max(...a.map(pop)))=>{const k=uni(top(a)),l=list(k,'or');return m<30?`Slight chance of ${l}`:cap(l)+(m<60?' possible':m<80?' likely':' expected')};
+const extra=a=>{const t=uni(top(a)),o=a.filter(p=>!top(a).includes(p)),k=uni(o).filter(x=>!t.includes(x));return k.length?[cap(list(k,'or'))+' also possible',o.filter(p=>kinds(p).some(x=>k.includes(x)))[0]]:null};
+const sents=p=>p.detailedForecast.split(/\.\s+(?=[A-Z])/).map(x=>x.replace(/\.$/,'').replace(/(\d)\s?([ap])m\b/g,'$1\u00a0$2.m.'));
+const dot=dot2,amt=p=>sents(p).filter(x=>/accumulation|amounts?\b/i.test(x)).map(x=>cap(x.replace(/^New ([a-z]+) accumulation of (.+?) possible$/,'$2 of $1').replace(/^New /,''))),gust=p=>{const m=/gusts as high as (\d+) mph/.exec(p.detailedForecast);return m&&+m[1]>=35?`Gusts up to ${m[1]} mph`:''};
+const says=p=>sents(p).filter(x=>!/^Chance of precip/.test(x)&&(KD.some(([,q])=>q.test(x.toLowerCase()))||/accumulation|amounts?\b|gusts as high|severe|storms? could/i.test(x))).map(dot).join(' ');
+const icon=(p,wet)=>{if(wet){const k=uni(wet),c=k.some(x=>/snow|sleet|freezing|mix/.test(x));return k.includes('thunderstorms')?'storm':c&&k.includes('rain')||k.some(x=>/sleet|freezing|mix/.test(x))?'mix':c?'snow':'rain'}const t=p.shortForecast.toLowerCase();return/partly|mostly (sunny|clear)/.test(t)?p.isDaytime||/partly/.test(t)?'part':'moon':/sunny|clear/.test(t)?p.isDaytime?'sun':'moon':'cloud'};
+const showF=(P,T)=>{const key=p=>{const k=p.startTime.slice(0,10);return!p.isDaytime&&+p.startTime.slice(11,13)<12?addD(k,-1):k};
+const nm=p=>{const k=key(p);return p.isDaytime?k===T?'today':wd(k):k===T?'tonight':k<T?'overnight':wd(k)+' night'};
+const at=P.findIndex(p=>pop(p)>=30);let H;
+if(at<0){const s=P.find(p=>pop(p)>=20),e=wd(key(P.at(-1)));H=`<b>${s?`Only a slight chance of ${list(uni(P.filter(p=>pop(p)>=20)),'or')} through ${e}`:`No rain or snow in the forecast through ${e}`}</b>`}
+else{let z=at;while(z+1<P.length&&pop(P[z+1])>=30)z++;const E=P.slice(at,z+1),n=E.length;H=`<b>${esc(like(E))} ${nm(E[0])}${n>1?` ${n>2?'through':'and'} ${nm(E.at(-1))}`:''}</b>`+E.slice(0,2).map(p=>`<p>${n>1?`${cap(nm(p))}: `:''}${esc(says(p)||dot(p.detailedForecast))}</p>`).join('');
+const X=extra(E);if(X)H+=`<p><strong>${esc(X[0])} ${nm(X[1])}.</strong></p>`;
+const cold=p=>pop(p)>=30&&kinds(p).some(k=>/snow|sleet|freezing|mix/.test(k));if(!E.some(cold)){const c=P.slice(z+1).find(cold);if(c)H+=`<p><strong>Then ${esc(like([c]).replace(/^./,m=>m.toLowerCase()))} ${nm(c)}.</strong></p>`}}
+$('nx').innerHTML=H+`<p class="acts"><a class="go" href="${FP}">See the full forecast</a></p>`;
+const G=[];for(const p of P){const k=key(p);G.at(-1)?.k===k?G.at(-1).p.push(p):G.push({k,p:[p]})}
+$('wk').innerHTML=G.slice(0,7).map(({k,p})=>{const d=p.find(x=>x.isDaytime),n=p.find(x=>!x.isDaytime),m=Math.max(...p.map(pop)),wet=m>=20?p.filter(x=>pop(x)>=(m>=30?30:20)):null,only=wet&&d&&wet.every(x=>!x.isDaytime),a=p.flatMap(x=>{const y=amt(x);return y.map(t=>dot(p.filter(z=>amt(z).length).length>1?`${x.isDaytime?'Day':'Night'}: ${t.charAt(0).toLowerCase()+t.slice(1)}`:t))}),g=p.map(gust).filter(Boolean).sort().at(-1);
+const nmz=k<T?'<i class="lg">Overnight</i><i class="sh">Now</i>':k===T?d?'Today':'Tonight':`<i class="lg">${wd(k)}</i><i class="sh">${wd(k,{weekday:'short'})}</i>`,ex=wet&&extra(wet),more=[wet?`${m}% chance.`:'',ex?`${ex[0]}${d&&!ex[1].isDaytime?' at night':''}.`:'',...a,g?g+'.':''].filter(Boolean).join(' ');
+return`<li><strong>${nmz}<small>${wd(k,{month:'short',day:'numeric'})}</small></strong><svg aria-hidden="true"><use href="#w-${icon(p[0],wet)}"/></svg><div><p${wet&&m>=30?' class="wet"':''}>${esc(wet?like(wet)+(only?k===T?' tonight':' at night':''):cap(p[0].shortForecast.toLowerCase()))}</p>${more?`<p>${esc(more)}</p>`:''}</div><div class="hl">${d?`<b><span class="vh">High </span>${+d.temperature}°</b>`:''}${n?`<small>Low ${+n.temperature}°</small>`:''}</div></li>`}).join('')};
+const fail=()=>{$('wk').innerHTML='';$('wk').style.minHeight='0';$('nx').innerHTML=`<b>The forecast isn’t loading right now</b><p>You can still read it on the National Weather Service’s page for Chatham.</p><p class="acts"><a class="go" href="${FP}">See the full forecast</a></p>`};
+const forecast=async()=>{if(document.hidden||Date.now()-tf0<18e5)return;tf0=Date.now();try{let j;try{j=await get(NW+'gridpoints/PHI/71,118/forecast')}catch{j=await get((await get(NW+'points/40.7401,-74.3848')).properties.forecast)}
+const q=j.properties,P=q.periods.filter(p=>Date.parse(p.endTime)>Date.now()&&Number.isFinite(p.temperature));if(P.length<4||Date.now()-Date.parse(q.updateTime)>1296e5)throw 0;$('wk').style.minHeight='';showF(P,today())}catch{fail();tf0=Date.now()-15e5}settle()};
+// If the page opened at a section, stay there when weather above it changes height
+let moved=0;for(const e of['wheel','touchstart','keydown','pointerdown'])addEventListener(e,()=>moved=1,{once:true,passive:true});
+const settle=()=>{const h=location.hash.slice(1);if(!moved&&h&&h!=='homes'&&$(h))$(h).scrollIntoView()};
+const wxs=()=>{alerts();forecast()};wxs();setInterval(wxs,6e4);document.addEventListener('visibilitychange',wxs);
 fill('gv',[['Borough Council',[['Carolyn Dempsey, mayor',2027],['Nicholas C. Eck',2029],['Miles Gilmore',2028],['Katherine Hay',2027],['Arianna “Sophia” Hull',2029],['Karen Koronkiewicz',2028],['Jocelyn Mathiasen',2027]],'Eck and Hull won seats in November.'],['Township Committee',[['Craig Alperowitz',2027],['Michael Choi',2028],['Stacey Ewald',2028],['Martin McHugh',2029],['Jennifer Rowland',2029]],'Rowland was mayor in 2026. The 2027 mayor isn’t confirmed yet.'],['School board',[['Sally Allen, Township',2027],['Ann Ciccarelli, Borough',2027],['Chris Delsandro, Borough',2028],['Katherine Peck, Township',2027],['Susan Ross, Township',2028],['Michael Ryan, Borough',2029],['Bradley Smith, Township',2029],['Jill Critchley Weber, Borough',2029],['Yinglu Zhang, Township',2028]],'Ryan, Smith and Weber won new terms in November. The district lists Ciccarelli as president and Ross as vice president. We haven’t confirmed the 2027 officers.']],([t,l,n])=>`<div><h3>${t}</h3><ul>${l.map(([a,b])=>`<li>${a}<span>${b}</span></li>`).join('')}</ul><p style="font-size:15px;margin-top:12px;color:var(--soft)">${n}</p></div>`);
 const V0=3513808400,V1=6064565000,K=V0/V1,mu=13208490.46/V0*100,lib=1577786.55/V0*100;
 const T={b:{r:[['Schools',1.112,'s'],['Borough government',.323,'t'],['County',.27,'c'],['Library',.039]],bond:.045,k:1},t:{r:[['Schools and county',2.173-mu-lib-.015,'s'],['Township government',mu,'t'],['Library',lib],['Open space',.015]],bond:.056,k:K}};
