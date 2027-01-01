@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Shape Chatham</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<meta name="apple-mobile-web-app-title" content="Shape Chatham">
+<meta name="theme-color" content="#f9b99a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#13343d" media="(prefers-color-scheme: dark)">
 <meta name="claude:search" content="A local civic homepage for Chatham Borough and Chatham Township, New Jersey. It leads with the January 26 school bond vote and has a calculator that estimates a 2027 property tax bill for either town. It also has a local news section, a live weather forecast with storm alerts, a travel section on trains to New York, station parking and the drive to Newark Airport, and covers the Township revaluation, tax rates, every planned housing site on its own view, meeting dates and who sits on each governing body. It opens with an illustrated winter valley with a train crossing a river, above charts and linked sources. Also a town dashboard, voter guide or local news page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Roboto&display=swap">
@@ -53,9 +59,9 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 .lb{font:700 21px "Schibsted Grotesk",system-ui,sans-serif;fill:#14282b}.tag{fill:#fff}
 </style>
 <style>
-#wa{font-size:16px;line-height:1.35}#wa .al1{background:#f6c945;color:#14282b}#wa .al1.w{background:#a82320;color:#fff}#wa .al1.n{background:light-dark(#14282b,#eaf1ee);color:light-dark(#fff,#14282b)}#wa .al1+.al1{border-top:1px solid currentColor}
-#wa .in{display:flex;flex-wrap:wrap;align-items:center;gap:2px 20px;padding-block:9px}#wa strong{font-size:18px;font-weight:800}#wa a{font-weight:700;padding-block:6px;margin-left:auto}@media(max-width:700px){#wa a{margin-left:0;flex-basis:100%}}
-#wa :focus-visible{outline-color:currentColor}
+.wab{font-size:16px;line-height:1.35}.wab .al1{background:#f6c945;color:#14282b}.wab .al1.w{background:#a82320;color:#fff}.wab .al1.n{background:light-dark(#14282b,#eaf1ee);color:light-dark(#fff,#14282b)}.wab .al1+.al1{border-top:1px solid currentColor}.wab button{margin-left:auto;min-height:36px;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}@media(max-width:700px){.wab button{margin-left:0}}
+.wab .in{display:flex;flex-wrap:wrap;align-items:center;gap:2px 20px;padding-block:9px}.wab strong{font-size:18px;font-weight:800}.wab a{font-weight:700;padding-block:6px;margin-left:auto}@media(max-width:700px){.wab a{margin-left:0;flex-basis:100%}}
+.wab :focus-visible{outline-color:currentColor}
 #weather{background:light-dark(#d9e9ee,#0f2f3b)}#weather .src{color:inherit;opacity:.86}
 .wx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:30px clamp(36px,6vw,84px);margin-top:26px;align-items:start}@media(max-width:860px){.wx{grid-template-columns:minmax(0,1fr)}}
 .nx b{display:block;font-size:clamp(25px,3vw,34px);line-height:1.13;font-weight:800;letter-spacing:-.015em;text-wrap:balance}.nx p{margin-top:12px}.nx .acts{margin-top:20px}
@@ -76,7 +82,8 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 <symbol id="w-mix" viewBox="0 0 32 32"><use class="i-c" href="#i-cl"/><path class="i-l" d="M9 24l-1.500 4M23 24l-1.500 4"/><path class="i-l" d="M16 24.500v4M14.200 25.500l3.600 2M17.800 25.500l-3.600 2" style="stroke-width:1.500"/></symbol>
 <symbol id="w-storm" viewBox="0 0 32 32"><use class="i-c" href="#i-cl"/><path class="i-b" d="M17 18l-5 7h4l-2 6 6-8h-4l3-5Z"/></symbol>
 </defs></svg>
-<div id="wa" role="region" aria-label="Storm alerts" aria-live="polite"></div>
+<div id="sv" class="wab" role="status"></div>
+<div id="wa" class="wab" role="region" aria-label="Storm alerts" aria-live="polite"></div>
 <div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><nav aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#weather">Weather</a><a href="#travel">Getting around</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#people">Who decides</a></nav><button id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 13V1M2 6l5-5 5 5"/></svg>Top</button></div></div>
 <main id="home">
 <header class="hero">
@@ -130,6 +137,12 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 <g><rect class="tag" x="1076" y="372" width="148" height="32" rx="4"/><text class="lb" x="1150" y="395" text-anchor="middle">Main Street</text></g>
 </svg>
 </header>
+<style>
+#hs{background:light-dark(#fff1cf,#1d3b40)}#hs .in{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 16px;padding-block:18px;align-items:start}#hs img{width:56px;height:56px;border-radius:13px;display:block}
+#hs b{font-size:19px;line-height:1.25;font-weight:800}#hs p{font-size:16px;margin-top:3px}#hs svg{width:17px;height:19px;vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#hs button{min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+</style>
+<aside id="hs" aria-label="Add this site to your Home Screen" hidden><div class="in"><img src="icon-180.png" alt="" width="56" height="56"><div><b>Keep Shape Chatham on your iPhone</b><p>Tap Share <svg viewBox="0 0 17 19" aria-hidden="true"><path d="M8.500 12V1.500M5 4.500l3.500-3.500L12 4.500M5 7.500H2v10h13v-10h-3"/></svg>, then “Add to Home Screen.” If you don’t see Share, tap the three dots first.</p><button type="button" id="hx">Don’t show this again</button></div></div></aside>
 
 <style>
 #vote{background:var(--teal);color:#fff}#vote .src{color:#c4d9d6}#vote :focus-visible{outline-color:#f4d684}
@@ -343,7 +356,7 @@ footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-s
 <p>Weather and airport drive times update live. Other figures were checked on January 1, 2027 and don’t update by themselves. Anything marked “reported” still needs an official record behind it. Nothing here is tax or legal advice.</p>
 <p>Found a mistake? <a href="https://github.com/marino35/shape_chatham/issues/new">Report it on GitHub</a>. You’ll need a free account, and reports are public.</p>
 <details id="privacy" style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;padding-block:8px">Privacy and terms</summary>
-<p>This site has no accounts and no ads. What you type in the tax tool stays in your browser.</p>
+<p>This site has no accounts and no ads. What you type in the tax tool stays in your browser. Your browser also saves a copy of this page so it can open without a signal.</p>
 <p>We count visits with <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a> to see how many people use the site. It doesn’t use cookies. It records the page, the site you came from, your browser, your country and your language, and it doesn’t store your IP address. <button type="button" id="nc" class="lk" hidden>Don’t count my visits</button></p>
 <p>To show the page, your browser contacts other companies, which receive technical details such as your IP address. GitHub hosts the site. The National Weather Service provides the forecast and alerts. Google provides the fonts and, when they’re shown, the live drive times. Google’s <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a> apply to its services, along with the <a href="https://www.google.com/help/terms_maps/">Google Maps terms</a>.</p>
 <p>The site is free to use and comes with no guarantees. Drive times and forecasts are estimates, so check conditions and follow road signs and official warnings.</p></details></div></footer>
@@ -410,6 +423,7 @@ $('dt').innerHTML=[['To the airport',o],['Back to Chatham',h]].map(([n,l])=>{con
 $('dn').textContent=`As of ${new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'})}, if you leave now. Green adds less than 5 minutes to a clear road, yellow 5 to 14, red 15 or more. Measured between Chatham station and the terminals.`;
 $('rc').style.setProperty('--rc',`var(--${lvl(o.x)[0]})`);dv.hidden=false}catch{dv.hidden=true;$('rc').style.setProperty('--rc','light-dark(#14282b,#eaf1ee)')}busy=0};
 if(/^https?:$/.test(location.protocol))fetch('traffic-key.txt').then(q=>q.ok?q.text():'').then(k=>{k=k.trim();if(!/^[\w-]{20,80}$/.test(k))return;key=k;new IntersectionObserver(e=>{seen=e.at(-1).isIntersecting;drive()}).observe($('rc'));document.addEventListener('visibilitychange',drive)}).catch(()=>{});
+const SV=document.documentElement.dataset.saved;
 // Weather: National Weather Service, loaded by each visitor's browser
 const NW='https://api.weather.gov/',FP='https://forecast.weather.gov/MapClick.php?lat=40.7401&lon=-74.3848',AP2='https://forecast.weather.gov/showsigwx.php?warnzone=NJZ008&warncounty=NJC027&firewxzone=NJZ008&local_place1=Chatham%20NJ',NY='America/New_York';
 const esc=x=>String(x).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`),cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
@@ -426,7 +440,7 @@ let AL=null,bad=false;
 const showA=()=>{const now=Date.now(),L=(AL||[]).filter(a=>!(Date.parse(a.ends||a.expires)<now)),rank=a=>/Emergency|Warning/.test(a.event)?0:/Watch/.test(a.event)?1:2;
 const seen=new Set,U=L.sort((a,b)=>rank(a)-rank(b)||Date.parse(a.onset||a.effective)-Date.parse(b.onset||b.effective)).filter(a=>{const k=a.event+a.onset+a.ends;return!seen.has(k)&&seen.add(k)});
 const line=a=>{const st=Date.parse(a.onset||a.effective);return[st>now?dot2(`Starts ${whenAt(st)}`):'In effect now.',a.ends?dot2(`Ends ${whenAt(a.ends)}`):''].join(' ')};
-const h=U.slice(0,3).map((a,i)=>`<div class="al1${rank(a)?'':' w'}"><div class="in"><strong>${esc(a.event)}</strong><span>${line(a)}</span>${i===Math.min(U.length,3)-1?`<a href="${AP2}">${U.length>1?`See all ${U.length} official alerts`:'See the official alert'}</a>`:''}</div></div>`).join('')+(bad?`<div class="al1 n"><div class="in"><span>We couldn’t check for storm alerts just now.</span><a href="${FP}">Check the National Weather Service</a></div></div>`:'');
+const h=U.slice(0,3).map((a,i)=>`<div class="al1${rank(a)?'':' w'}"><div class="in"><strong>${esc(a.event)}</strong><span>${line(a)}</span>${i===Math.min(U.length,3)-1?`<a href="${AP2}">${U.length>1?`See all ${U.length} official alerts`:'See the official alert'}</a>`:''}</div></div>`).join('')+(bad&&!SV?`<div class="al1 n"><div class="in"><span>We couldn’t check for storm alerts just now.</span><a href="${FP}">Check the National Weather Service</a></div></div>`:'');
 if($('wa').dataset.h!==h){$('wa').innerHTML=h;$('wa').dataset.h=h}
 $('wt').textContent=bad?'We couldn’t check for alerts.':U.length?'':`No storm alerts for Chatham as of ${clock(chk)}.`.replace('..','.')};
 let chk=0,ta=0,tf0=0;
@@ -484,6 +498,15 @@ $('rs').addEventListener('click',()=>{tf.reset();calc()});calc();
 const left=Math.round((new Date(2027,0,26)-day)/864e5);
 if(left>0){$('cd').textContent=left+(left===1?' day':' days');$('cdt').textContent='to go. Tuesday, January 26, 7 a.m. to 8 p.m.'}else if(left===0){$('cd').textContent='Today';$('cdt').textContent='Polls are open 7 a.m. to 8 p.m.'}else{$('ap').hidden=true;$('cdt').textContent='Voting has ended. Check the county for results.';$('hh').textContent='Every home in Chatham Township is getting a new tax value';$('hp').textContent='The estimated tax rate falls from 2.173 to about 1.259 in 2027. That doesn’t mean your bill will fall. It depends on how much your own value rose.';$('hg').textContent='Estimate your tax bill';$('hg').href='#taxes';$('ha').textContent='School vote details';$('ha').href='#vote'}
 route();spy();
+// Home Screen app: saved copy for no signal, install tip for iPhone, and a refresh when reopened after an hour
+const LIVE=location.hostname==='marino35.github.io',APP=navigator.standalone===true||matchMedia('(display-mode:standalone)').matches,UA=navigator.userAgent,T0=Date.now();
+if(SV){$('sv').innerHTML=`<div class="al1 n"><div class="in"><span>${dot2(`You’re seeing a copy saved ${whenAt(SV)}`)} Weather, storm alerts and drive times need a connection.</span><button type="button">Try again</button></div></div>`;$('sv').querySelector('button').addEventListener('click',()=>location.reload())}
+if(LIVE&&'serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+let hid=false;try{hid=localStorage.getItem('no-tip')==='1'}catch{}
+if(LIVE&&/iPhone/.test(UA)&&!/FBAN|FBAV|Instagram|Line\/|GSA\//.test(UA)&&!APP&&!hid&&!SV)$('hs').hidden=false;
+$('hx').addEventListener('click',()=>{$('hs').hidden=true;try{localStorage.setItem('no-tip','1')}catch{}});
+let typed=false;tf.addEventListener('input',()=>typed=true);
+document.addEventListener('visibilitychange',()=>{if(APP&&!document.hidden&&!typed&&navigator.onLine&&Date.now()-T0>36e5)location.reload()});
 // Visit counter: GoatCounter, no cookies. GC is the account name, which is public. Leave it empty to turn counting off.
 const GC='shapechatham',NC='no-count',off=()=>{try{return localStorage.getItem(NC)==='1'}catch{return false}},seenP=new Set;
 const count=()=>{const p=$('homes').hidden?'/':'/housing';if(!GC||location.hostname!=='marino35.github.io'||seenP.has(p)||off()||navigator.webdriver||navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;

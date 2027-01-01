@@ -1,0 +1,17 @@
+{
+  "id": "/shape_chatham/",
+  "name": "Shape Chatham",
+  "short_name": "Shape Chatham",
+  "description": "Local votes, news, weather, travel, taxes and housing for Chatham Borough and Chatham Township, New Jersey.",
+  "lang": "en-US",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9b99a",
+  "theme_color": "#f9b99a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
