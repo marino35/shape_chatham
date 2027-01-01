@@ -6,7 +6,7 @@
 <title>Shape Chatham</title>
 <meta name="claude:search" content="A local civic homepage for Chatham Borough and Chatham Township, New Jersey. It leads with the January 26 school bond vote and has a calculator that estimates a 2027 property tax bill for either town. It also has a local news section, a travel section on trains to New York, station parking and the drive to Newark Airport, and covers the Township revaluation, tax rates, every planned housing site on its own view, meeting dates and who sits on each governing body. It opens with an illustrated winter valley with a train crossing a river, above charts and linked sources. Also a town dashboard, voter guide or local news page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Roboto&display=swap">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#fff,#0b1f24);--ink:light-dark(#14282b,#eaf1ee);--soft:light-dark(#4b5f61,#a9bcb9);--line:light-dark(#c9d3d1,#2b464b);
@@ -155,11 +155,15 @@ details{margin-top:26px;border-top:1px solid #4d7d80;border-bottom:1px solid #4d
 #travel{background:light-dark(#efe3d2,#102a31)}#travel .src{color:inherit;opacity:.86}
 .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px clamp(36px,6vw,84px);margin-top:34px}
 .ways h3{font-size:clamp(23px,2.5vw,29px);line-height:1.14;font-weight:800;letter-spacing:-.012em}
-.rt{display:flex;margin:22px 0 24px}.rt li{flex:1;position:relative;padding-top:28px;font-size:15px;line-height:1.25;font-weight:500;padding-right:8px}
+.rt{--g:light-dark(#1c7a3e,#6fd08f);--y:light-dark(#c98f00,#f6c945);--r:light-dark(#b92b27,#f0786c);display:flex;margin:22px 0 24px}.rt li{flex:1;position:relative;padding-top:28px;font-size:15px;line-height:1.25;font-weight:500;padding-right:8px}
 .rt li::before{content:"";position:absolute;left:0;top:7px;width:100%;height:6px;background:var(--rc)}.rt li:last-child{flex:0 0 auto}.rt li:last-child::before{width:9px}
 .rt li::after{box-sizing:border-box;content:"";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;border:4px solid var(--rc);background:light-dark(#efe3d2,#102a31)}.rt li:first-child::after,.rt li:last-child::after{background:var(--rc)}.rt li:first-child,.rt li:last-child{font-weight:700}
 .rt.car li:nth-child(2)::after,.rt.car li:nth-child(3)::after{border-radius:4px}
-.ways .acts{margin-bottom:10px}.al{margin-top:16px}.al li{border-top:1px solid light-dark(#b9a88f,#35525a);padding:14px 0 16px}.al h4{margin:0;font-size:18px;line-height:1.3;font-weight:700}.al p{font-size:16px;margin-top:4px}.al .flag{margin-top:8px}
+.ways .acts{margin-bottom:10px}
+.dv{--g:light-dark(#1c7a3e,#6fd08f);--y:light-dark(#f2b705,#f6c945);--r:light-dark(#b92b27,#f0786c);margin:0 0 20px;border:2px solid currentColor;border-radius:8px;padding:6px 18px 12px}
+.dv dl{display:grid;gap:0}.dv dl div{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;padding:12px 0;border-bottom:1px solid light-dark(#b9a88f,#35525a)}.dv dt{flex:1 1 120px;font-size:16px}.dv dd{display:flex;align-items:center;gap:12px}.dv b{font-size:30px;line-height:1;font-weight:800;letter-spacing:-.015em;white-space:nowrap}
+.dv .pill{min-width:104px;text-align:center;font-size:14px;line-height:1.2;font-weight:700;padding:6px 10px;border-radius:4px}.pill.g{background:var(--g);color:light-dark(#fff,#0b1f24)}.pill.y{background:var(--y);color:#14282b}.pill.r{background:var(--r);color:light-dark(#fff,#0b1f24)}
+.gm{display:block;margin-top:8px;font:400 14px/1.3 Roboto,Arial,sans-serif;color:light-dark(#1f1f1f,#fff);white-space:nowrap}.dv p{font-size:14px;line-height:1.45;margin-top:10px}.al{margin-top:16px}.al li{border-top:1px solid light-dark(#b9a88f,#35525a);padding:14px 0 16px}.al h4{margin:0;font-size:18px;line-height:1.3;font-weight:700}.al p{font-size:16px;margin-top:4px}.al .flag{margin-top:8px}
 .pk{margin-top:44px;border-top:2px solid currentColor;padding-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px clamp(28px,4vw,56px)}.pk h3{grid-column:1/-1;font-size:clamp(21px,2.2vw,25px);font-weight:800}.pk strong{display:block;font-size:30px;line-height:1.1;font-weight:800;letter-spacing:-.01em;margin-bottom:4px}.pk div{font-size:16px}
 </style>
 <section id="travel"><div class="in">
@@ -170,7 +174,8 @@ details{margin-top:26px;border-top:1px solid #4d7d80;border-bottom:1px solid #4d
 <p class="acts"><a class="go" href="https://www.njtransit.com/dv-to/Chatham%20Station">See live departures</a><a href="https://www.njtransit.com/travel-alerts-to?tab=Rail&amp;line=MNE">Check train alerts</a></p>
 <ul class="al" id="tr"></ul></div>
 <div><h3>Newark Airport by car</h3>
-<ol class="rt car" style="--rc:var(--red)" aria-label="Usual route from Chatham"><li>Chatham</li><li>Route 24 east</li><li>I-78 east</li><li>Newark<br>Airport</li></ol>
+<ol class="rt car" id="rc" style="--rc:light-dark(#14282b,#eaf1ee)" aria-label="Usual route from Chatham"><li>Chatham</li><li>Route 24 east</li><li>I-78 east</li><li>Newark<br>Airport</li></ol>
+<div class="dv" id="dv" hidden><dl id="dt" aria-live="polite"></dl><p id="dn"></p><span class="gm" translate="no">Google Maps</span></div>
 <p class="acts"><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;origin=Chatham%2C%20NJ%2007928&amp;destination=Newark%20Liberty%20International%20Airport&amp;travelmode=driving">See live drive time</a><a href="https://511nj.org/">Check road alerts</a></p>
 <ul class="al" id="ar"></ul></div>
 </div>
@@ -306,7 +311,11 @@ footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-s
 <footer><div class="in"><b>Shape Chatham</b>
 <p>An independent, resident-run site. Not affiliated with Chatham Borough, Chatham Township or the School District of the Chathams.</p>
 <p>Figures were checked on January 1, 2027 and don’t update by themselves. Anything marked “reported” still needs an official record behind it. Nothing here is tax or legal advice.</p>
-<p>Found a mistake? <a href="https://github.com/marino35/shape_chatham/issues/new">Report it on GitHub</a>. You’ll need a free account, and reports are public.</p></div></footer>
+<p>Found a mistake? <a href="https://github.com/marino35/shape_chatham/issues/new">Report it on GitHub</a>. You’ll need a free account, and reports are public.</p>
+<details id="privacy" style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;padding-block:8px">Privacy and terms</summary>
+<p>This site has no accounts, no ads and no visitor tracking of its own. What you type in the tax tool stays in your browser.</p>
+<p>To show the page, your browser contacts other companies, which receive technical details such as your IP address. GitHub hosts the site. Google provides the fonts and, when they’re shown, the live drive times. Google’s <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a> apply to those, along with the <a href="https://www.google.com/help/terms_maps/">Google Maps terms</a>.</p>
+<p>The site is free to use and comes with no guarantees. Drive times are estimates, so check conditions and follow road signs.</p></details></div></footer>
 
 <script>{
 const $=i=>document.getElementById(i),fill=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
@@ -360,6 +369,16 @@ fill('tr',due([
 fill('ar',due([
 ['Meeting the train? AirTrain shutdowns may return after January 15','Construction paused for the holidays. In 2026, weekday work cut the AirTrain off from the airport’s train station from 5 a.m. to 3 p.m., with shuttle buses instead. Allow at least 15 extra minutes.','Reported, 2027 hours not announced'],
 ['Taking the train to the airport?','The AirTrain costs $8.75 if you don’t already have an NJ Transit or Amtrak ticket. It doesn’t reach Terminal A directly, so allow for a 15-minute walk or a short shuttle ride.']]),alr);
+const pt=(a,b)=>({location:{latLng:{latitude:a,longitude:b}}}),CH=pt(40.740137,-74.384812),AP=pt(40.6906,-74.1776),dv=$('dv');let key='',seen=0,last=0,busy=0;
+const trip=async()=>{const q=await fetch('https://routes.googleapis.com/directions/v2:computeRoutes?key='+key,{method:'POST',headers:{'Content-Type':'application/json','X-Goog-FieldMask':'routes.legs.duration,routes.legs.staticDuration'},body:JSON.stringify({origin:CH,intermediates:[AP],destination:CH,travelMode:'DRIVE',routingPreference:'TRAFFIC_AWARE'})});if(!q.ok)throw 0;
+const l=(await q.json()).routes[0].legs.map(m=>{const t=Math.round(parseInt(m.duration)/60),c=Math.round(parseInt(m.staticDuration)/60);if(!(t>0&&c>0))throw 0;return{t,x:Math.max(0,t-c)}});if(l.length!==2)throw 0;return l};
+const lvl=x=>x<5?['g','Light traffic']:x<15?['y','Slow']:['r','Heavy traffic'];
+const drive=async()=>{if(!key||busy||!seen||document.hidden||Date.now()-last<9e5)return;busy=1;last=Date.now();
+try{const[o,h]=await trip();
+$('dt').innerHTML=[['To the airport',o],['Back to Chatham',h]].map(([n,l])=>{const[c,w]=lvl(l.x);return`<div><dt>${n}</dt><dd><b>${l.t} min</b><span class="pill ${c}">${w}</span></dd></div>`}).join('');
+$('dn').textContent=`As of ${new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})}, if you leave now. Green adds less than 5 minutes to a clear road, yellow 5 to 14, red 15 or more. Measured between Chatham station and the terminals.`;
+$('rc').style.setProperty('--rc',`var(--${lvl(o.x)[0]})`);dv.hidden=false}catch{dv.hidden=true;$('rc').style.setProperty('--rc','light-dark(#14282b,#eaf1ee)')}busy=0};
+if(/^https?:$/.test(location.protocol))fetch('traffic-key.txt').then(q=>q.ok?q.text():'').then(k=>{k=k.trim();if(!/^[\w-]{20,80}$/.test(k))return;key=k;new IntersectionObserver(e=>{seen=e.at(-1).isIntersecting;drive()}).observe($('rc'));document.addEventListener('visibilitychange',drive)}).catch(()=>{});
 fill('gv',[['Borough Council',[['Carolyn Dempsey, mayor',2027],['Nicholas C. Eck',2029],['Miles Gilmore',2028],['Katherine Hay',2027],['Arianna “Sophia” Hull',2029],['Karen Koronkiewicz',2028],['Jocelyn Mathiasen',2027]],'Eck and Hull won seats in November.'],['Township Committee',[['Craig Alperowitz',2027],['Michael Choi',2028],['Stacey Ewald',2028],['Martin McHugh',2029],['Jennifer Rowland',2029]],'Rowland was mayor in 2026. The 2027 mayor isn’t confirmed yet.'],['School board',[['Sally Allen, Township',2027],['Ann Ciccarelli, Borough',2027],['Chris Delsandro, Borough',2028],['Katherine Peck, Township',2027],['Susan Ross, Township',2028],['Michael Ryan, Borough',2029],['Bradley Smith, Township',2029],['Jill Critchley Weber, Borough',2029],['Yinglu Zhang, Township',2028]],'Ryan, Smith and Weber won new terms in November. The district lists Ciccarelli as president and Ross as vice president. We haven’t confirmed the 2027 officers.']],([t,l,n])=>`<div><h3>${t}</h3><ul>${l.map(([a,b])=>`<li>${a}<span>${b}</span></li>`).join('')}</ul><p style="font-size:15px;margin-top:12px;color:var(--soft)">${n}</p></div>`);
 const V0=3513808400,V1=6064565000,K=V0/V1,mu=13208490.46/V0*100,lib=1577786.55/V0*100;
 const T={b:{r:[['Schools',1.112,'s'],['Borough government',.323,'t'],['County',.27,'c'],['Library',.039]],bond:.045,k:1},t:{r:[['Schools and county',2.173-mu-lib-.015,'s'],['Township government',mu,'t'],['Library',lib],['Open space',.015]],bond:.056,k:K}};
