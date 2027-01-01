@@ -301,7 +301,7 @@ fieldset{border:0;padding:0;margin:0}legend,.fl{font-weight:700;padding:0;displa
 <style>
 .gv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px clamp(28px,4vw,56px);margin-top:32px}
 .gv li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:16px}.gv ul{margin-top:12px}.gv li span{color:var(--soft);text-align:right}
-footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-size:16px;margin-top:12px}footer b{font-size:21px;font-weight:800}footer a:focus-visible{outline-color:#f4d684}
+footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-size:16px;margin-top:12px}footer b{font-size:21px;font-weight:800}.lk{display:block;text-align:left;min-height:32px;padding:4px 0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}footer .lk:focus-visible,footer a:focus-visible{outline-color:#f4d684}
 </style>
 <section id="people"><div class="in">
 <h2>Who decides</h2>
@@ -343,7 +343,8 @@ footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-s
 <p>Weather and airport drive times update live. Other figures were checked on January 1, 2027 and don’t update by themselves. Anything marked “reported” still needs an official record behind it. Nothing here is tax or legal advice.</p>
 <p>Found a mistake? <a href="https://github.com/marino35/shape_chatham/issues/new">Report it on GitHub</a>. You’ll need a free account, and reports are public.</p>
 <details id="privacy" style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;padding-block:8px">Privacy and terms</summary>
-<p>This site has no accounts, no ads and no visitor tracking of its own. What you type in the tax tool stays in your browser.</p>
+<p>This site has no accounts and no ads. What you type in the tax tool stays in your browser.</p>
+<p>We count visits with <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a> to see how many people use the site. It doesn’t use cookies. It records the page, the site you came from, your browser, your country and your language, and it doesn’t store your IP address. <button type="button" id="nc" class="lk" hidden>Don’t count my visits</button></p>
 <p>To show the page, your browser contacts other companies, which receive technical details such as your IP address. GitHub hosts the site. The National Weather Service provides the forecast and alerts. Google provides the fonts and, when they’re shown, the live drive times. Google’s <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a> apply to its services, along with the <a href="https://www.google.com/help/terms_maps/">Google Maps terms</a>.</p>
 <p>The site is free to use and comes with no guarantees. Drive times and forecasts are estimates, so check conditions and follow road signs and official warnings.</p></details></div></footer>
 
@@ -483,6 +484,15 @@ $('rs').addEventListener('click',()=>{tf.reset();calc()});calc();
 const left=Math.round((new Date(2027,0,26)-day)/864e5);
 if(left>0){$('cd').textContent=left+(left===1?' day':' days');$('cdt').textContent='to go. Tuesday, January 26, 7 a.m. to 8 p.m.'}else if(left===0){$('cd').textContent='Today';$('cdt').textContent='Polls are open 7 a.m. to 8 p.m.'}else{$('ap').hidden=true;$('cdt').textContent='Voting has ended. Check the county for results.';$('hh').textContent='Every home in Chatham Township is getting a new tax value';$('hp').textContent='The estimated tax rate falls from 2.173 to about 1.259 in 2027. That doesn’t mean your bill will fall. It depends on how much your own value rose.';$('hg').textContent='Estimate your tax bill';$('hg').href='#taxes';$('ha').textContent='School vote details';$('ha').href='#vote'}
 route();spy();
+// Visit counter: GoatCounter, no cookies. GC is the account name, which is public. Leave it empty to turn counting off.
+const GC='shapechatham',NC='no-count',off=()=>{try{return localStorage.getItem(NC)==='1'}catch{return false}},seenP=new Set;
+const count=()=>{const p=$('homes').hidden?'/':'/housing';if(!GC||location.hostname!=='marino35.github.io'||seenP.has(p)||off()||navigator.webdriver||navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;
+let f='';try{const u=new URL(document.referrer);if(!seenP.size&&u.host!==location.host)f=u.origin+u.pathname}catch{}
+seenP.add(p);new Image().src=`https://${GC}.goatcounter.com/count?${new URLSearchParams({p,t:p==='/'?'Home':'Housing',r:f,rnd:Math.random().toString(36).slice(2)})}`};
+const ncl=()=>$('nc').textContent=off()?'Your visits aren’t counted on this device. Count them again':'Don’t count my visits';
+try{localStorage.getItem(NC);$('nc').hidden=false;ncl()}catch{}
+$('nc').addEventListener('click',()=>{try{off()?localStorage.removeItem(NC):localStorage.setItem(NC,'1')}catch{}ncl()});
+if(document.visibilityState==='visible')count();else document.addEventListener('visibilitychange',()=>count(),{once:true});addEventListener('hashchange',count);
 }</script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
