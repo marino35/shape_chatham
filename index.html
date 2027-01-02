@@ -210,17 +210,31 @@ summary{cursor:pointer;padding:13px 0;font-weight:700;min-height:44px}
 .top1{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px clamp(32px,5vw,72px);align-items:end;margin-top:28px;padding-bottom:36px}
 .top1 h3{font-size:clamp(1.5rem,2.8vw,2rem);line-height:1.12;font-weight:800;letter-spacing:-.012em;text-wrap:balance}.top1 p{margin-top:12px}.top1 a{font-weight:700}
 .sg{display:grid;gap:14px}.sg div{font-size:1rem}.sg b{display:block;font-size:1.875rem;line-height:1.1;font-weight:800}.sg i{display:block;height:24px;margin-top:6px;border-radius:0 4px 4px 0;background:light-dark(#14282b,#f4d684)}
-.ns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 clamp(28px,4vw,56px)}
-.ns li{border-top:2px solid currentColor;padding:14px 0 26px}.ns a{display:block;font-size:1.1875rem;line-height:1.25;font-weight:700;text-decoration:none;padding-block:4px}.ns a:hover{text-decoration:underline}.ns p{font-size:1rem;margin-top:4px}.ns small{display:block;font-size:.875rem;margin-top:8px}
+.mo{border-top:2px solid currentColor;padding-top:22px;font-size:clamp(1.375rem,2.4vw,1.625rem);font-weight:800;letter-spacing:-.01em}#nf{margin:16px 0 20px}
+#nf button,#nm{border-color:currentColor}#nf button[aria-pressed=true]{border-color:var(--ink)}
+.ns{container-type:inline-size;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:0 clamp(32px,5vw,72px)}
+.ns li{display:grid;grid-template-columns:minmax(0,1fr) 76px;gap:0 18px;align-items:start;border-top:1px solid light-dark(#c98a69,#35555f);padding:16px 0 20px}
+.ns small{display:block;font-size:.9375rem;line-height:1.35}.ns small b{font-weight:700}.ns time,.top1 time{white-space:nowrap}.top1 small{display:block;font-size:.9375rem;margin-bottom:6px}.ns h4{margin:0;font-size:1.25rem;line-height:1.24;font-weight:700;letter-spacing:-.005em}.ns h4 a{display:block;text-decoration:none;padding-block:5px}.ns h4 a:hover{text-decoration:underline}.ns p{font-size:1rem;line-height:1.45}
+.ns svg{width:76px;height:76px;border-radius:6px;margin-top:4px;display:block}@media(max-width:460px){.ns li{grid-template-columns:minmax(0,1fr) 64px;gap:0 14px}.ns svg{width:64px;height:64px}}@container (max-width:15em){.ns li{grid-template-columns:minmax(0,1fr)}.ns svg{display:none}}
+#nm{margin-top:6px}.els{margin-top:26px}.els a{font-weight:700;display:inline-block;padding-block:8px}
 </style>
 <section id="news"><div class="in">
 <h2>Local news</h2>
-<div class="top1"><div><h3>Over 600 Borough voters sign petition on pay for the mayor and council</h3>
+<div class="top1"><div><small><b>TAPinto</b>, <time datetime="2026-12-31">Dec. 31</time></small><h3>Over 600 Borough voters sign petition on pay for the mayor and council</h3>
 <p>Former mayor Thaddeus Kobylarz and other residents delivered it on December 31. If enough signatures are verified, the pay would wait for a public vote, likely in November 2027.</p>
 <p>The council approved the option of paying $0 to $3,000 a year on December 14. The Borough says 20 of 25 nearby towns it surveyed offer, allow or have proposed pay. Supporters of the petition say voters should decide.</p>
 <p><a href="https://www.tapinto.net/towns/chatham/sections/government/articles/600-plus-chatham-borough-voters-sign-petition-challenging-whether-mayor-and-council-members-should-have-salaried-positions">Petition story at TAPinto</a><br><a href="https://patch.com/new-jersey/chatham/chatham-borough-approves-pay-mayor-council">Council vote at Patch</a></p></div>
 <div class="sg"><div><b>600+</b>signatures, according to the organizers<i style="width:100%"></i></div><div><b>368</b>valid signatures needed, or 5% of Borough voters<i style="width:61%"></i></div></div></div>
-<ul class="ns" id="nw"></ul>
+<svg hidden><defs>
+<symbol id="a-h" viewBox="0 0 76 76"><path fill="#0e4b50" d="M0 0h76v76H0z"/><path fill="#1f6b6c" d="M0 60h76v16H0z"/><path fill="#f3ece0" d="M12 32 38 16l26 16v5H12zM15 41h7v16h-7zm13 0h7v16h-7zm13 0h7v16h-7zm13 0h7v16h-7zM11 57h54v6H11z"/><circle cx="38" cy="27.500" r="4" fill="#b92b27"/></symbol>
+<symbol id="a-s" viewBox="0 0 76 76"><path fill="#f4d684" d="M0 0h76v76H0z"/><path fill="#cfae52" d="M0 61h76v15H0z"/><path fill="#a5402c" d="M8 37h60v25H8z"/><path fill="#8a3120" d="M26 31 38 21l12 10v31H26z"/><path fill="#14282b" d="M37 8h2v14h-2z"/><path fill="#b92b27" d="M39 8h11l-3 4 3 4H39z"/><path fill="#f3ece0" d="M13 43h7v8h-7zm43 0h7v8h-7zM34 32h8v8h-8zM33 47h10v15H33z"/></symbol>
+<symbol id="a-c" viewBox="0 0 76 76"><path fill="#cfe2e0" d="M0 0h76v76H0z"/><path fill="#7fa88a" d="M0 58c14-7 26-7 38-3s26 3 38-1v22H0z"/><path fill="#14282b" d="M37 9h2v8h-2z"/><path fill="#0e4b50" d="M38 14 64 35H12z"/><path fill="#14282b" d="M12 35h52v4H12z"/><path fill="#fff" d="M16 39h4v23h-4zm13 0h4v23h-4zm14 0h4v23h-4zm13 0h4v23h-4zM16 52h40v3H16z"/><path fill="#a5402c" d="M12 61h52v5H12z"/></symbol>
+<symbol id="a-y" viewBox="0 0 76 76"><path fill="#14282b" d="M0 0h76v76H0z"/><path fill="#f4d684" d="M38 11c8 6 15 8 23 8 0 22-6 37-23 47-17-10-23-25-23-47 8 0 15-2 23-8z"/><path fill="#14282b" d="M38 18c6 4 11 6 17 6.500C54.500 41 50 52 38 59.500 26 52 21.500 41 21 24.500 27 24 32 22 38 18z"/><path fill="#f4d684" d="M35.500 27h5v16h-5zm0 20h5v5h-5z"/></symbol>
+<symbol id="a-p" viewBox="0 0 76 76"><path fill="#2f5f8a" d="M0 0h76v76H0z"/><circle cx="38" cy="38" r="25" fill="#e58a3c"/><path fill="none" stroke="#14282b" stroke-width="2.500" d="M38 13v50M13 38h50M20 20c9 9 9 27 0 36M56 20c-9 9-9 27 0 36"/><circle cx="38" cy="38" r="25" fill="none" stroke="#14282b" stroke-width="2.500"/></symbol></defs></svg>
+<h3 class="mo" id="nh">More stories</h3>
+<div class="flt" id="nf" role="group" aria-label="Filter stories by topic"><button type="button" data-t="" aria-pressed="true">All</button><button type="button" data-t="Town hall" aria-pressed="false">Town hall</button><button type="button" data-t="Schools" aria-pressed="false">Schools</button><button type="button" data-t="Community" aria-pressed="false">Community</button><button type="button" data-t="Safety" aria-pressed="false">Safety</button><button type="button" data-t="Sports" aria-pressed="false">Sports</button></div>
+<ul class="ns" id="nw" aria-labelledby="nh"></ul><button class="more" type="button" id="nm" hidden></button>
+<p class="els">More local news: <a href="https://www.newjerseyhills.com/chatham_courier/">Chatham Courier</a>, <a href="https://patch.com/new-jersey/chatham">Patch</a>, <a href="https://www.tapinto.net/towns/chatham">TAPinto</a>, <a href="https://news.google.com/search?q=%22Chatham%22%20%22NJ%22%20when%3A30d&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News</a></p>
 <p class="src" style="margin-top:0">Summaries are ours. Links go to the original stories. News checked <!--auto:newsdate-->January 1, 2027<!--end:newsdate-->.</p>
 </div></section>
 <section id="weather"><div class="in">
@@ -471,7 +485,7 @@ footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-s
 <footer><div class="in"><h2 id="about">About this site</h2>
 <div class="ab"><div><h3>Who runs it</h3><p>A Chatham resident. It isn’t affiliated with Chatham Borough, Chatham Township or the School District of the Chathams.</p></div>
 <div><h3>How facts are checked</h3><p>We start with official town, county, school and state pages and link our sources. Anything marked “reported” still needs an official record behind it. Claude, an AI assistant, helps with the research and writing.</p></div>
-<div><h3>How it stays current</h3><p>Weather and airport drive times update live. An automated check runs twice a day and can add official notices, dates and travel changes. Other figures were checked on January 1, 2027 and don’t update by themselves.</p></div>
+<div><h3>How it stays current</h3><p>Weather and airport drive times update live. An automated check runs twice a day. It can add official notices, dates, travel changes and everyday local stories, and remove old ones. Other figures were checked on January 1, 2027 and don’t update by themselves.</p></div>
 <div><h3>How it’s paid for</h3><p>It’s free to use and has no ads or sponsors. Nothing here is tax or legal advice.</p></div>
 <div><h3>Found a mistake?</h3><p><a href="https://github.com/marino35/shape_chatham/issues/new">Report it on GitHub</a>. You’ll need a free account, and reports are public.</p></div></div>
 <details id="privacy" style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;padding-block:8px">Privacy and terms</summary>
@@ -544,12 +558,24 @@ const D=[/*auto:dates*/
 [1,22,'Borough Council meeting','7:30 p.m.'],
 [2,8,'Borough Council meeting','7:30 p.m.']
 /*end:dates*/].filter(d=>new Date(2027,d[0],d[1])>=day);
+// News items: date (YYYY-MM-DD or YYYY-MM), source, topic, headline, link, summary. Newest first.
 const NWS=[/*auto:news*/
-['Banner program for local veterans opens','https://patch.com/new-jersey/chatham/chatham-opens-2027-hometown-heroes-banner-submissions','It’s open to veterans from both towns and their relatives. Forms are due March 5, with a $150 payment.','Dec. 29, Patch'],
-['Borough police force could reach 28 officers','https://www.tapinto.net/towns/chatham/sections/police-and-fire/articles/chatham-borough-beefs-up-police-dept-with-promotions-new-hires-4-more-officers-in-2027-will-put-force-at-all-time-high-of-28','Four more officers in 2027 would bring the department to its largest size yet.','Dec. 15, TAPinto'],
-['Township asks for comments on flooding and water','https://patch.com/new-jersey/chatham/chatham-township-seeks-public-input-watershed-report','Its watershed report will guide future projects. Comments are due February 9.','Dec. 4, Patch'],
-['State gives the towns $530,000 for road work','https://patch.com/new-jersey/chatham/chatham-borough-township-awarded-more-530k-road-improvements','The grants cover Washington Avenue in the Borough and Lafayette Avenue in the Township.','Nov. 19, Patch'],
-['Library still has $4.25 million to raise','https://chathamlibraryfoundation.org/wp-content/uploads/2026/06/LibraryRenovationProject.html','The renovation would cost about $12 million. Both towns have pledged money from their 2027 budgets, which aren’t adopted yet.','August 2026, Chatham Library Foundation']
+['2027-01-01','TAPinto','Schools','Special education parent group is starting up again','https://www.tapinto.net/towns/chatham/sections/education/articles/special-education-parent-advisory-group-revived-to-support-chatham-families-town-hall-scheduled-for-tuesday-feb-2','It’s holding a town hall with district staff on Tuesday, February 2, at 6:30 p.m. in the high school media center. Everyone is welcome.'],
+['2027-01-01','School district','Community','Talk on youth gaming and gambling is January 7','https://www.chatham-nj.org/live-feed','It starts at 7 p.m. on Thursday in the Summit High School auditorium.'],
+['2026-12-30','TAPinto','Sports','Chatham and Madison split the Cougar Classic finales','https://www.tapinto.net/towns/chatham/sections/sports/articles/burgo-drains-four-3-pointers-and-scores-game-high-17-points-for-chatham-girls-basketball-in-its-40-26-cougar-classic-win','Chatham’s girls beat Madison 40‑26 in basketball on December 29. The boys lost to Madison 72‑62.'],
+['2026-12-29','Patch','Community','Banner program for local veterans opens','https://patch.com/new-jersey/chatham/chatham-opens-2027-hometown-heroes-banner-submissions','It’s open to veterans from both towns and their relatives. Forms are due March 5, with a $150 payment.'],
+['2026-12-29','Patch','Safety','Passaic River flooding closed Edgewood Road','https://patch.com/new-jersey/chatham/flood-warning-continues-chatham-what-residents-need-know','The river rose above flood stage at Chatham. It was expected to drop back below it on December 30.'],
+['2026-12-24','TAPinto','Community','Santa visits the Borough firehouse','https://www.tapinto.net/towns/chatham/articles/chatham-resident-makes-it-37-years-of-greeting-santa-for-his-annual-visit-to-the-chatham-borough-fire-department-on-dec-24th','One resident has come to see the yearly stop at the volunteer fire department for 37 years.'],
+['2026-12-23','TAPinto','Sports','Girls swim team wins its 41st meet in a row','https://www.tapinto.net/towns/chatham/articles/woo-swims-24-33-anchor-split-to-win-200-free-relay-loock-tops-her-best-200-im-by-3-seconds-as-chatham-girls-win-41st-straight','Chatham High, ranked first in the state, beat fifth-ranked Trinity Hall in its last meet of 2026.'],
+['2026-12-21','WRNJ Radio','Safety','Loading dock fire briefly empties ShopRite','https://wrnjradio.com/fire-at-shoprite-loading-dock-in-morris-county-prompts-brief-evacuation-causes-minor-damage/','Goods on a pallet caught fire behind the Shunpike Road store on December 20. Shoppers were soon let back in, and damage was minor.'],
+['2026-12-17','Chatham Education Foundation','Schools','Three grants bring schools almost $20,000','https://www.tapinto.net/towns/chatham/articles/chatham-education-foundation-awards-new-grants','They pay for digital stage backdrops at the middle school, a choral festival, and cameras for new high school courses.'],
+['2026-12-15','TAPinto','Safety','Borough police force could reach 28 officers','https://www.tapinto.net/towns/chatham/sections/police-and-fire/articles/chatham-borough-beefs-up-police-dept-with-promotions-new-hires-4-more-officers-in-2027-will-put-force-at-all-time-high-of-28','Four more officers in 2027 would bring the department to its largest size yet.'],
+['2026-12-10','Morris Focus','Safety','County officials warn of more home burglaries','https://morrisfocus.com/2026/12/10/morris-county-authorities-warn-of-rise-in-residential-burglaries-targeting-asian-and-asian-american-families/','They say some crews target Asian and Asian American families. They advise locking every door and window, including upstairs, and setting alarms.'],
+['2026-12-10','Chatham Borough','Community','Borough is hiring a pool manager for summer 2027','https://chathamborough.org/government/news/873-chatham-borough-is-seeking-a-dynamic-pool-manager-for-the-2027-summer-season','Apply by email by February 26 with a resume and cover letter.'],
+['2026-12-08','Chatham Township','Town hall','Township votes to join an opioid settlement','https://chathamtownship.org/document/92044/','The nationwide agreement with Albertsons is about the grocery company’s role in the opioid crisis.'],
+['2026-12-04','Patch','Town hall','Township asks for comments on flooding and water','https://patch.com/new-jersey/chatham/chatham-township-seeks-public-input-watershed-report','Its watershed report will guide future projects. Comments are due February 9.'],
+['2026-11-19','Patch','Town hall','State gives the towns $530,000 for road work','https://patch.com/new-jersey/chatham/chatham-borough-township-awarded-more-530k-road-improvements','The grants cover Washington Avenue in the Borough and Lafayette Avenue in the Township.'],
+['2026-08','Chatham Library Foundation','Community','Library still has $4.25 million to raise','https://chathamlibraryfoundation.org/wp-content/uploads/2026/06/LibraryRenovationProject.html','The renovation would cost about $12 million. Both towns have pledged money from their 2027 budgets, which aren’t adopted yet.']
 /*end:news*/];
 const due=a=>a.filter(x=>!x[3]||new Date(...x[3])>=day),alr=([t,b,g,,u])=>`<li><h4>${tag(t)}${t}</h4><p>${b}${u?` <a href="${u}">Official notice</a>`:''}</p>${g?`<span class="flag">${g}</span>`:''}</li>`;
 const TRS=due([/*auto:trains*/
@@ -561,10 +587,18 @@ const ARS=due([/*auto:airport*/
 ['Taking the train to the airport?','The AirTrain costs $8.75 if you don’t already have an NJ Transit or Amtrak ticket. It doesn’t reach Terminal A directly, so allow for a 15-minute walk or a short shuttle ride.']
 /*end:airport*/]);
 // "New" marks: remembers on this device which items were shown before. A visit counts as new after 30 minutes.
-const dk=d=>d.slice(0,3).join('|'),ALL=[...NWS.map(x=>[x[0],x[0],'news']),...TRS.map(x=>[x[0],x[0],'travel']),...ARS.map(x=>[x[0],x[0],'travel']),...D.map(x=>[dk(x),x[2],'dates'])];let OLD=null;
+const dk=d=>d.slice(0,3).join('|'),ALL=[...NWS.map(x=>[x[3],x[3],'news']),...TRS.map(x=>[x[0],x[0],'travel']),...ARS.map(x=>[x[0],x[0],'travel']),...D.map(x=>[dk(x),x[2],'dates'])];let OLD=null;
 try{const k='seen-items',m=JSON.parse(localStorage.getItem(k)||'null'),ids=ALL.map(x=>x[0]),t=Date.now();if(m&&Array.isArray(m.seen)&&Array.isArray(m.prev)){const p=t-m.at>18e5?m.seen:m.prev;OLD=new Set(p);localStorage.setItem(k,JSON.stringify({at:t,prev:p,seen:ids}))}else localStorage.setItem(k,JSON.stringify({at:t,prev:ids,seen:ids}))}catch{}
 const tag=k=>OLD&&!OLD.has(k)?'<span class="new">New</span>':'';
-fill('nw',NWS,([t,h,b,m])=>`<li><a href="${h}">${tag(t)}${t}</a><p>${b}</p><small>${m}</small></li>`);fill('tr',TRS,alr);fill('ar',ARS,alr);
+fill('tr',TRS,alr);fill('ar',ARS,alr);
+// News: the first NEWS stories, then a button for the rest. The picture goes with the topic.
+const NEWS=6,ART={'Town hall':'h',Schools:'s',Community:'c',Safety:'y',Sports:'p'};let ntp='',nal=false;
+const nday=d=>{const[y,m,n]=d.split('-').map(Number);return n?`${M[m-1]} ${n}${y<day.getFullYear()-1?`, ${y}`:''}`:`${['January','February','March','April','May','June','July','August','September','October','November','December'][m-1]} ${y}`};
+const news=()=>{const L=NWS.filter(x=>!ntp||x[2]===ntp),x=L.length-NEWS;
+$('nw').innerHTML=(nal?L:L.slice(0,NEWS)).map(([d,o,k,t,h,b])=>`<li><div><small><b>${o}</b>, <time datetime="${d}">${nday(d)}</time></small><h4><a href="${h}">${tag(t)}${t}</a></h4><p>${b}</p></div><svg aria-hidden="true" viewBox="0 0 76 76"><use href="#a-${ART[k]}"/></svg></li>`).join('')||'<li><p>No stories on this topic right now.</p></li>';
+$('nm').hidden=x<1||nal;$('nm').textContent=`Show ${x} more ${x===1?'story':'stories'}`;document.querySelectorAll('#nf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===ntp))};news();
+$('nf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ntp=b.dataset.t;nal=false;news()}});
+$('nm').addEventListener('click',()=>{nal=true;news();$('nw').children[NEWS]?.querySelector('a').focus()});
 // Dates: the first SHOW dates, then a button for the rest. Titles that start with a town name belong to that town.
 const SHOW=12;let dt='',all=false;
 const dates=()=>{const L=D.filter(d=>!dt||!/^(Borough|Township)\b/.test(d[2])||d[2].startsWith(dt)),x=L.length-SHOW;
