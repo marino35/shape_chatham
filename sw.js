@@ -7,7 +7,8 @@ const save = async r => {
   await c.put(TIME, new Response(new Date().toISOString()));
 };
 const fresh = async () => {
-  const r = await fetch(HOME, { cache: 'no-cache' });
+  const r = await fetch(HOME, { cache: 'no-cache', redirect: 'manual' });
+  if (r.type === 'opaqueredirect') return r; // the site has moved to a new address
   if (!r.ok || !/text\/html/.test(r.headers.get('content-type') || '')) throw 0;
   return r;
 };
@@ -18,7 +19,9 @@ const saved = async () => {
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8' } });
 };
 self.addEventListener('install', e => e.waitUntil((async () => {
-  await save(await fresh());
+  const r = await fresh();
+  if (r.type === 'opaqueredirect') throw 0;
+  await save(r);
   await (await caches.open(C)).addAll(['icon-180.png', 'icon-192.png', 'manifest.webmanifest']);
   await self.skipWaiting();
 })()));
@@ -30,7 +33,7 @@ self.addEventListener('fetch', e => {
   const q = e.request, u = new URL(q.url);
   if (q.method !== 'GET') return;
   if (q.mode === 'navigate' && (u.origin + u.pathname === HOME || u.origin + u.pathname === HOME + 'index.html')) {
-    const net = fresh().then(r => { e.waitUntil(save(r.clone())); return r; });
+    const net = fresh().then(r => { e.waitUntil(r.type === 'opaqueredirect' ? self.registration.unregister() : save(r.clone())); return r; });
     e.waitUntil(net.catch(() => {}));
     e.respondWith((async () => {
       const slow = new Promise(z => setTimeout(z, 6000, null));

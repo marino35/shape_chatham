@@ -711,7 +711,7 @@ $('hh').textContent='Every home in Chatham Township is getting a new tax value';
 vote();setInterval(vote,6e4);
 route();spy();
 // Home Screen app: saved copy for no signal, install tip for iPhone, and a refresh when reopened after an hour
-const LIVE=location.hostname==='marino35.github.io',APP=navigator.standalone===true||matchMedia('(display-mode:standalone)').matches,UA=navigator.userAgent,T0=Date.now();
+const LIVE=['shapechatham.com','marino35.github.io'].includes(location.hostname),APP=navigator.standalone===true||matchMedia('(display-mode:standalone)').matches,UA=navigator.userAgent,T0=Date.now();
 if(SV){$('sv').innerHTML=`<div class="al1 n"><div class="in"><span>${dot2(`You’re seeing a copy saved ${whenAt(SV)}`)} Weather, storm alerts and drive times need a connection.</span><button type="button">Try again</button></div></div>`;$('sv').querySelector('button').addEventListener('click',()=>location.reload())}
 if(LIVE&&'serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 let hid=false;try{hid=localStorage.getItem('no-tip')==='1'}catch{}
@@ -721,7 +721,7 @@ let typed=false;tf.addEventListener('input',()=>typed=true);
 document.addEventListener('visibilitychange',()=>{if(APP&&!document.hidden&&!typed&&navigator.onLine&&Date.now()-T0>36e5)location.reload()});
 // Visit counter: GoatCounter, no cookies. GC is the account name, which is public. Leave it empty to turn counting off.
 const GC='shapechatham',NC='no-count',off=()=>{try{return localStorage.getItem(NC)==='1'}catch{return false}},seenP=new Set;
-const count=()=>{const p={home:'/',homes:'/housing',town:'/about-chatham'}[shown()];if(!GC||location.hostname!=='marino35.github.io'||seenP.has(p)||off()||navigator.webdriver||navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;
+const count=()=>{const p={home:'/',homes:'/housing',town:'/about-chatham'}[shown()];if(!GC||!LIVE||seenP.has(p)||off()||navigator.webdriver||navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;
 let f='';try{const u=new URL(document.referrer);if(!seenP.size&&u.host!==location.host)f=u.origin+u.pathname}catch{}
 seenP.add(p);new Image().src=`https://${GC}.goatcounter.com/count?${new URLSearchParams({p,t:{home:'Home',homes:'Housing',town:'About Chatham'}[shown()],r:f,rnd:Math.random().toString(36).slice(2)})}`};
 const ncl=()=>$('nc').textContent=off()?'Your visits aren’t counted on this device. Count them again':'Don’t count my visits';
