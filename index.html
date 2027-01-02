@@ -235,7 +235,7 @@ summary{cursor:pointer;padding:13px 0;font-weight:700;min-height:44px}
 <div class="flt" id="nf" role="group" aria-label="Filter stories by topic"><button type="button" data-t="" aria-pressed="true">All</button><button type="button" data-t="Town hall" aria-pressed="false">Town hall</button><button type="button" data-t="Schools" aria-pressed="false">Schools</button><button type="button" data-t="Community" aria-pressed="false">Community</button><button type="button" data-t="Safety" aria-pressed="false">Safety</button><button type="button" data-t="Sports" aria-pressed="false">Sports</button></div>
 <ul class="ns" id="nw" aria-labelledby="nh"></ul><button class="more" type="button" id="nm" hidden></button>
 <p class="els">More local news: <a href="https://www.newjerseyhills.com/chatham_courier/">Chatham Courier</a>, <a href="https://patch.com/new-jersey/chatham">Patch</a>, <a href="https://www.tapinto.net/towns/chatham">TAPinto</a>, <a href="https://news.google.com/search?q=%22Chatham%22%20%22NJ%22%20when%3A30d&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen">Google News</a></p>
-<p class="src" style="margin-top:0">Summaries are ours. Links go to the original stories. News checked <!--auto:newsdate-->January 1, 2027<!--end:newsdate-->.</p>
+<p class="src" style="margin-top:0">Summaries are ours. Links go to the original stories. News checked <!--auto:newsdate-->January 2, 2027<!--end:newsdate-->.</p>
 </div></section>
 <section id="weather"><div class="in">
 <h2>Chatham weather</h2>
@@ -573,9 +573,7 @@ const NWS=[/*auto:news*/
 ['2026-12-10','Morris Focus','Safety','County officials warn of more home burglaries','https://morrisfocus.com/2026/12/10/morris-county-authorities-warn-of-rise-in-residential-burglaries-targeting-asian-and-asian-american-families/','They say some crews target Asian and Asian American families. They advise locking every door and window, including upstairs, and setting alarms.'],
 ['2026-12-10','Chatham Borough','Community','Borough is hiring a pool manager for summer 2027','https://chathamborough.org/government/news/873-chatham-borough-is-seeking-a-dynamic-pool-manager-for-the-2027-summer-season','Apply by email by February 26 with a resume and cover letter.'],
 ['2026-12-08','Chatham Township','Town hall','Township votes to join an opioid settlement','https://chathamtownship.org/document/92044/','The nationwide agreement with Albertsons is about the grocery company’s role in the opioid crisis.'],
-['2026-12-04','Patch','Town hall','Township asks for comments on flooding and water','https://patch.com/new-jersey/chatham/chatham-township-seeks-public-input-watershed-report','Its watershed report will guide future projects. Comments are due February 9.'],
-['2026-11-19','Patch','Town hall','State gives the towns $530,000 for road work','https://patch.com/new-jersey/chatham/chatham-borough-township-awarded-more-530k-road-improvements','The grants cover Washington Avenue in the Borough and Lafayette Avenue in the Township.'],
-['2026-08','Chatham Library Foundation','Community','Library still has $4.25 million to raise','https://chathamlibraryfoundation.org/wp-content/uploads/2026/06/LibraryRenovationProject.html','The renovation would cost about $12 million. Both towns have pledged money from their 2027 budgets, which aren’t adopted yet.']
+['2026-12-04','Patch','Town hall','Township asks for comments on flooding and water','https://patch.com/new-jersey/chatham/chatham-township-seeks-public-input-watershed-report','Its watershed report will guide future projects. Comments are due February 9.']
 /*end:news*/];
 const due=a=>a.filter(x=>!x[3]||new Date(...x[3])>=day),alr=([t,b,g,,u])=>`<li><h4>${tag(t)}${t}</h4><p>${b}${u?` <a href="${u}">Official notice</a>`:''}</p>${g?`<span class="flag">${g}</span>`:''}</li>`;
 const TRS=due([/*auto:trains*/
