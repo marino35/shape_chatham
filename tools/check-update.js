@@ -41,6 +41,10 @@ try {
       const t = words.join(' '); if (/[<>&]/.test(t)) say('no code in text'); const hit = t.match(NEEDS_OK); if (hit) say(`needs Metehan's OK because of "${hit[0]}"`);
     });
   }
+  // The page shows the next 12 dates, so new ones must never push a highlighted date (the school vote) off the list.
+  const size = (html) => +(html.match(/>=day\)\.slice\(0,(\d+)\)/) || [])[1] || 12;
+  const next = t => items(t).filter(x => iso(2027, x[0], x[1]) >= today), shown = next(part(now, 'dates')).slice(0, size(now)).map(x => x[2]);
+  next(part(old, 'dates')).filter(x => x[4] === 1).forEach(x => { if (!shown.includes(x[2])) bad(`dates: too many new dates, "${x[2]}" would no longer show on the page`); });
   if (added > MAX_NEW) bad(`Too many new items (${added}, limit ${MAX_NEW})`);
   for (const m of now.matchAll(/<script>([\s\S]*?)<\/script>/g)) new vm.Script(m[1]);
   if (!errs.length) console.log(`PASS: ${added} new item(s)`);
