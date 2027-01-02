@@ -19,7 +19,7 @@
 --sky:light-dark(#f9b99a,#13343d);--teal:light-dark(#0e4b50,#082a2f);--straw:light-dark(#f4d684,#d9b65c);--red:light-dark(#b92b27,#f0786c);--bar:light-dark(#0e6b72,#5fb7b8);--pale:light-dark(#cfe2e0,#27494e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:60px}@media(max-width:1100px){html{scroll-padding-top:58px}}
+html{scroll-padding-top:60px}@media(max-width:1180px){html{scroll-padding-top:58px}}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
 .in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
 section{padding-block:clamp(40px,6vw,76px)}
@@ -47,12 +47,12 @@ a[href^="tel:"]{white-space:nowrap}@media(max-width:460px){.flt{gap:8px!importan
 .hero{background:var(--sky);color:light-dark(#14282b,#f3ece0);overflow:hidden}
 .bar{position:sticky;top:0;z-index:5;background:var(--sky);color:light-dark(#14282b,#f3ece0);border-bottom:1px solid transparent}.bar.on{border-color:currentColor}
 .top{display:flex;align-items:center;gap:0 20px;min-height:60px}.top b{font-size:1.3125rem;font-weight:800;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}.top b a{text-decoration:none}
-.top nav{display:flex;gap:0 20px;overflow-x:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
-.top nav a{flex:none;padding-block:11px 8px;border-bottom:3px solid transparent;font-size:1rem;font-weight:500;text-decoration:none;white-space:nowrap}.top nav a:hover{border-color:currentColor}.top nav a[aria-current]{font-weight:700;border-color:currentColor}.top nav a:focus-visible{outline-offset:-3px}
+.top nav{display:flex;gap:0 15px;overflow-x:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
+.top nav a{flex:none;padding-block:11px 8px;border-bottom:3px solid transparent;font-size:.9375rem;font-weight:500;text-decoration:none;white-space:nowrap}.top nav a:hover{border-color:currentColor}.top nav a[aria-current]{font-weight:700;border-color:currentColor}.top nav a:focus-visible{outline-offset:-3px}
 #up{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 0 0 16px;border:0;border-left:1px solid currentColor;background:none;color:inherit;font-family:inherit;font-size:1rem;font-weight:700;cursor:pointer}#up:hover{text-decoration:underline}#up svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .bar:not(.on) #up{visibility:hidden}
 #mn,#cs{display:none}
-@media(max-width:1100px){.top{min-height:54px;gap:0 14px;position:relative}.top b{font-size:min(1.25rem,5.9vw)}
+@media(max-width:1180px){.top{min-height:54px;gap:0 14px;position:relative}.top b{font-size:min(1.25rem,5.9vw)}
 #mn{display:inline-flex;align-items:center;gap:8px;flex:none;min-height:44px;padding:0 14px;border:2px solid currentColor;border-radius:6px;background:none;color:inherit;font:700 1rem "Schibsted Grotesk",system-ui,sans-serif;font-size:min(1rem,4.6vw);cursor:pointer}#mn svg{width:15px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
 .bar.on.at .top b{display:none}.bar.on.at #cs{display:block;margin-right:auto;font-weight:700;font-size:min(1.0625rem,4.8vw);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bar:not(.on) #up{display:none}#up{border:0;padding:0;order:1;font-size:min(1rem,4.6vw)}#mn{order:2}
@@ -99,7 +99,7 @@ a[href^="tel:"]{white-space:nowrap}@media(max-width:460px){.flt{gap:8px!importan
 </defs></svg>
 <div id="sv" class="wab" role="status"></div>
 <div id="wa" class="wab" role="region" aria-label="Storm alerts" aria-live="polite"></div>
-<div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><span id="cs" aria-hidden="true"></span><button id="mn" type="button" aria-expanded="false" aria-controls="nv"><svg viewBox="0 0 15 13" aria-hidden="true"><path d="M1 2h13M1 6.500h13M1 11h13"/></svg>Menu</button><nav id="nv" aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#weather">Weather</a><a href="#travel">Getting around</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#people">Who decides</a></nav><button id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 13V1M2 6l5-5 5 5"/></svg>Top</button></div></div>
+<div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><span id="cs" aria-hidden="true"></span><button id="mn" type="button" aria-expanded="false" aria-controls="nv"><svg viewBox="0 0 15 13" aria-hidden="true"><path d="M1 2h13M1 6.500h13M1 11h13"/></svg>Menu</button><nav id="nv" aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#weather">Weather</a><a href="#travel">Travel</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#library">Library</a><a href="#town">About Chatham</a><a href="#people">Who decides</a></nav><button id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 13V1M2 6l5-5 5 5"/></svg>Top</button></div></div>
 <main id="home">
 <header class="hero">
 <div class="in">
@@ -351,6 +351,31 @@ fieldset{border:0;padding:0;margin:0}legend,.fl{font-weight:700;padding:0;displa
 <section class="st" id="dates"><div class="in"><h2>Coming up</h2><div class="flt" id="df" role="group" aria-label="Filter dates by town"><button type="button" data-t="" aria-pressed="true">Both towns</button><button type="button" data-t="Borough" aria-pressed="false">Borough</button><button type="button" data-t="Township" aria-pressed="false">Township</button></div><ul id="dl"></ul><button class="more" type="button" id="dm" hidden></button><p class="src">Dates can change. Check the <a href="https://chathamborough.org/government/mayor">Borough</a> or <a href="https://chathamtownship.org/">Township</a> website before you go.</p></div></section>
 
 <style>
+.lib{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:30px clamp(36px,6vw,84px);margin-top:16px;align-items:start}@media(max-width:800px){.lib{grid-template-columns:minmax(0,1fr)}}
+.stp{counter-reset:n;margin-top:22px}.stp li{counter-increment:n;display:grid;grid-template-columns:2.1rem minmax(0,1fr);padding:13px 0;border-top:1px solid var(--line)}.stp li::before{content:counter(n);font-weight:800;font-size:1.375rem;line-height:1.15;color:var(--bar)}.stp p{font-size:1rem;margin-top:2px}.lib .acts{margin-top:18px}
+.hrs{border-top:3px solid var(--ink);padding-top:16px}.hrs dl{margin-top:8px}.hrs dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:8px 0;border-bottom:1px solid var(--line)}.hrs dd{font-weight:700;font-variant-numeric:tabular-nums}.hrs p{font-size:1rem;margin-top:12px}
+#chatham{background:light-dark(#d9e9ee,#0f2f3b)}.twn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px clamp(32px,5vw,72px);margin:24px 0 28px}.twn div{border-top:3px solid currentColor;padding-top:14px}.twn strong{display:block;font-size:clamp(2.25rem,5vw,3.25rem);line-height:1;font-weight:800;letter-spacing:-.025em;margin:8px 0 6px}.twn p{font-size:1rem}.twn p+p{margin-top:8px}
+</style>
+<section id="library"><div class="in"><h2>Get a free library card</h2>
+<div class="lib"><div><p>The Library of the Chathams serves both towns. A card is free if you live or pay property taxes in either one.</p>
+<ol class="stp"><li><div><h3>Sign up</h3><p>Fill in the form online or at the library.</p></div></li>
+<li><div><h3>Bring ID and proof of your address</h3><p>A New Jersey driver’s license works. So does a lease or mortgage agreement, utility bill, bank check, or rent or tax receipt. It has to show your name and address.</p></div></li>
+<li><div><h3>Pick up your card in person</h3><p>You have to collect it and sign for it yourself.</p></div></li></ol>
+<p class="acts"><a class="go2" href="https://chathamlibrary.org/get-a-card/">Get a library card</a><a href="https://chathamlibrary.org/">Library website</a><a href="https://chathamlibrary.librarycalendar.com/">Events</a></p></div>
+<div><div class="hrs"><h3>Hours</h3><dl><div><dt>Monday to Thursday</dt><dd>9:30 a.m. to 9 p.m.</dd></div><div><dt>Friday</dt><dd>9:30 a.m. to 6 p.m.</dd></div><div><dt>Saturday</dt><dd>9:30 a.m. to 5 p.m.</dd></div><div><dt>Sunday</dt><dd>2 to 5 p.m.</dd></div></dl>
+<p>It closes on Sundays in summer and on some holidays. <a href="https://chathamlibrary.org/hours-closings/">See closings</a>.</p>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=Library%20of%20the%20Chathams%2C%20214%20Main%20Street%2C%20Chatham%2C%20NJ%2007928">214 Main Street</a><br><a href="tel:+19736350603">973-635-0603</a></p></div>
+<p style="font-size:1rem;margin-top:22px"><strong>Children</strong> can get a card from age 5 if a parent or guardian signs.</p>
+<p style="font-size:1rem;margin-top:10px"><strong>Work or go to school in Chatham?</strong> You can apply too. If you work here, bring proof of your job.</p></div></div>
+<p class="src">Source: <a href="https://chathamlibrary.org/faqs/get-a-library-card/">Library of the Chathams</a>. Checked January 1, 2027.</p></div></section>
+<section id="chatham"><div class="in"><h2>Chatham is two towns</h2>
+<p style="margin-top:14px">They share a name, schools and a library, but each has its own government, budget and taxes.</p>
+<div class="twn"><div><h3>Chatham Borough</h3><strong>10,027</strong><p>people in 2.35 square miles, around Main Street and the train station.</p><p>Voters elect the mayor.</p></div>
+<div><h3>Chatham Township</h3><strong>11,282</strong><p>people in 9.08 square miles, reaching the Great Swamp.</p><p>The Township Committee picks the mayor.</p></div></div>
+<p class="acts"><a class="go2" href="#town">See the history and how they differ</a></p>
+<p class="src">Source: Census Bureau estimates for July 2025, <a href="https://www.census.gov/quickfacts/fact/table/chathamboroughnewjersey/PST045225">Borough</a> and <a href="https://www.census.gov/quickfacts/fact/table/chathamtownshipmorriscountynewjersey/PST045225">Township</a>.</p></div></section>
+
+<style>
 .gv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px clamp(28px,4vw,56px);margin-top:32px}
 .gv li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:1rem}.gv ul{margin-top:12px}.gv li span{color:var(--soft);text-align:right}
 footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-size:1rem;margin-top:12px}.ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px clamp(28px,4vw,56px);margin:24px 0 30px}.ab p{margin-top:4px}footer details{border-top:1px solid #4d7d80;border-bottom:1px solid #4d7d80}.lk{display:block;text-align:left;min-height:32px;padding:4px 0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}footer .lk:focus-visible,footer a:focus-visible{outline-color:#f4d684}
@@ -391,6 +416,58 @@ footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-s
 <p>We didn’t find the result of the December 14 hearing on Post Office Plaza, or the status and total number of homes at 246 Main Street.</p></div></div>
 <div class="in"><p class="src">Sources: <a href="https://www.chathamborough.org/government/documents/forms-documents/redevelopment-projects-documents/general-documents/2857-2025-05-13-chatham-borough-affordable-housing-update/file">Borough housing update</a>, <a href="https://chathamborough.org/government/redevelopment">Borough redevelopment page</a>, <a href="https://chathamchoice.org/wp-content/uploads/2026/06/6-14-26-CB-letter.pdf">Borough attorney’s letter</a>, <a href="https://chathamtownship.org/wp-content/uploads/Chatham-Township-%E2%80%93-Fourth-Round-Housing-Element-Fair-Share-Plan-Final-Adopted-2025-06-16.pdf">Township housing plan</a>. Checked January 1, 2027.</p></div></section>
 </main>
+<main id="town" hidden>
+<style>
+.cmpr{margin-top:28px;border-top:3px solid var(--ink)}.cmpr>div{display:grid;grid-template-columns:minmax(0,11rem) repeat(2,minmax(0,1fr));gap:4px clamp(20px,3vw,44px);padding:14px 0;border-bottom:1px solid var(--line)}.cmpr dt{font-weight:700}.cmpr .hd{font-weight:800;font-size:1.25rem}.cmpr .hd dt,.cmpr .hd dd{font-weight:800}
+@media(max-width:760px){.cmpr>div{grid-template-columns:repeat(2,minmax(0,1fr))}.cmpr dt{grid-column:1/-1}.cmpr .hd dt{display:none}.cmpr dd{font-size:1rem;line-height:1.42}}
+.cmpr dd{overflow-wrap:anywhere}.nums dd{font-size:min(clamp(1.25rem,2.4vw,1.5625rem),5.6vw);line-height:1.2;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums}.nums dt small{display:block;font-weight:400;font-size:.9375rem;color:var(--soft)}
+#dens{background:light-dark(#d9e9ee,#0f2f3b)}#dens .src{color:inherit;opacity:.86}.sq{display:grid;grid-template-columns:100fr 196.6fr;gap:clamp(18px,3vw,40px);align-items:end;max-width:780px;margin-top:30px}.sq svg{display:block;width:100%;height:auto;background:light-dark(#fff,#0b1f24);border:2px solid currentColor}.sq circle{fill:light-dark(#0e6b72,#5fb7b8)}.sq figcaption{margin-top:10px;font-size:1rem;line-height:1.35}.sq figcaption b{display:block;font-size:1.125rem}.sq figure{margin:0}
+.tml{margin-top:26px}.tml li{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:4px clamp(18px,3vw,40px);padding:18px 0;border-top:1px solid #4d7d80}.tml time{font-size:1.375rem;line-height:1.2;font-weight:800;color:#f4d684}.tml p{font-size:1.0625rem;max-width:62ch}@media(max-width:640px){.tml li{grid-template-columns:minmax(0,1fr)}}
+.ls{margin-top:12px}.ls li{padding:10px 0;border-top:1px solid var(--line)}
+</style>
+<header class="hh"><div class="in"><h1 id="tnh" tabindex="-1">Chatham is two towns that share a name</h1>
+<p>Chatham Borough and Chatham Township sit side by side in Morris County. They share schools, a library and a history that starts at a river crossing.</p></div></header>
+<section><div class="in"><h2>What’s the difference between the Borough and the Township?</h2>
+<p style="margin-top:14px">In New Jersey, “borough” and “township” are both types of town. Neither one is part of the other or in charge of it. The biggest difference is who picks the mayor.</p>
+<dl class="cmpr"><div class="hd"><dt><span class="vh">Topic</span></dt><dd>Borough</dd><dd>Township</dd></div>
+<div><dt>Mayor</dt><dd>Voters elect the mayor to a four-year term.</dd><dd>The committee picks one of its own members each January, for one year.</dd></div>
+<div><dt>Governing body</dt><dd>A mayor and six council members. Council terms last three years.</dd><dd>Five committee members, including the mayor. Terms last three years.</dd></div>
+<div><dt>The mayor’s vote</dt><dd>Only to break a tie. The mayor can veto a local law, and two-thirds of the council can override that.</dd><dd>The mayor votes like any other member.</dd></div>
+<div><dt>The place</dt><dd>A compact town around Main Street and the train station.</dd><dd>More spread out. Shops are at Hickory Tree, and the Great Swamp is on its western side.</dd></div>
+<div><dt>Started</dt><dd>1897, when it split from the Township.</dd><dd>1806.</dd></div></dl>
+<div class="two" style="margin-top:clamp(32px,4vw,52px)"><div><h3>What they share</h3><ul class="ls"><li>The School District of the Chathams</li><li>The Library of the Chathams</li><li>The Senior Center of the Chathams</li><li>A joint municipal court in Madison</li></ul></div>
+<div><h3>What each town does separately</h3><ul class="ls"><li>Elects its own leaders</li><li>Sets its own budget and local taxes</li><li>Runs its own police and public works</li><li>Decides its own zoning and building plans</li></ul></div></div>
+<h3 style="margin-top:clamp(28px,4vw,44px)">Not sure which town you’re in?</h3><p style="margin-top:6px">Addresses in both towns can say “Chatham, NJ 07928,” so yours may not tell you. Your property tax bill or voter registration names your town.</p></div></section>
+<section id="dens"><div class="in"><h2>About the same number of people, on very different amounts of land</h2>
+<div class="sq"><figure><svg id="sqb" role="img" aria-label="Chatham Borough drawn as a small square with 100 closely packed dots"></svg><figcaption><b>Borough</b>2.35 square miles</figcaption></figure><figure><svg id="sqt" role="img" aria-label="Chatham Township drawn as a square almost four times larger, with 113 widely spaced dots"></svg><figcaption><b>Township</b>9.08 square miles</figcaption></figure></div>
+<p class="src">Each dot is about 100 people. The squares show land area to scale, not the towns’ real shapes.</p></div></section>
+<section><div class="in"><h2>Chatham in numbers</h2>
+<dl class="cmpr nums"><div class="hd"><dt><span class="vh">Measure</span></dt><dd>Borough</dd><dd>Township</dd></div>
+<div><dt>People<small>July 2025 estimate</small></dt><dd>10,027</dd><dd>11,282</dd></div>
+<div><dt>People in 2010<small>Census count</small></dt><dd>8,962</dd><dd>10,452</dd></div>
+<div><dt>People per square mile<small>2020</small></dt><dd>3,925</dd><dd>1,210</dd></div>
+<div><dt>Under age 18</dt><dd>32.7%</dd><dd>28.9%</dd></div>
+<div><dt>Homes lived in by their owners<small>2020 to 2024</small></dt><dd>82.5%</dd><dd>84.1%</dd></div>
+<div><dt>Middle home value<small>Owners’ own estimates, 2020 to 2024</small></dt><dd>$984,900</dd><dd>$1,072,600</dd></div></dl>
+<p class="src">Source: Census Bureau QuickFacts for the <a href="https://www.census.gov/quickfacts/fact/table/chathamboroughnewjersey/PST045225">Borough</a> and the <a href="https://www.census.gov/quickfacts/fact/table/chathamtownshipmorriscountynewjersey/PST045225">Township</a>. Home values here aren’t assessed values, so don’t use them in the tax tool.</p></div></section>
+<section style="background:var(--teal);color:#fff" id="hist"><div class="in"><h2>How Chatham got here</h2>
+<ol class="tml">
+<li><time>Before the 1700s</time><p>The Lenape waded across the Passaic River at a shallow spot known as the crossing of the Fishawack, an early spelling of the river’s name.</p></li>
+<li><time>About 1730</time><p>John and Daniel Day settle on the west bank. John Day builds a bridge, and the village becomes known as Day’s Bridge.</p></li>
+<li><time>1773</time><p>The village takes the name Chatham, after William Pitt, Earl of Chatham, who spoke up for the American colonists in Parliament.</p></li>
+<li><time>1779 to 1783</time><p>During the Revolution, former soldier Shepard Kollock prints the New Jersey Journal here. In August 1781, George Washington gathers his army in Chatham before it marches to Yorktown.</p></li>
+<li><time>1806</time><p>Chatham Township is created. It also covers what are now Chatham Borough, Madison and Florham Park.</p></li>
+<li><time>1837</time><p>The Morris and Essex Railroad arrives, and the population grows.</p></li>
+<li><time>1870s and 1880s</time><p>The area becomes known for growing roses. The Noe greenhouses in the Township specialize in American Beauty roses.</p></li>
+<li><time>1897</time><p>Chatham becomes a borough, separate from the Township. It had been a village since 1892, but villages couldn’t set up their own utilities. The new Borough starts a water department the next year.</p></li>
+<li><time>1959 to 1968</time><p>The Port Authority considers the Great Swamp for a major airport. Residents fight the plan, and land is bought and donated to protect it. It becomes a national wildlife refuge in 1960, and Congress makes half of it a wilderness area in 1968.</p></li>
+<li><time>1975</time><p>The Borough’s library becomes a joint library for both towns.</p></li>
+<li><time>1986</time><p>Voters in both towns agree to combine their school districts.</p></li>
+</ol>
+<p class="src" style="color:#c4d9d6">Local histories differ on some early dates. Sources: <a href="https://www.chathamborough.org/component/content/article/299-living-in-chatham?catid=211&amp;Itemid=809">Borough history</a>, <a href="https://chathamtownship.org/resources/history/">Township history</a>, <a href="https://chathamborough.org/government/documents/plans-reports/recreation-and-open-space/1298-2010-chatham-borough-open-space-recreation-plan/file">Borough open space plan</a>, <a href="https://chathamlibrary.org/about-the-library/">library history</a>, <a href="https://www.chathamlibrary.org/wp-content/uploads/2013/12/Events-Brochure-6-13-15.pdf">Chatham 300 timeline</a>, <a href="https://www.fws.gov/story/2026-05/great-swamp-national-wildlife-refuge-sanctuary-shaped-history-and-american-heritage">U.S. Fish and Wildlife Service</a>.</p></div></section>
+<section><div class="in"><h2>Learn more</h2><p style="margin-top:14px">The <a href="http://www.chathamnjhistoricalsociety.org/">Chatham Historical Society</a> and the <a href="https://chathamtownshiphistoricalsociety.org/">Chatham Township Historical Society</a> keep local history alive. The library’s New Jersey Room has a <a href="https://chathamlibrary.org/local-history/">local history collection</a>.</p>
+<p class="src">How each government works: <a href="https://njlm.org/m/faq?cat=25">New Jersey League of Municipalities</a>. Shared services: <a href="https://chathamborough.org/government/documents/forms-documents/calendars/3122-2027-cb-calendar-to-print/file">Borough’s 2027 calendar</a>. Checked January 1, 2027.</p></div></section>
+</main>
 <footer><div class="in"><h2 id="about">About this site</h2>
 <div class="ab"><div><h3>Who runs it</h3><p>A Chatham resident. It isn’t affiliated with Chatham Borough, Chatham Township or the School District of the Chathams.</p></div>
 <div><h3>How facts are checked</h3><p>We start with official town, county, school and state pages and link our sources. Anything marked “reported” still needs an official record behind it. Claude, an AI assistant, helps with the research and writing.</p></div>
@@ -430,18 +507,20 @@ const S=[
 const MAP={'29–39 River Road':'29 River Road','17, 23 and 33 South Passaic Avenue':'17 South Passaic Avenue','Post Office Plaza, Bowers Lane':'Bowers Lane','311 Main Street':'311 Main Street','589 Main Street':'589 Main Street','58 North Passaic Avenue':'58 North Passaic Avenue','246 Main Street':'246 Main Street','Main Street business area, near University Avenue':'Main Street and University Avenue','The Ivy, River Road':'The Ivy, River Road'},SN=S.flatMap(x=>x[2].map(y=>y[0])),sid=n=>'site-'+(SN.indexOf(n)+1);
 const sites=t=>{$('jl').innerHTML=S.flatMap(x=>x[2]).filter(x=>!t||x[1]===t).map(x=>`<li><a href="#${sid(x[0])}">${x[0]}</a></li>`).join('');$('st').innerHTML=S.map(([h,d,l])=>{const a=l.filter(x=>!t||x[1]===t);return a.length?`<div class="stg"><h2>${h}</h2>${d?`<p>${d}</p>`:''}${a.map(([n,w,u,f,c,e,k,g,z,q=''])=>`<article class="site" id="${sid(n)}"><div><h3>${n}</h3><p class="c">${w}. ${q}${f===u?`${u} affordable homes`:`${u} homes, ${f} affordable`}</p><div class="u${z?' z':''}" role="img" aria-label="${f} of ${u} homes are affordable">${'<i class="a"></i>'.repeat(f)+'<i></i>'.repeat(u-f)}</div><p>${c}</p>${g?'<p style="margin-top:10px"><span class="flag">From news reports, official minutes not reviewed</span></p>':''}${MAP[n]?`<p class="mp"><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(MAP[n]+', Chatham, NJ 07928')}">View on map<span class="vh"> (${n})</span></a></p>`:''}</div><div><ol>${e.map(([x,y])=>`<li><time>${x}</time><span>${y}</span></li>`).join('')}</ol><p class="src">Sources: ${k.map(([x,y])=>`<a href="${y}">${x}</a>`).join(', ')}</p></div></article>`).join('')}</div>`:''}).join('');document.querySelectorAll('#homes .flt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t))};
 document.querySelector('#homes .flt').addEventListener('click',e=>{const b=e.target.closest('button');if(b)sites(b.dataset.t)});sites('');
-const isH=h=>h==='homes'||/^site-\d+$/.test(h);
-const route=e=>{const h=location.hash.slice(1),v=isH(h),was=!$('homes').hidden;$('homes').hidden=!v;$('home').hidden=v;document.title=v?'Housing sites | Shape Chatham':'Shape Chatham';if(h!=='homes'&&h&&$(h)){$(h).scrollIntoView();if(v&&e){const t=$(h).querySelector('h3');if(t){t.tabIndex=-1;t.focus({preventScroll:true})}}}else if(v){scrollTo(0,0);if(e&&!was)$('hhh').focus({preventScroll:true})}};addEventListener('hashchange',e=>{route(e);spy()});
+const view=h=>/^(homes|site-\d+)$/.test(h)?'homes':h==='town'?'town':'home',VT={home:'Shape Chatham',homes:'Housing sites | Shape Chatham',town:'About Chatham | Shape Chatham'};
+const shown=()=>['homes','town'].find(i=>!$(i).hidden)||'home';
+const route=e=>{const h=location.hash.slice(1),v=view(h),was=shown();for(const i in VT)$(i).hidden=i!==v;document.title=VT[v];if(h&&h!==v&&$(h)){$(h).scrollIntoView();if(v!=='home'&&e){const t=$(h).querySelector('h3');if(t){t.tabIndex=-1;t.focus({preventScroll:true})}}}else if(v!=='home'){scrollTo(0,0);if(e&&was!==v)$(v==='homes'?'hhh':'tnh').focus({preventScroll:true})}};addEventListener('hashchange',e=>{route(e);spy()});
+const dots=(id,n,w)=>{let c='';for(let i=1;i<=n;i++)c+=`<circle cx="${(4+(.5+.7548776662*i)%1*(w-8)).toFixed(1)}" cy="${(4+(.5+.5698402910*i)%1*(w-8)).toFixed(1)}" r="1.9"/>`;$(id).setAttribute('viewBox',`0 0 ${w} ${w}`);$(id).innerHTML=c};for(const d of document.querySelectorAll('.cmpr>div:not(.hd)'))d.querySelectorAll('dd').forEach((x,i)=>x.insertAdjacentHTML('afterbegin',`<span class="vh">${i?'Township':'Borough'}: </span>`));dots('sqb',100,100);dots('sqt',113,196.6);
 const bar=document.querySelector('.bar'),nav=bar.querySelector('nav'),links=[...nav.children];let cur,SEC;
 const mnu=o=>{bar.classList.toggle('open',o);$('mn').setAttribute('aria-expanded',o)};
 $('mn').addEventListener('click',()=>mnu(!bar.classList.contains('open')));nav.addEventListener('click',e=>{if(e.target.closest('a'))mnu(false)});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('open')){mnu(false);$('mn').focus()}});
 document.addEventListener('pointerdown',e=>{if(!bar.contains(e.target))mnu(false)});bar.addEventListener('focusout',e=>{if(e.relatedTarget&&!bar.contains(e.relatedTarget))mnu(false)});
-$('sk').addEventListener('click',e=>{e.preventDefault();const m=$('homes').hidden?$('home'):$('homes');m.tabIndex=-1;m.focus({preventScroll:true});m.scrollIntoView()});
+$('sk').addEventListener('click',e=>{e.preventDefault();const m=$(shown());m.tabIndex=-1;m.focus({preventScroll:true});m.scrollIntoView()});
 const spy=()=>{bar.classList.toggle('on',scrollY>60);
 const line=bar.getBoundingClientRect().bottom+120;
-let k='';if(!$('homes').hidden)k='homes';else if($('about').getBoundingClientRect().top<=line)k='';else for(const i of SEC??=[...document.querySelectorAll('#home section[id]')].map(x=>x.id))if($(i).getBoundingClientRect().top<=line)k=i==='housing'?'homes':i;
-if(scrollY<60&&k!=='homes')k='';if(k===cur)return;cur=k;bar.classList.toggle('at',!!k);$('cs').textContent=links.find(a=>a.hash==='#'+k)?.textContent||'';
+let k='';if(shown()!=='home')k=shown();else if($('about').getBoundingClientRect().top<=line)k='';else for(const i of SEC??=[...document.querySelectorAll('#home section[id]')].map(x=>x.id))if($(i).getBoundingClientRect().top<=line)k=i==='housing'?'homes':i==='chatham'?'town':i;
+if(scrollY<60&&shown()==='home')k='';if(k===cur)return;cur=k;bar.classList.toggle('at',!!k);$('cs').textContent=links.find(a=>a.hash==='#'+k)?.textContent||'';
 for(const a of links){const y=a.hash==='#'+k;y?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(y)nav.scrollLeft=a.offsetLeft-nav.offsetLeft-(nav.clientWidth-a.offsetWidth)/2}if(!k)nav.scrollLeft=0};
 addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);
 $('up').addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
@@ -562,7 +641,7 @@ const forecast=async()=>{if(document.hidden||Date.now()-tf0<18e5)return;tf0=Date
 const q=j.properties,P=q.periods.filter(p=>Date.parse(p.endTime)>Date.now()&&Number.isFinite(p.temperature));if(P.length<4||Date.now()-Date.parse(q.updateTime)>1296e5)throw 0;$('wk').style.minHeight='';showF(P,today())}catch{fail();tf0=Date.now()-15e5}settle()};
 // If the page opened at a section, stay there when weather above it changes height
 let moved=0;for(const e of['wheel','touchstart','keydown','pointerdown'])addEventListener(e,()=>moved=1,{once:true,passive:true});
-const settle=()=>{const h=location.hash.slice(1);if(!moved&&h&&!isH(h)&&$(h))$(h).scrollIntoView()};
+const settle=()=>{const h=location.hash.slice(1);if(!moved&&h&&view(h)==='home'&&$(h))$(h).scrollIntoView()};
 const wxs=()=>{alerts();forecast()};wxs();setInterval(wxs,6e4);document.addEventListener('visibilitychange',wxs);
 fill('gv',[['Borough Council',[['Carolyn Dempsey, mayor',2027],['Nicholas C. Eck',2029],['Miles Gilmore',2028],['Katherine Hay',2027],['Arianna “Sophia” Hull',2029],['Karen Koronkiewicz',2028],['Jocelyn Mathiasen',2027]],'Eck and Hull won seats in November.'],['Township Committee',[['Craig Alperowitz',2027],['Michael Choi',2028],['Stacey Ewald',2028],['Martin McHugh',2029],['Jennifer Rowland',2029]],'Rowland was mayor in 2026. The 2027 mayor isn’t confirmed yet.'],['School board',[['Sally Allen, Township',2027],['Ann Ciccarelli, Borough',2027],['Chris Delsandro, Borough',2028],['Katherine Peck, Township',2027],['Susan Ross, Township',2028],['Michael Ryan, Borough',2029],['Bradley Smith, Township',2029],['Jill Critchley Weber, Borough',2029],['Yinglu Zhang, Township',2028]],'Ryan, Smith and Weber won new terms in November. The district lists Ciccarelli as president and Ross as vice president. We haven’t confirmed the 2027 officers.']],([t,l,n])=>`<div><h3>${t}</h3><ul>${l.map(([a,b])=>`<li>${a}<span>${b}</span></li>`).join('')}</ul><p style="font-size:.9375rem;margin-top:12px;color:var(--soft)">${n}</p></div>`);
 const V0=3513808400,V1=6064565000,K=V0/V1,mu=13208490.46/V0*100,lib=1577786.55/V0*100;
@@ -608,9 +687,9 @@ let typed=false;tf.addEventListener('input',()=>typed=true);
 document.addEventListener('visibilitychange',()=>{if(APP&&!document.hidden&&!typed&&navigator.onLine&&Date.now()-T0>36e5)location.reload()});
 // Visit counter: GoatCounter, no cookies. GC is the account name, which is public. Leave it empty to turn counting off.
 const GC='shapechatham',NC='no-count',off=()=>{try{return localStorage.getItem(NC)==='1'}catch{return false}},seenP=new Set;
-const count=()=>{const p=$('homes').hidden?'/':'/housing';if(!GC||location.hostname!=='marino35.github.io'||seenP.has(p)||off()||navigator.webdriver||navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;
+const count=()=>{const p={home:'/',homes:'/housing',town:'/about-chatham'}[shown()];if(!GC||location.hostname!=='marino35.github.io'||seenP.has(p)||off()||navigator.webdriver||navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;
 let f='';try{const u=new URL(document.referrer);if(!seenP.size&&u.host!==location.host)f=u.origin+u.pathname}catch{}
-seenP.add(p);new Image().src=`https://${GC}.goatcounter.com/count?${new URLSearchParams({p,t:p==='/'?'Home':'Housing',r:f,rnd:Math.random().toString(36).slice(2)})}`};
+seenP.add(p);new Image().src=`https://${GC}.goatcounter.com/count?${new URLSearchParams({p,t:{home:'Home',homes:'Housing',town:'About Chatham'}[shown()],r:f,rnd:Math.random().toString(36).slice(2)})}`};
 const ncl=()=>$('nc').textContent=off()?'Your visits aren’t counted on this device. Count them again':'Don’t count my visits';
 try{localStorage.getItem(NC);$('nc').hidden=false;ncl()}catch{}
 $('nc').addEventListener('click',()=>{try{off()?localStorage.removeItem(NC):localStorage.setItem(NC,'1')}catch{}ncl()});
