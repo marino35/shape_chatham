@@ -19,36 +19,51 @@
 --sky:light-dark(#f9b99a,#13343d);--teal:light-dark(#0e4b50,#082a2f);--straw:light-dark(#f4d684,#d9b65c);--red:light-dark(#b92b27,#f0786c);--bar:light-dark(#0e6b72,#5fb7b8);--pale:light-dark(#cfe2e0,#27494e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:60px}@media(max-width:1100px){html{scroll-padding-top:48px}}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:60px}@media(max-width:1100px){html{scroll-padding-top:58px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
 .in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
 section{padding-block:clamp(40px,6vw,76px)}
 h1,h2,h3,p,ul,ol,dl,dd{margin:0}ul,ol{padding:0;list-style:none}
-h1{font-size:clamp(34px,5.4vw,58px);line-height:1.03;font-weight:800;letter-spacing:-.022em;max-width:17ch;text-wrap:balance}
-h2{font-size:clamp(28px,3.8vw,42px);line-height:1.07;font-weight:800;letter-spacing:-.018em;max-width:22ch;text-wrap:balance}
-h3{font-size:20px;line-height:1.25;font-weight:700}
+h1{font-size:clamp(2.125rem,5.4vw,3.625rem);line-height:1.03;font-weight:800;letter-spacing:-.022em;max-width:17ch;text-wrap:balance}
+h2{font-size:clamp(1.75rem,3.8vw,2.625rem);line-height:1.07;font-weight:800;letter-spacing:-.018em;max-width:22ch;text-wrap:balance}
+h3{font-size:1.25rem;line-height:1.25;font-weight:700}
 p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.src{font-size:14px;color:var(--soft);margin-top:18px}
-.flag{display:inline-block;font-size:13px;font-weight:500;line-height:1.3;border:1px dashed currentColor;border-radius:4px;padding:2px 7px}
+.src{font-size:.875rem;color:var(--soft);margin-top:18px}
+.flag{display:inline-block;font-size:.8125rem;font-weight:500;line-height:1.3;border:1px dashed currentColor;border-radius:4px;padding:2px 7px}
+.skip{position:absolute;left:12px;top:-80px;z-index:9;background:var(--ink);color:var(--bg);font-weight:700;padding:12px 18px;border-radius:0 0 6px 6px}.skip:focus{top:0}
+main:focus,h1:focus{outline:0}
+.new{display:inline-block;font-size:.8125rem;font-weight:700;line-height:1.3;border-radius:4px;padding:2px 7px;margin-right:8px;background:var(--ink);color:var(--bg);vertical-align:2px}
+a[href^="tel:"]{white-space:nowrap}@media(max-width:460px){.flt{gap:8px!important}.flt button{padding:0 13px!important}}.flt{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}.flt button,.more{font:700 1rem "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:6px;background:none;color:inherit;cursor:pointer}.flt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.more:hover{text-decoration:underline}
+[hidden]{display:none!important}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .b{height:22px;background:var(--bar);border-radius:0 4px 4px 0}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" id="sk" href="#home">Skip to content</a>
 
 <style>
 .hero{background:var(--sky);color:light-dark(#14282b,#f3ece0);overflow:hidden}
 .bar{position:sticky;top:0;z-index:5;background:var(--sky);color:light-dark(#14282b,#f3ece0);border-bottom:1px solid transparent}.bar.on{border-color:currentColor}
-.top{display:flex;align-items:center;gap:0 20px;min-height:60px}.top b{font-size:21px;font-weight:800;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}.top b a{text-decoration:none}
+.top{display:flex;align-items:center;gap:0 20px;min-height:60px}.top b{font-size:1.3125rem;font-weight:800;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}.top b a{text-decoration:none}
 .top nav{display:flex;gap:0 20px;overflow-x:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
-.top nav a{flex:none;padding-block:11px 8px;border-bottom:3px solid transparent;font-size:16px;font-weight:500;text-decoration:none;white-space:nowrap}.top nav a:hover{border-color:currentColor}.top nav a[aria-current]{font-weight:700;border-color:currentColor}.top nav a:focus-visible{outline-offset:-3px}
-#up{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 0 0 16px;border:0;border-left:1px solid currentColor;background:none;color:inherit;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}#up:hover{text-decoration:underline}#up svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.top nav a{flex:none;padding-block:11px 8px;border-bottom:3px solid transparent;font-size:1rem;font-weight:500;text-decoration:none;white-space:nowrap}.top nav a:hover{border-color:currentColor}.top nav a[aria-current]{font-weight:700;border-color:currentColor}.top nav a:focus-visible{outline-offset:-3px}
+#up{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 0 0 16px;border:0;border-left:1px solid currentColor;background:none;color:inherit;font-family:inherit;font-size:1rem;font-weight:700;cursor:pointer}#up:hover{text-decoration:underline}#up svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .bar:not(.on) #up{visibility:hidden}
-@media(max-width:1100px){.bar{top:-46px}.top{flex-wrap:wrap;gap:0 14px;min-height:0}.top b{flex:0 0 100%;height:46px;line-height:50px}.top nav{flex:1}.bar:not(.on) #up{display:none}}
+#mn,#cs{display:none}
+@media(max-width:1100px){.top{min-height:54px;gap:0 14px;position:relative}.top b{font-size:min(1.25rem,5.9vw)}
+#mn{display:inline-flex;align-items:center;gap:8px;flex:none;min-height:44px;padding:0 14px;border:2px solid currentColor;border-radius:6px;background:none;color:inherit;font:700 1rem "Schibsted Grotesk",system-ui,sans-serif;font-size:min(1rem,4.6vw);cursor:pointer}#mn svg{width:15px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.bar.on.at .top b{display:none}.bar.on.at #cs{display:block;margin-right:auto;font-weight:700;font-size:min(1.0625rem,4.8vw);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar:not(.on) #up{display:none}#up{border:0;padding:0;order:1;font-size:min(1rem,4.6vw)}#mn{order:2}
+.top nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--sky);border-bottom:2px solid currentColor;box-shadow:0 0 0 100vmax rgba(0,0,0,0);padding:4px max(5vw,18px) 16px;max-height:calc(100vh - 54px);max-height:calc(100dvh - 54px);overflow-y:auto}
+.bar .in.top{padding-inline:0;max-width:none}.bar .top b,.bar.on.at #cs{margin-left:max(5vw,18px)}#mn{margin-right:max(5vw,18px)}
+.bar.open nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 32px}.bar.open nav a{padding:13px 0;border:0;border-top:1px solid color-mix(in srgb,currentColor 28%,transparent);font-size:1.125rem}.bar.open{border-color:transparent}.bar.open nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}}
 .lead{padding-block:clamp(24px,4vw,52px) 8px;display:grid;gap:20px}
-.lead p{font-size:clamp(18px,2vw,21px);line-height:1.42;max-width:52ch}
-.go{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:light-dark(#14282b,#f4d684);color:light-dark(#fff,#14282b);font-weight:700;border-radius:6px;text-decoration:none}.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}.acts a:not(.go){font-size:17px;font-weight:700;padding-block:10px}.go:hover{text-decoration:underline}
+.lead .tl{font-size:1rem;line-height:1.45;max-width:64ch}.td{padding-block:26px 34px}.td h2{font-size:1.375rem;line-height:1.2;letter-spacing:-.01em}.td dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3.6vw,48px);margin-top:12px}.td dl>div{border-top:2px solid currentColor;padding:10px 0 12px}.td dt{font-weight:700}.td dd{line-height:1.4}.td dd span{display:block}.td dd a{display:inline-block;font-weight:700;padding-block:8px 4px;margin-right:20px}.td #tn{font-weight:500;margin-top:8px}
+@media(max-width:800px){.td dl{grid-template-columns:minmax(0,1fr)}.td dl>div{display:grid;grid-template-columns:5.6rem minmax(0,1fr);gap:0 14px}}@media(max-width:800px) and (min-width:0){.td{container-type:inline-size}}@container (max-width:17em){.td dl>div{grid-template-columns:minmax(0,1fr)!important}}
+.lead p{font-size:clamp(1.125rem,2vw,1.3125rem);line-height:1.42;max-width:52ch}
+.go{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:light-dark(#14282b,#f4d684);color:light-dark(#fff,#14282b);font-weight:700;border-radius:6px;text-decoration:none}.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}.acts a:not(.go){font-size:1.0625rem;font-weight:700;padding-block:10px}.go:hover{text-decoration:underline}
 .hero svg{display:block;width:100%;height:clamp(250px,33vw,430px)}
 .r1{fill:light-dark(#efa08a,#1a434c)}.r2{fill:light-dark(#c97f78,#1f4f55)}.r3{fill:light-dark(#8d6468,#1b454a)}
 .water{fill:light-dark(#2f7d86,#0c2a33)}.wl{stroke:light-dark(#8fc3c4,#3b6d75);stroke-width:3;fill:none;stroke-linecap:round}
@@ -59,16 +74,16 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 .lb{font:700 21px "Schibsted Grotesk",system-ui,sans-serif;fill:#14282b}.tag{fill:#fff}
 </style>
 <style>
-.wab{font-size:16px;line-height:1.35}.wab .al1{background:#f6c945;color:#14282b}.wab .al1.w{background:#a82320;color:#fff}.wab .al1.n{background:light-dark(#14282b,#eaf1ee);color:light-dark(#fff,#14282b)}.wab .al1+.al1{border-top:1px solid currentColor}.wab button{margin-left:auto;min-height:36px;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}@media(max-width:700px){.wab button{margin-left:0}}
-.wab .in{display:flex;flex-wrap:wrap;align-items:center;gap:2px 20px;padding-block:9px}.wab strong{font-size:18px;font-weight:800}.wab a{font-weight:700;padding-block:6px;margin-left:auto}@media(max-width:700px){.wab a{margin-left:0;flex-basis:100%}}
+.wab{font-size:1rem;line-height:1.35}.wab .al1{background:#f6c945;color:#14282b}.wab .al1.w{background:#a82320;color:#fff}.wab .al1.n{background:light-dark(#14282b,#eaf1ee);color:light-dark(#fff,#14282b)}.wab .al1+.al1{border-top:1px solid currentColor}.wab button{margin-left:auto;min-height:36px;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}@media(max-width:700px){.wab button{margin-left:0}}
+.wab .in{display:flex;flex-wrap:wrap;align-items:center;gap:2px 20px;padding-block:9px}.wab strong{font-size:1.125rem;font-weight:800}.wab a{font-weight:700;padding-block:6px;margin-left:auto}@media(max-width:700px){.wab a{margin-left:0;flex-basis:100%}}
 .wab :focus-visible{outline-color:currentColor}
 #weather{background:light-dark(#d9e9ee,#0f2f3b)}#weather .src{color:inherit;opacity:.86}
 .wx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:30px clamp(36px,6vw,84px);margin-top:26px;align-items:start}@media(max-width:860px){.wx{grid-template-columns:minmax(0,1fr)}}
-.nx b{display:block;font-size:clamp(25px,3vw,34px);line-height:1.13;font-weight:800;letter-spacing:-.015em;text-wrap:balance}.nx p{margin-top:12px}.nx .acts{margin-top:20px}
-.wk{min-height:440px}.wk li{display:grid;grid-template-columns:100px 38px minmax(0,1fr) auto;gap:4px 14px;padding:12px 0;border-top:1px solid light-dark(#a3bcc4,#35555f);align-items:start}.wk li:first-child{border-top:2px solid currentColor}
-.wk strong{font-weight:700;line-height:1.3}.wk small{display:block;font-size:14px;font-weight:400}.wk svg{width:38px;height:38px;display:block;margin-top:-6px}.wk i{font-style:normal}.wk .sh{display:none}.wk p{font-size:16px;line-height:1.4}.wk p+p{font-size:15px;margin-top:2px}.wk .wet{font-weight:700}
-.wk .hl{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.3}.wk .hl b{font-weight:800;font-size:18px}
-@media(max-width:460px){.wk li{grid-template-columns:54px 32px minmax(0,1fr) auto;gap:4px 10px}.wk svg{width:32px;height:32px;margin-top:-4px}.wk .lg{display:none}.wk .sh{display:inline}}
+.nx b{display:block;font-size:clamp(1.5625rem,3vw,2.125rem);line-height:1.13;font-weight:800;letter-spacing:-.015em;text-wrap:balance}.nx p{margin-top:12px}.nx .acts{margin-top:20px}
+.wk{min-height:440px;container-type:inline-size}.wk li{display:grid;grid-template-columns:5.9em 38px minmax(0,1fr) auto;gap:4px 14px;padding:12px 0;border-top:1px solid light-dark(#a3bcc4,#35555f);align-items:start}.wk li:first-child{border-top:2px solid currentColor}
+.wk strong{font-weight:700;line-height:1.3}.wk small{display:block;font-size:.875rem;font-weight:400}.wk svg{width:38px;height:38px;display:block;margin-top:-6px}.wk i{font-style:normal}.wk .wd{display:none}.wk p{font-size:1rem;line-height:1.4}.wk p+p{font-size:.9375rem;margin-top:2px}.wk .wet{font-weight:700}
+.wk .hl{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.3}.wk .hl b{font-weight:800;font-size:1.125rem}
+@media(max-width:460px){.wk li{grid-template-columns:3.3em 32px minmax(0,1fr) auto;gap:4px 10px}.wk svg{width:32px;height:32px;margin-top:-4px}.wk .lg{display:none}.wk .wd{display:inline}}@container (max-width:14.5em){.wk li{grid-template-columns:32px minmax(0,1fr) auto}.wk strong{grid-column:1/-1}.wk strong small{display:inline;margin-left:8px}}
 .i-s{fill:light-dark(#d98e04,#f6c945)}.i-c{fill:light-dark(#fff,#a9c0c6);stroke:light-dark(#3d5961,#a9c0c6);stroke-width:1.6}.i-l{fill:none;stroke:light-dark(#0e6b72,#8fd3d4);stroke-width:2.2;stroke-linecap:round}.i-b{fill:light-dark(#d98e04,#f6c945)}.i-m{fill:light-dark(#4b5f61,#d7e2e0)}
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -84,15 +99,21 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 </defs></svg>
 <div id="sv" class="wab" role="status"></div>
 <div id="wa" class="wab" role="region" aria-label="Storm alerts" aria-live="polite"></div>
-<div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><nav aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#weather">Weather</a><a href="#travel">Getting around</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#people">Who decides</a></nav><button id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 13V1M2 6l5-5 5 5"/></svg>Top</button></div></div>
+<div class="bar"><div class="in top"><b><a href="#top">Shape Chatham</a></b><span id="cs" aria-hidden="true"></span><button id="mn" type="button" aria-expanded="false" aria-controls="nv"><svg viewBox="0 0 15 13" aria-hidden="true"><path d="M1 2h13M1 6.500h13M1 11h13"/></svg>Menu</button><nav id="nv" aria-label="Sections"><a href="#vote">School vote</a><a href="#news">News</a><a href="#weather">Weather</a><a href="#travel">Getting around</a><a href="#taxes">Tax tool</a><a href="#homes">Housing</a><a href="#dates">Dates</a><a href="#people">Who decides</a></nav><button id="up" type="button" aria-label="Back to top"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 13V1M2 6l5-5 5 5"/></svg>Top</button></div></div>
 <main id="home">
 <header class="hero">
 <div class="in">
 <div class="lead">
+<p class="tl">An independent, resident-run guide to Chatham Borough and Chatham Township, New Jersey. <a href="#about">About this site</a></p>
 <h1 id="hh">Chatham votes January 26 on $54.2 million for schools</h1>
-<p id="hp">Voters in both towns will decide three questions on school repairs, new turf and a field house. The district estimates $37 a month for a Borough home assessed at $1 million, and $47 for a Township one.</p>
-<p class="acts"><a class="go" id="hg" href="#vote">See the three questions</a><a id="ha" href="#taxes">Estimate your tax bill</a></p>
+<p id="hp">Voters in both towns will decide three questions on school repairs, new turf and a field house. What it would cost you depends on your home’s assessed value.</p>
+<p class="acts"><a class="go" id="hg" href="#vote">How to vote</a><a id="ha" href="#questions">See the questions</a><a id="hc" class="wc" href="#tf">Work out your cost</a></p>
 </div>
+<section class="td" aria-labelledby="tdh"><h2 id="tdh">Today in Chatham</h2><dl>
+<div><dt>Weather</dt><dd><span id="tw">Loading the forecast</span> <a href="#weather">7-day forecast</a></dd></div>
+<div><dt>Getting around</dt><dd><span id="tt"></span> <a href="https://www.njtransit.com/dv-to/Chatham%20Station">Live trains</a><a href="#travel">Airport drive</a></dd></div>
+<div><dt>Next date</dt><dd><span id="tx"></span> <a href="#dates">All dates</a></dd></div>
+</dl><p id="tn" hidden></p></section>
 </div>
 <svg viewBox="0 0 1440 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of a winter valley: marsh, hillside houses and a brick school on the left, a train crossing a stone bridge over the Passaic River, and brick shops on the right.">
 <defs>
@@ -139,45 +160,58 @@ p{max-width:64ch}a{color:inherit;text-underline-offset:3px;text-decoration-thick
 </header>
 <style>
 #hs{background:light-dark(#fff1cf,#1d3b40)}#hs .in{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 16px;padding-block:18px;align-items:start}#hs img{width:56px;height:56px;border-radius:13px;display:block}
-#hs b{font-size:19px;line-height:1.25;font-weight:800}#hs p{font-size:16px;margin-top:3px}#hs svg{width:17px;height:19px;vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#hs b{font-size:1.1875rem;line-height:1.25;font-weight:800}#hs p{font-size:1rem;margin-top:3px}#hs svg{width:17px;height:19px;vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #hs button{min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 </style>
 <aside id="hs" aria-label="Add this site to your Home Screen" hidden><div class="in"><img src="icon-180.png" alt="" width="56" height="56"><div><b>Keep Shape Chatham on your iPhone</b><p>Tap Share <svg viewBox="0 0 17 19" aria-hidden="true"><path d="M8.500 12V1.500M5 4.500l3.500-3.500L12 4.500M5 7.500H2v10h13v-10h-3"/></svg>, then “Add to Home Screen.” If you don’t see Share, tap the three dots first.</p><button type="button" id="hx">Don’t show this again</button></div></div></aside>
 
 <style>
 #vote{background:var(--teal);color:#fff}#vote .src{color:#c4d9d6}#vote :focus-visible{outline-color:#f4d684}
-.when{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:18px;font-size:19px}.when strong{font-size:clamp(44px,7vw,76px);line-height:1;font-weight:800;color:#f4d684;letter-spacing:-.02em}
-.q{display:grid;gap:26px;margin-top:36px}.q li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr);gap:6px 36px;align-items:center}
-.q p{font-size:16px;color:#dbe8e6}.q .b{background:#f4d684;height:28px}.qb{display:grid;grid-template-columns:minmax(0,1fr) 84px;gap:12px;align-items:center}.qb b{font-size:20px}
-.cost{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px 40px;margin-top:40px;padding-top:26px;border-top:1px solid #4d7d80}
-.cost strong{display:block;font-size:36px;line-height:1.1;font-weight:800}
-details{margin-top:26px;border-top:1px solid #4d7d80;border-bottom:1px solid #4d7d80}summary{cursor:pointer;padding:13px 0;font-weight:700;min-height:44px}
-.pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 40px;padding-bottom:22px}.pl li{padding:5px 0;font-size:16px}
+.when{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:18px;font-size:1.1875rem}.when strong{font-size:clamp(2.75rem,7vw,4.75rem);line-height:1;font-weight:800;color:#f4d684;letter-spacing:-.02em}
+.sh{font-size:clamp(1.4375rem,2.5vw,1.8125rem);line-height:1.14;font-weight:800;letter-spacing:-.012em;margin-top:clamp(34px,4.4vw,52px)}#how .sh+p{margin-top:10px}.hw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 clamp(32px,5vw,72px);margin-top:14px}.hw li{border-top:1px solid #4d7d80;padding:13px 0 16px}.hw b{font-size:1.1875rem;line-height:1.3}.hw p{font-size:1rem;margin-top:3px;color:#e6efed}#vote .acts .go{background:#f4d684;color:#14282b}#ap{margin-top:28px}
+.q{display:grid;gap:26px;margin-top:20px}.q li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr);gap:6px 36px;align-items:center}
+.q p{font-size:1rem;color:#dbe8e6}.q .b{background:#f4d684;height:28px}.qb{display:grid;grid-template-columns:minmax(0,1fr) 5.25rem;gap:12px;align-items:center}.qb b{font-size:1.25rem}
+.cost{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px 40px;margin-top:16px}
+.cost strong{display:block;font-size:2.25rem;line-height:1.1;font-weight:800}
+summary{cursor:pointer;padding:13px 0;font-weight:700;min-height:44px}
+.pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 clamp(32px,5vw,72px);margin-top:16px;align-items:start}.pl details{border-top:1px solid #4d7d80;border-bottom:1px solid #4d7d80;margin-bottom:-1px}.pl summary{font-size:1.1875rem}.pl ul{padding-bottom:10px}.pl li{display:grid;gap:1px;padding:9px 0;border-top:1px solid #4d7d80;font-size:1rem;line-height:1.4}.pl li span{color:#e6efed}
 @media(max-width:640px){.q li{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="vote"><div class="in">
-<h2>Three questions on the school ballot</h2>
+<h2>The January 26 school vote</h2>
 <p class="when"><strong id="cd">Jan. 26</strong><span id="cdt">Tuesday, polls open 7 a.m. to 8 p.m.</span></p>
-<p id="ap" style="margin-top:14px">The district’s <a href="https://www.chatham-nj.org/page/referendum/">referendum page</a> still says “Pending NJ DOE Approval,” meaning the state Department of Education. It also says the vote is scheduled for January 26, and the county has posted its official notice. We couldn’t confirm whether the approval has come through.</p>
+<div id="how"><h3 class="sh">How to vote</h3>
+<ul class="hw">
+<li data-end="2027-01-05"><b>Register by Tuesday, January 5</b><p>You have to be registered in Chatham Borough or Chatham Township. <a href="https://www.morriscountynj.gov/Government/Voting-and-Elections/Am-I-Registered-to-Vote">Check if you’re registered</a> or <a href="https://www.morriscountynj.gov/Government/Voting-and-Elections/Register-to-Vote">see how to register</a>.</p></li>
+<li data-end="2027-01-25"><b>Ask for a mail ballot</b><p>A mailed application has to reach the County Clerk by January 19. In person, you have until 3 p.m. on January 25. <a href="https://www.morriscountyclerk.org/Services/Vote-by-Mail">How to apply</a>, or call <a href="tel:+19732856066">973-285-6066</a>.</p></li>
+<li><b>Return a mail ballot by January 26</b><p>Use the drop box at Borough Hall, 54 Fairmount Avenue (south side entrance), or the Township Municipal Building, 58 Meyersville Road (front entrance), before polls close at 8 p.m. If you mail it, it has to be postmarked by January 26.</p></li>
+<li><b>Or vote in person on January 26</b><p>Go to your district’s polling place, 7 a.m. to 8 p.m. There’s no early in-person voting for this election. The county says every polling place is accessible.</p></li>
+</ul>
+<h3 class="sh">Where to vote</h3>
+<p>Your district number is on the sample ballot the county mails by January 20. You can also use the state’s <a href="https://voter.svrs.nj.gov/polling-place-search">polling place search</a> or call the Board of Elections at <a href="tel:+19732856715">973-285-6715</a>, weekdays 8:30 a.m. to 4:30 p.m.</p>
+<div class="pl">
+<details><summary>Borough polling places</summary><ul><li><b>Districts 1 and 2</b><span>Firehouse meeting room, 1 Firehouse Plaza</span></li><li><b>Districts 3, 4, 6 and 8</b><span>Lum Avenue School (ECLC), 21 Lum Avenue</span></li><li><b>Districts 5, 7 and 9</b><span>Washington Avenue School gym, 102 Washington Avenue</span></li></ul></details>
+<details><summary>Township polling places</summary><ul><li><b>District 1</b><span>Green Village Fire House lobby, 529 Green Village Road</span></li><li><b>Districts 2, 3, 4 and 5</b><span>Corpus Christi Church, 234 Southern Boulevard</span></li><li><b>District 6</b><span>Senior Center, 58 Meyersville Road</span></li><li><b>Districts 7, 8 and 9</b><span>Municipal Building community room, 58 Meyersville Road</span></li><li><b>District 10</b><span>Briarwood Coachlight Clubhouse, 235 River Road</span></li></ul></details>
+</div></div>
+<h3 class="sh" id="questions">The three questions</h3>
 <ol class="q" id="q"></ol>
+<p id="ap"><strong>Status:</strong> the district’s <a href="https://www.chatham-nj.org/page/referendum/">referendum page</a> still says “Pending NJ DOE Approval,” meaning the state Department of Education. It also says the vote is scheduled for January 26, and the county has posted its official notice. We couldn’t confirm whether the approval has come through.</p>
+<h3 class="sh">What it would cost</h3>
 <div class="cost">
 <div><strong>$37.38 a month</strong>Borough home assessed at $1 million</div>
 <div><strong>$46.51 a month</strong>Township home assessed at $1 million</div>
 <div><p>These are the school district’s estimates for the bond plan. By our calculation, the Township figure uses 2026 assessments. With the new ones, it comes to about $27 a month for each $1 million. The district expects state aid to cover about a fifth of the cost.</p></div>
 </div>
-<details><summary>Where to vote on January 26</summary><div class="pl">
-<div><h3>Chatham Borough</h3><ul><li>Districts 1 and 2: Chatham Borough Fire Department</li><li>Districts 3, 4, 6 and 8: ECLC</li><li>Districts 5, 7 and 9: Washington Avenue School</li></ul></div>
-<div><h3>Chatham Township</h3><ul><li>District 1: Green Village Fire Department</li><li>Districts 2 to 5: Corpus Christi</li><li>District 6: Chatham Senior Center</li><li>Districts 7 to 9: Township Municipal Building</li><li>District 10: Briarwood Coachlight Clubhouse</li></ul></div>
-</div></details>
-<p class="src">Sources: <a href="https://www.morriscountynj.gov/Home/Tabs/Public-Legal-Notices/Public-Legal-Notices/PUBLIC-NOTICE-TO-VOTERS-IN-THE-SCHOOL-DISTRICT-OF-THE-CHATHAMS-Chatham-Borough-Chatham-Township">Morris County election notice</a>, <a href="https://www.chatham-nj.org/page/referendum/">school district referendum page</a>. Questions about voting: Morris County Board of Elections, 973-285-6715. Checked January 1, 2027.</p>
+<p class="acts" style="margin-top:24px"><a class="go wc" href="#tf">Work out the cost for your home</a></p>
+<p class="src">Sources: <a href="https://www.morriscountynj.gov/Home/Tabs/Public-Legal-Notices/Public-Legal-Notices/PUBLIC-NOTICE-TO-VOTERS-IN-THE-SCHOOL-DISTRICT-OF-THE-CHATHAMS-Chatham-Borough-Chatham-Township">Morris County election notice</a> and its <a href="https://www.morriscountynj.gov/files/sharedassets/public/v/1/main-site/public-amp-legal-notices/2026/board-of-elections/publication-of-notice-to-the-school-districts-of-the-chathams-voters-special-school-election-bond-proposal-question-2027.pdf">list of polling places</a>, <a href="https://www.chatham-nj.org/page/referendum/">school district referendum page</a>, <a href="https://www.morriscountynj.gov/Government/Voting-and-Elections/Election-Calendar">county election calendar</a>, <a href="https://www.morriscountyclerk.org/Services/Vote-by-Mail">County Clerk on mail ballots</a>. Checked January 1, 2027.</p>
 </div></section>
 <style>
 #news{background:var(--sky);color:light-dark(#14282b,#f3ece0)}#news .src{color:inherit;opacity:.86}
 .top1{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px clamp(32px,5vw,72px);align-items:end;margin-top:28px;padding-bottom:36px}
-.top1 h3{font-size:clamp(24px,2.8vw,32px);line-height:1.12;font-weight:800;letter-spacing:-.012em;text-wrap:balance}.top1 p{margin-top:12px}.top1 a{font-weight:700}
-.sg{display:grid;gap:14px}.sg div{font-size:16px}.sg b{display:block;font-size:30px;line-height:1.1;font-weight:800}.sg i{display:block;height:24px;margin-top:6px;border-radius:0 4px 4px 0;background:light-dark(#14282b,#f4d684)}
+.top1 h3{font-size:clamp(1.5rem,2.8vw,2rem);line-height:1.12;font-weight:800;letter-spacing:-.012em;text-wrap:balance}.top1 p{margin-top:12px}.top1 a{font-weight:700}
+.sg{display:grid;gap:14px}.sg div{font-size:1rem}.sg b{display:block;font-size:1.875rem;line-height:1.1;font-weight:800}.sg i{display:block;height:24px;margin-top:6px;border-radius:0 4px 4px 0;background:light-dark(#14282b,#f4d684)}
 .ns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 clamp(28px,4vw,56px)}
-.ns li{border-top:2px solid currentColor;padding:14px 0 26px}.ns a{display:block;font-size:19px;line-height:1.25;font-weight:700;text-decoration:none;padding-block:4px}.ns a:hover{text-decoration:underline}.ns p{font-size:16px;margin-top:4px}.ns small{display:block;font-size:14px;margin-top:8px}
+.ns li{border-top:2px solid currentColor;padding:14px 0 26px}.ns a{display:block;font-size:1.1875rem;line-height:1.25;font-weight:700;text-decoration:none;padding-block:4px}.ns a:hover{text-decoration:underline}.ns p{font-size:1rem;margin-top:4px}.ns small{display:block;font-size:.875rem;margin-top:8px}
 </style>
 <section id="news"><div class="in">
 <h2>Local news</h2>
@@ -197,17 +231,17 @@ details{margin-top:26px;border-top:1px solid #4d7d80;border-bottom:1px solid #4d
 <style>
 #travel{background:light-dark(#efe3d2,#102a31)}#travel .src{color:inherit;opacity:.86}
 .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px clamp(36px,6vw,84px);margin-top:34px}
-.ways h3{font-size:clamp(23px,2.5vw,29px);line-height:1.14;font-weight:800;letter-spacing:-.012em}
-.rt{--g:light-dark(#1c7a3e,#6fd08f);--y:light-dark(#c98f00,#f6c945);--r:light-dark(#b92b27,#f0786c);display:flex;margin:22px 0 24px}.rt li{flex:1;position:relative;padding-top:28px;font-size:15px;line-height:1.25;font-weight:500;padding-right:8px}
+.ways h3{font-size:clamp(1.4375rem,2.5vw,1.8125rem);line-height:1.14;font-weight:800;letter-spacing:-.012em}
+.rt{--g:light-dark(#1c7a3e,#6fd08f);--y:light-dark(#c98f00,#f6c945);--r:light-dark(#b92b27,#f0786c);display:flex;margin:22px 0 24px}.rt li{flex:1;position:relative;padding-top:28px;font-size:.9375rem;line-height:1.25;font-weight:500;padding-right:8px}
 .rt li::before{content:"";position:absolute;left:0;top:7px;width:100%;height:6px;background:var(--rc)}.rt li:last-child{flex:0 0 auto}.rt li:last-child::before{width:9px}
 .rt li::after{box-sizing:border-box;content:"";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;border:4px solid var(--rc);background:light-dark(#efe3d2,#102a31)}.rt li:first-child::after,.rt li:last-child::after{background:var(--rc)}.rt li:first-child,.rt li:last-child{font-weight:700}
 .rt.car li:nth-child(2)::after,.rt.car li:nth-child(3)::after{border-radius:4px}
 .ways .acts{margin-bottom:10px}
 .dv{--g:light-dark(#1c7a3e,#6fd08f);--y:light-dark(#f2b705,#f6c945);--r:light-dark(#b92b27,#f0786c);margin:0 0 20px;border:2px solid currentColor;border-radius:8px;padding:6px 18px 12px}
-.dv dl{display:grid;gap:0}.dv dl div{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;padding:12px 0;border-bottom:1px solid light-dark(#b9a88f,#35525a)}.dv dt{flex:1 1 120px;font-size:16px}.dv dd{display:flex;align-items:center;gap:12px}.dv b{font-size:30px;line-height:1;font-weight:800;letter-spacing:-.015em;white-space:nowrap}
-.dv .pill{min-width:104px;text-align:center;font-size:14px;line-height:1.2;font-weight:700;padding:6px 10px;border-radius:4px}.pill.g{background:var(--g);color:light-dark(#fff,#0b1f24)}.pill.y{background:var(--y);color:#14282b}.pill.r{background:var(--r);color:light-dark(#fff,#0b1f24)}
-.gm{display:block;margin-top:8px;font:400 14px/1.3 Roboto,Arial,sans-serif;color:light-dark(#1f1f1f,#fff);white-space:nowrap}.dv p{font-size:14px;line-height:1.45;margin-top:10px}.al{margin-top:16px}.al li{border-top:1px solid light-dark(#b9a88f,#35525a);padding:14px 0 16px}.al h4{margin:0;font-size:18px;line-height:1.3;font-weight:700}.al p{font-size:16px;margin-top:4px}.al .flag{margin-top:8px}
-.pk{margin-top:44px;border-top:2px solid currentColor;padding-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px clamp(28px,4vw,56px)}.pk h3{grid-column:1/-1;font-size:clamp(21px,2.2vw,25px);font-weight:800}.pk strong{display:block;font-size:30px;line-height:1.1;font-weight:800;letter-spacing:-.01em;margin-bottom:4px}.pk div{font-size:16px}
+.dv dl{display:grid;gap:0}.dv dl div{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;padding:12px 0;border-bottom:1px solid light-dark(#b9a88f,#35525a)}.dv dt{flex:1 1 120px;font-size:1rem}.dv dd{display:flex;align-items:center;gap:12px}.dv b{font-size:1.875rem;line-height:1;font-weight:800;letter-spacing:-.015em;white-space:nowrap}
+.dv .pill{min-width:104px;text-align:center;font-size:.875rem;line-height:1.2;font-weight:700;padding:6px 10px;border-radius:4px}.pill.g{background:var(--g);color:light-dark(#fff,#0b1f24)}.pill.y{background:var(--y);color:#14282b}.pill.r{background:var(--r);color:light-dark(#fff,#0b1f24)}
+.gm{display:block;margin-top:8px;font:400 .875rem/1.3 Roboto,Arial,sans-serif;color:light-dark(#1f1f1f,#fff);white-space:nowrap}.dv p{font-size:.875rem;line-height:1.45;margin-top:10px}.al{margin-top:16px}.al li{border-top:1px solid light-dark(#b9a88f,#35525a);padding:14px 0 16px}.al h4{margin:0;font-size:1.125rem;line-height:1.3;font-weight:700}.al p{font-size:1rem;margin-top:4px}.al .flag{margin-top:8px}
+.pk{margin-top:44px;border-top:2px solid currentColor;padding-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px clamp(28px,4vw,56px)}.pk h3{grid-column:1/-1;font-size:clamp(1.3125rem,2.2vw,1.5625rem);font-weight:800}.pk strong{display:block;font-size:1.875rem;line-height:1.1;font-weight:800;letter-spacing:-.01em;margin-bottom:4px}.pk div{font-size:1rem}
 </style>
 <section id="travel"><div class="in">
 <h2>Getting to New York and Newark Airport</h2>
@@ -231,39 +265,43 @@ details{margin-top:26px;border-top:1px solid #4d7d80;border-bottom:1px solid #4d
 <style>
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:32px clamp(32px,5vw,72px);align-items:start}
 .stackd>*+*{margin-top:16px}
-.tool{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));margin-top:32px;border:2px solid var(--ink);border-radius:8px;overflow:hidden}
-.tool>*{padding:clamp(20px,3vw,34px)}.tin{background:light-dark(#f4d684,#4d431f);display:grid;gap:22px;align-content:start}
+.tool{--yl:light-dark(#f4d684,#4d431f);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:32px;border:2px solid var(--ink);border-radius:8px}
+.tin,.out{padding:clamp(20px,3vw,34px);display:grid;gap:26px;align-content:start}.tin{background:var(--yl);border-radius:6px 0 0 6px}.seg label{font-size:min(1.0625rem,5.2vw)}.ta,.tb,.rb{display:grid;gap:22px;align-content:start}.er{font-size:.9375rem;font-weight:700;margin-top:6px}.er::before{content:"";display:inline-block;width:0;height:0;border:6px solid transparent;border-top:0;border-bottom:10px solid currentColor;margin-right:7px}
+.bd{font-weight:500;margin-top:8px}.ra #t1{margin-top:14px}.ra .v{margin-top:14px}.ra .flag{font-size:.9375rem}
+@media(max-width:760px){.tool{grid-template-columns:minmax(0,1fr)}.tin,.out{display:contents}.ta,.ra,.tb,.rb{padding:22px 20px}.ta{order:1;background:var(--yl);border-radius:6px 6px 0 0}.ra{order:2}.tb{order:3;background:var(--yl)}.rb{order:4}}
 fieldset{border:0;padding:0;margin:0}legend,.fl{font-weight:700;padding:0;display:block;margin-bottom:7px}
 .seg{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink);border-radius:6px;overflow:hidden}.seg label{position:relative;display:grid;place-items:center;min-height:46px;font-weight:700;cursor:pointer}
 .seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}.seg label:has(:checked){background:var(--ink);color:var(--bg)}.seg label:has(:focus-visible){outline:3px solid var(--red);outline-offset:-5px}
-.mon{display:flex;align-items:center;background:var(--bg);border:2px solid var(--ink);border-radius:6px;padding-left:13px;font-size:20px;font-weight:700}.mon:focus-within{outline:3px solid var(--red);outline-offset:2px}
+.mon{display:flex;align-items:center;background:var(--bg);border:2px solid var(--ink);border-radius:6px;padding-left:13px;font-size:1.25rem;font-weight:700}.mon:focus-within{outline:3px solid var(--red);outline-offset:2px}
 .mon input{flex:1;width:100%;border:0;background:none;color:inherit;font:inherit;min-height:48px;padding:0 10px 0 4px;outline:0}
-.hint{font-size:15px;margin-top:6px}.sl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;font-size:16px}.sl+.sl{margin-top:10px}.sl output{font-weight:700}.sl input{grid-column:1/-1;width:100%;height:36px;margin:0;accent-color:light-dark(#14282b,#f4d684);cursor:pointer}
-.ck{display:grid;grid-template-columns:24px 1fr;gap:12px;font-size:16px;cursor:pointer;padding-block:4px}.ck input{width:24px;height:24px;margin:0;accent-color:light-dark(#14282b,#f4d684)}
-.rs{font:700 16px "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:6px;background:none;color:inherit;cursor:pointer;justify-self:start}
-.out{display:grid;gap:22px;align-content:start}.out .n{font-size:clamp(44px,6.4vw,64px);line-height:1;font-weight:800;letter-spacing:-.025em;margin-top:6px}.out .v{font-size:20px;line-height:1.35;font-weight:700}
-.cmp{display:grid;gap:10px}.cmp div{display:grid;grid-template-columns:48px minmax(0,1fr) 78px;gap:10px;align-items:center;font-size:16px}.cmp b,.pt b{text-align:right;font-variant-numeric:tabular-nums}.cmp .y{background:var(--pale)}.cmp i{display:block;height:26px;border-radius:0 4px 4px 0;background:var(--bar)}
-.pt{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}.pt th{font-weight:500;color:var(--soft);font-size:15px;text-align:right;padding-bottom:6px}.pt td{border-top:1px solid var(--line);padding:9px 0;text-align:right}.pt td:first-child,.pt th:first-child{text-align:left}.pt td:last-child{font-weight:700}.pt td+td,.pt th+th{padding-left:12px}@media(max-width:420px){.pt{font-size:15px}}
-[hidden]{display:none!important}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.hint{font-size:.9375rem;margin-top:6px}.sl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;font-size:1rem}.sl+.sl{margin-top:10px}.sl output{font-weight:700}.sl input{grid-column:1/-1;width:100%;height:36px;margin:0;accent-color:light-dark(#14282b,#f4d684);cursor:pointer}
+.ck{display:grid;grid-template-columns:24px 1fr;gap:12px;font-size:1rem;cursor:pointer;padding-block:4px}.ck input{width:24px;height:24px;margin:0;accent-color:light-dark(#14282b,#f4d684)}
+.rs{font:700 1rem "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:6px;background:none;color:inherit;cursor:pointer;justify-self:start}
+.out .n{font-size:clamp(min(2.75rem,13.5vw),6.4vw,4rem);overflow-wrap:anywhere;line-height:1;font-weight:800;letter-spacing:-.025em;margin-top:6px}.out .v{font-size:1.25rem;line-height:1.35;font-weight:700}
+.cmp{display:grid;gap:10px}.cmp div{display:grid;grid-template-columns:3em minmax(0,1fr) auto;gap:10px;align-items:center;font-size:1rem}.cmp b,.pt b{text-align:right;font-variant-numeric:tabular-nums}.cmp .y{background:var(--pale)}.cmp div>span{display:block}.cmp i{display:block;height:26px;border-radius:0 4px 4px 0;background:var(--bar)}
+.pt{width:100%;border-collapse:collapse;font-size:1rem;font-variant-numeric:tabular-nums}.pt th{font-weight:500;color:var(--soft);font-size:.9375rem;text-align:right;padding-bottom:6px}.pt td{border-top:1px solid var(--line);padding:9px 0;text-align:right}.pt td:first-child,.pt th:first-child{text-align:left}.pt td:last-child{font-weight:700}.pt td+td,.pt th+th{padding-left:12px}@media(max-width:420px){.pt{font-size:.9375rem}}
+.rb{container-type:inline-size}@container (max-width:13.2em){.pt thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.pt tr{display:grid;border-top:1px solid var(--line);padding:9px 0}.pt td,.pt td+td{display:flex;justify-content:space-between;border:0;padding:2px 0;text-align:right}.pt td:first-child{font-weight:700}.pt td:nth-child(2)::before{content:"2026"}.pt td:nth-child(3)::before{content:"2027"}.cmp div{grid-template-columns:minmax(0,1fr) auto}.cmp div>span{grid-column:1/-1;grid-row:2}}
 </style>
 <section id="taxes"><div class="in">
 <h2>Estimate your 2027 tax bill</h2>
 <p style="margin-top:14px">Choose your town and enter your home’s assessed value. Then test what happens if local taxes go up or down.</p>
 <form class="tool" id="tf">
-<div class="tin">
+<div class="tin"><div class="ta">
 <fieldset><legend>Your town</legend><div class="seg"><label><input type="radio" name="town" id="town-borough" value="b">Borough</label><label><input type="radio" name="town" id="town-township" value="t" checked>Township</label></div></fieldset>
-<div><label class="fl" for="val-2026">2026 assessed value</label><div class="mon">$<input id="val-2026" inputmode="numeric" autocomplete="off" value="800,000"></div><p class="hint">It’s on your tax bill. Don’t use the market price.</p></div>
-<div id="nw27"><label class="fl" for="val-2027">New 2027 assessed value</label><div class="mon">$<input id="val-2027" inputmode="numeric" autocomplete="off" value="1,300,000"></div><p class="hint">It’s in the revaluation letter mailed in November.</p></div>
+<div><label class="fl" for="val-2026">2026 assessed value</label><div class="mon">$<input id="val-2026" inputmode="numeric" autocomplete="off" value="800,000" aria-describedby="e26 h26"></div><p class="er" id="e26" hidden></p><p class="hint" id="h26">It’s on your tax bill. Don’t use the market price.</p></div>
+<div id="nw27"><label class="fl" for="val-2027">New 2027 assessed value</label><div class="mon">$<input id="val-2027" inputmode="numeric" autocomplete="off" value="1,300,000" aria-describedby="e27 h27"></div><p class="er" id="e27" hidden></p><p class="hint" id="h27">It’s in the revaluation letter mailed in November.</p></div>
+</div><div class="tb">
+<label class="ck"><input type="checkbox" id="add-bond"><span id="bl">Add the district’s cost estimate for the January 26 school bond</span></label>
 <fieldset><legend>What if these taxes change in 2027?</legend>
 <div class="sl"><label for="chg-school" id="ls">Schools</label><output id="os" for="chg-school">0%</output><input type="range" id="chg-school" min="-5" max="10" step="0.5" value="0"></div>
 <div class="sl"><label for="chg-town" id="lt">Township government</label><output id="ot" for="chg-town">0%</output><input type="range" id="chg-town" min="-5" max="15" step="0.5" value="0"></div>
 <div class="sl" id="cw"><label for="chg-county">County</label><output id="oc" for="chg-county">0%</output><input type="range" id="chg-county" min="-5" max="10" step="0.5" value="0"></div></fieldset>
-<label class="ck"><input type="checkbox" id="add-bond"><span>Add the district’s cost estimate for the January 26 school bond</span></label>
 <button class="rs" type="button" id="rs">Reset</button>
-</div>
-<div class="out" aria-live="polite"><div><p id="t1">Estimated 2027 bill</p><p class="n" id="n1"></p></div><p class="v" id="v1"></p><div class="cmp" id="cm"></div><table class="pt"><thead><tr><th scope="col">Where it goes</th><th scope="col">2026</th><th scope="col">2027</th></tr></thead><tbody id="pt"></tbody></table><p class="hint" id="nt" style="margin:0;color:var(--soft)"></p></div>
+</div></div>
+<div class="out"><div class="ra"><p><span class="flag" id="ex"></span></p><p id="t1">Estimated 2027 bill</p><p class="n" id="n1"></p><p class="v" id="v1"></p><p class="bd" id="bd" hidden></p><p class="vh" id="say" role="status"></p></div>
+<div class="rb"><div class="cmp" id="cm"></div><table class="pt"><thead><tr><th scope="col">Where it goes</th><th scope="col">2026</th><th scope="col">2027</th></tr></thead><tbody id="pt"></tbody></table><p class="hint" id="nt" style="margin:0;color:var(--soft)"></p></div></div>
 </form>
-<p class="src">This is an estimate, not a bill. It starts with $800,000 and $1.3 million as examples and leaves out exemptions, deductions and credits. What you type isn’t sent to us.</p>
+<p class="src">This is an estimate, not a bill. It leaves out exemptions, deductions and credits. What you type isn’t sent to us.</p>
 <div class="two" style="margin-top:clamp(36px,5vw,60px)">
 <div class="stackd"><h3>Why a lower Township rate may not mean a lower bill</h3>
 <p>The Township last reset its assessments in 2004, according to <a href="https://gerriperezhomes.com/blog/what-chatham-townships-revaluation-shows-about-which-homes-gained-most-since-2004">a local real estate blog</a>. Values are now moving up to market level, and the total is expected to grow 73%, from $3.51 billion to $6.06 billion. The estimated rate falls from 2.173 to about 1.259.</p>
@@ -277,9 +315,9 @@ fieldset{border:0;padding:0;margin:0}legend,.fl{font-weight:700;padding:0;displa
 
 <style>
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:44px clamp(32px,5vw,64px);margin-top:36px}
-.figs>div{border-top:3px solid var(--ink);padding-top:16px}.figs p{font-size:16px;margin-top:10px}
-.pair{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:12px}.pair div{font-size:15px;color:var(--soft)}.pair strong,.big{display:block;font-size:36px;line-height:1.1;font-weight:800;color:var(--ink);letter-spacing:-.02em}.big{margin-top:12px}
-.sp{display:grid;gap:12px;margin-top:16px}.sp li{display:grid;grid-template-columns:92px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:16px}.sp b{text-align:right}
+.figs>div{border-top:3px solid var(--ink);padding-top:16px}.figs p{font-size:1rem;margin-top:10px}
+.pair{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:12px}.pair div{font-size:.9375rem;color:var(--soft)}.pair strong,.big{display:block;font-size:2.25rem;line-height:1.1;font-weight:800;color:var(--ink);letter-spacing:-.02em}.big{margin-top:12px}
+.sp{display:grid;gap:12px;margin-top:16px}.sp li{display:grid;grid-template-columns:5.75rem minmax(0,1fr) 2.75rem;gap:10px;align-items:center;font-size:1rem}.sp b{text-align:right}
 </style>
 <section style="padding-bottom:clamp(20px,3vw,36px)"><div class="in">
 <h2>What the numbers say about your taxes</h2>
@@ -292,7 +330,7 @@ fieldset{border:0;padding:0;margin:0}legend,.fl{font-weight:700;padding:0;displa
 </div></section>
 
 <style>
-.hs3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:30px clamp(28px,4vw,56px);margin:30px 0 30px}.hs3 div{border-top:3px solid var(--ink);padding-top:14px}.hs3 strong{display:block;font-size:clamp(44px,6vw,64px);line-height:1;font-weight:800;letter-spacing:-.025em}.hs3 h3{margin-top:8px}.hs3 p{font-size:16px;margin-top:6px}
+.hs3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:30px clamp(28px,4vw,56px);margin:30px 0 30px}.hs3 div{border-top:3px solid var(--ink);padding-top:14px}.hs3 strong{display:block;font-size:clamp(2.75rem,6vw,4rem);line-height:1;font-weight:800;letter-spacing:-.025em}.hs3 h3{margin-top:8px}.hs3 p{font-size:1rem;margin-top:6px}
 .go2{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:light-dark(#14282b,#f4d684);color:light-dark(#fff,#14282b);font-weight:700;border-radius:6px;text-decoration:none}.go2:hover{text-decoration:underline}
 </style>
 <section id="housing"><div class="in">
@@ -305,16 +343,17 @@ fieldset{border:0;padding:0;margin:0}legend,.fl{font-weight:700;padding:0;displa
 
 <style>
 .st{background:light-dark(#f4d684,#4d431f)}.st .src{color:light-dark(#4f4520,#dccf9f)}
-.st li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid light-dark(#cfae52,#7a6b35)}.st ul{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:0 clamp(32px,5vw,72px)}
-.st time{font-weight:800;line-height:1.3}.st time small{display:block;font-weight:500;font-size:14px}.st li p{font-size:16px}.st a{font-weight:700}
+.st li{display:grid;grid-template-columns:5.1em minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid light-dark(#cfae52,#7a6b35)}h1,h2,h3,h4{overflow-wrap:break-word}#dl{container-type:inline-size}.gv li{overflow-wrap:anywhere}.gv li span{flex:none}.st .flt{margin:24px 0 0}.st .more{margin-top:14px}.st ul{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:0 clamp(32px,5vw,72px)}
+.st time{font-weight:800;line-height:1.3}.st time small{display:block;font-weight:500;font-size:.875rem}.st li p{font-size:1rem}.st a{font-weight:700}
+@container (max-width:14.5em){.st li{grid-template-columns:minmax(0,1fr);gap:2px}.st time small{display:inline;margin-left:8px}}
 .st .k time{color:light-dark(#9c1f1c,#ffb0a5)}
 </style>
-<section class="st" id="dates"><div class="in"><h2>Coming up</h2><ul id="dl"></ul><p class="src">Dates can change. Check the <a href="https://chathamborough.org/government/mayor">Borough</a> or <a href="https://chathamtownship.org/">Township</a> website before you go.</p></div></section>
+<section class="st" id="dates"><div class="in"><h2>Coming up</h2><div class="flt" id="df" role="group" aria-label="Filter dates by town"><button type="button" data-t="" aria-pressed="true">Both towns</button><button type="button" data-t="Borough" aria-pressed="false">Borough</button><button type="button" data-t="Township" aria-pressed="false">Township</button></div><ul id="dl"></ul><button class="more" type="button" id="dm" hidden></button><p class="src">Dates can change. Check the <a href="https://chathamborough.org/government/mayor">Borough</a> or <a href="https://chathamtownship.org/">Township</a> website before you go.</p></div></section>
 
 <style>
 .gv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px clamp(28px,4vw,56px);margin-top:32px}
-.gv li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:16px}.gv ul{margin-top:12px}.gv li span{color:var(--soft);text-align:right}
-footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-size:16px;margin-top:12px}footer b{font-size:21px;font-weight:800}.lk{display:block;text-align:left;min-height:32px;padding:4px 0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}footer .lk:focus-visible,footer a:focus-visible{outline-color:#f4d684}
+.gv li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:1rem}.gv ul{margin-top:12px}.gv li span{color:var(--soft);text-align:right}
+footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-size:1rem;margin-top:12px}.ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px clamp(28px,4vw,56px);margin:24px 0 30px}.ab p{margin-top:4px}footer details{border-top:1px solid #4d7d80;border-bottom:1px solid #4d7d80}.lk{display:block;text-align:left;min-height:32px;padding:4px 0;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}footer .lk:focus-visible,footer a:focus-visible{outline-color:#f4d684}
 </style>
 <section id="people"><div class="in">
 <h2>Who decides</h2>
@@ -324,20 +363,21 @@ footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-s
 </main>
 <main id="homes" hidden>
 <style>
-.hh{background:var(--sky);color:light-dark(#14282b,#f3ece0);padding-block:clamp(24px,4vw,48px) clamp(36px,5vw,64px)}.hh h1{max-width:20ch}.hh p{font-size:clamp(18px,2vw,21px);line-height:1.42;margin-top:18px;max-width:58ch}
-.flt{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}.flt button{font:700 16px "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:6px;background:none;color:inherit;cursor:pointer}.flt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.kk{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:16px;margin-bottom:34px}.kk span{display:flex;align-items:center;gap:8px}
+.hh{background:var(--sky);color:light-dark(#14282b,#f3ece0);padding-block:clamp(24px,4vw,48px) clamp(36px,5vw,64px)}.hh h1{max-width:20ch}.hh p{font-size:clamp(1.125rem,2vw,1.3125rem);line-height:1.42;margin-top:18px;max-width:58ch}
+.kk{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:1rem;margin-bottom:34px}.kk span{display:flex;align-items:center;gap:8px}
 .u{display:flex;flex-wrap:wrap;gap:3px;margin:16px 0 18px;max-width:640px}.u i,.kk i{display:block;width:13px;height:14px;background:var(--bar);clip-path:polygon(50% 0,100% 36%,100% 100%,0 100%,0 36%)}.u i.a,.kk i.a{background:var(--red)}.u.z i{opacity:.34}.kk i.z{opacity:.34}
+.jl{margin-bottom:40px}.jl h2{font-size:1.25rem;letter-spacing:0}.jl ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:0 28px;margin-top:8px}.jl a{display:block;padding:11px 0;border-top:1px solid var(--line);font-weight:500;line-height:1.3}.site{scroll-margin-top:10px}.mp{margin-top:8px}.mp a{font-weight:700;display:inline-block;padding-block:8px}
 .stg{padding-top:clamp(20px,3vw,32px);margin-top:clamp(28px,4vw,48px);border-top:3px solid var(--ink)}.stg:first-of-type{margin-top:0}.stg>h2+p{margin-top:10px}
-.site{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:6px clamp(28px,5vw,64px);padding-block:26px;border-bottom:1px solid var(--line)}.site:last-child{border-bottom:0}.site h3{font-size:23px}.site .c{font-size:17px;margin-top:3px}.site ol{display:grid;gap:10px}.site ol li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;font-size:16px}.site time{font-weight:700}.site .src{margin-top:12px}
-.court{background:var(--teal);color:#fff}.court .src{color:#c4d9d6}.court ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px 32px;margin-top:30px}.court li{border-top:3px solid #f4d684;padding-top:12px;font-size:16px}.court time{display:block;font-weight:800;font-size:20px;margin-bottom:4px}.court h2+p{margin-top:14px}.court :focus-visible{outline-color:#f4d684}
-@media(max-width:760px){.site{grid-template-columns:minmax(0,1fr)}}@media(max-width:420px){.site ol li{grid-template-columns:84px minmax(0,1fr)}}
+.site{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:6px clamp(28px,5vw,64px);padding-block:26px;border-bottom:1px solid var(--line)}.site:last-child{border-bottom:0}.site h3{font-size:1.4375rem}.site .c{font-size:1.0625rem;margin-top:3px}.site ol{display:grid;gap:10px}.site ol li{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:12px;font-size:1rem}.site time{font-weight:700}.site .src{margin-top:12px}
+.court{background:var(--teal);color:#fff}.court .src{color:#c4d9d6}.court ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px 32px;margin-top:30px}.court li{border-top:3px solid #f4d684;padding-top:12px;font-size:1rem}.court time{display:block;font-weight:800;font-size:1.25rem;margin-bottom:4px}.court h2+p{margin-top:14px}.court :focus-visible{outline-color:#f4d684}
+@media(max-width:760px){.site{grid-template-columns:minmax(0,1fr)}}@media(max-width:420px){.site ol li{grid-template-columns:5.25rem minmax(0,1fr)}}
 </style>
-<header class="hh"><div class="in"><h1>129 homes approved in the Borough in 2026, 19 of them affordable</h1>
+<header class="hh"><div class="in"><h1 id="hhh" tabindex="-1">129 homes approved in the Borough in 2026, 19 of them affordable</h1>
 <p>This page tracks every housing site we could find in both towns: what’s approved, what has stalled and what zoning only allows.</p></div></header>
 <section><div class="in">
 <div class="flt" role="group" aria-label="Filter by town"><button type="button" data-t="" aria-pressed="true">Both towns</button><button type="button" data-t="Borough" aria-pressed="false">Borough</button><button type="button" data-t="Township" aria-pressed="false">Township</button></div>
 <div class="kk"><span><i class="a"></i>Affordable home</span><span><i></i>Other home</span><span><i class="z"></i>Faded: allowed, not planned</span></div>
+<nav class="jl" aria-label="Jump to a site"><h2>Jump to a site</h2><ul id="jl"></ul></nav>
 <div id="st"></div></div></section>
 <section class="court"><div class="in"><h2>River Road is still in court</h2>
 <p>The state requires towns to make room for affordable homes. A judge oversees how the Borough meets that duty, and the dispute is over whether River Road zoning allows enough homes for anyone to build.</p>
@@ -351,12 +391,14 @@ footer{background:var(--teal);color:#fff;padding-block:36px 48px}footer p{font-s
 <p>We didn’t find the result of the December 14 hearing on Post Office Plaza, or the status and total number of homes at 246 Main Street.</p></div></div>
 <div class="in"><p class="src">Sources: <a href="https://www.chathamborough.org/government/documents/forms-documents/redevelopment-projects-documents/general-documents/2857-2025-05-13-chatham-borough-affordable-housing-update/file">Borough housing update</a>, <a href="https://chathamborough.org/government/redevelopment">Borough redevelopment page</a>, <a href="https://chathamchoice.org/wp-content/uploads/2026/06/6-14-26-CB-letter.pdf">Borough attorney’s letter</a>, <a href="https://chathamtownship.org/wp-content/uploads/Chatham-Township-%E2%80%93-Fourth-Round-Housing-Element-Fair-Share-Plan-Final-Adopted-2025-06-16.pdf">Township housing plan</a>. Checked January 1, 2027.</p></div></section>
 </main>
-<footer><div class="in"><b>Shape Chatham</b>
-<p>An independent, resident-run site. Not affiliated with Chatham Borough, Chatham Township or the School District of the Chathams.</p>
-<p>Weather and airport drive times update live. News, dates and travel notices are checked twice a day. Other figures were checked on January 1, 2027 and don’t update by themselves. Anything marked “reported” still needs an official record behind it. Nothing here is tax or legal advice.</p>
-<p>Found a mistake? <a href="https://github.com/marino35/shape_chatham/issues/new">Report it on GitHub</a>. You’ll need a free account, and reports are public.</p>
+<footer><div class="in"><h2 id="about">About this site</h2>
+<div class="ab"><div><h3>Who runs it</h3><p>A Chatham resident. It isn’t affiliated with Chatham Borough, Chatham Township or the School District of the Chathams.</p></div>
+<div><h3>How facts are checked</h3><p>We start with official town, county, school and state pages and link our sources. Anything marked “reported” still needs an official record behind it. Claude, an AI assistant, helps with the research and writing.</p></div>
+<div><h3>How it stays current</h3><p>Weather and airport drive times update live. An automated check runs twice a day and can add official notices, dates and travel changes. Other figures were checked on January 1, 2027 and don’t update by themselves.</p></div>
+<div><h3>How it’s paid for</h3><p>It’s free to use and has no ads or sponsors. Nothing here is tax or legal advice.</p></div>
+<div><h3>Found a mistake?</h3><p><a href="https://github.com/marino35/shape_chatham/issues/new">Report it on GitHub</a>. You’ll need a free account, and reports are public.</p></div></div>
 <details id="privacy" style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;padding-block:8px">Privacy and terms</summary>
-<p>This site has no accounts and no ads. What you type in the tax tool stays in your browser. Your browser also saves a copy of this page so it can open without a signal.</p>
+<p>This site has no accounts and no ads. What you type in the tax tool stays in your browser. Your browser also saves a copy of this page so it can open without a signal, and remembers which news, dates and travel notices you’ve seen so it can mark new ones. That list isn’t sent to us.</p>
 <p>We count visits with <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a> to see how many people use the site. It doesn’t use cookies. It records the page, the site you came from, your browser, your country and your language, and it doesn’t store your IP address. <button type="button" id="nc" class="lk" hidden>Don’t count my visits</button></p>
 <p>To show the page, your browser contacts other companies, which receive technical details such as your IP address. GitHub hosts the site. The National Weather Service provides the forecast and alerts. Google provides the fonts and, when they’re shown, the live drive times. Google’s <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a> apply to its services, along with the <a href="https://www.google.com/help/terms_maps/">Google Maps terms</a>.</p>
 <p>The site is free to use and comes with no guarantees. Drive times and forecasts are estimates, so check conditions and follow road signs and official warnings.</p></details></div></footer>
@@ -385,14 +427,21 @@ const S=[
 ['Already built','These count toward earlier state requirements.',[
 ['The Ivy, River Road','Borough',245,37,'Apartments built under an earlier River Road plan.',[['2018','Redevelopment of the area began.']],[['Borough redevelopment page','https://chathamborough.org/government/redevelopment'],['residents’ group (total homes)','https://chathamchoice.org/tag/redevelopment/']]],
 ['Vernon Grove, Cornerstone and Arbor Green','Township',158,158,'Affordable homes only: 72 at Vernon Grove, 62 at Cornerstone and 24 at Arbor Green.',[['2025','Listed as completed or occupied in the Township’s plan.']],[['Township housing plan',TP]]]]]];
-const sites=t=>{$('st').innerHTML=S.map(([h,d,l])=>{const a=l.filter(x=>!t||x[1]===t);return a.length?`<div class="stg"><h2>${h}</h2>${d?`<p>${d}</p>`:''}${a.map(([n,w,u,f,c,e,k,g,z,q=''])=>`<article class="site"><div><h3>${n}</h3><p class="c">${w}. ${q}${f===u?`${u} affordable homes`:`${u} homes, ${f} affordable`}</p><div class="u${z?' z':''}" role="img" aria-label="${f} of ${u} homes are affordable">${'<i class="a"></i>'.repeat(f)+'<i></i>'.repeat(u-f)}</div><p>${c}</p>${g?'<p style="margin-top:10px"><span class="flag">From news reports, official minutes not reviewed</span></p>':''}</div><div><ol>${e.map(([x,y])=>`<li><time>${x}</time><span>${y}</span></li>`).join('')}</ol><p class="src">Sources: ${k.map(([x,y])=>`<a href="${y}">${x}</a>`).join(', ')}</p></div></article>`).join('')}</div>`:''}).join('');document.querySelectorAll('.flt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t))};
-document.querySelector('.flt').addEventListener('click',e=>{const b=e.target.closest('button');if(b)sites(b.dataset.t)});sites('');
-const route=()=>{const h=location.hash.slice(1),v=h==='homes';$('homes').hidden=!v;$('home').hidden=v;if(v)scrollTo(0,0);else if(h&&$(h))$(h).scrollIntoView()};addEventListener('hashchange',()=>{route();spy()});
-const bar=document.querySelector('.bar'),nav=bar.querySelector('nav'),links=[...nav.children];let cur;
+const MAP={'29–39 River Road':'29 River Road','17, 23 and 33 South Passaic Avenue':'17 South Passaic Avenue','Post Office Plaza, Bowers Lane':'Bowers Lane','311 Main Street':'311 Main Street','589 Main Street':'589 Main Street','58 North Passaic Avenue':'58 North Passaic Avenue','246 Main Street':'246 Main Street','Main Street business area, near University Avenue':'Main Street and University Avenue','The Ivy, River Road':'The Ivy, River Road'},SN=S.flatMap(x=>x[2].map(y=>y[0])),sid=n=>'site-'+(SN.indexOf(n)+1);
+const sites=t=>{$('jl').innerHTML=S.flatMap(x=>x[2]).filter(x=>!t||x[1]===t).map(x=>`<li><a href="#${sid(x[0])}">${x[0]}</a></li>`).join('');$('st').innerHTML=S.map(([h,d,l])=>{const a=l.filter(x=>!t||x[1]===t);return a.length?`<div class="stg"><h2>${h}</h2>${d?`<p>${d}</p>`:''}${a.map(([n,w,u,f,c,e,k,g,z,q=''])=>`<article class="site" id="${sid(n)}"><div><h3>${n}</h3><p class="c">${w}. ${q}${f===u?`${u} affordable homes`:`${u} homes, ${f} affordable`}</p><div class="u${z?' z':''}" role="img" aria-label="${f} of ${u} homes are affordable">${'<i class="a"></i>'.repeat(f)+'<i></i>'.repeat(u-f)}</div><p>${c}</p>${g?'<p style="margin-top:10px"><span class="flag">From news reports, official minutes not reviewed</span></p>':''}${MAP[n]?`<p class="mp"><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(MAP[n]+', Chatham, NJ 07928')}">View on map<span class="vh"> (${n})</span></a></p>`:''}</div><div><ol>${e.map(([x,y])=>`<li><time>${x}</time><span>${y}</span></li>`).join('')}</ol><p class="src">Sources: ${k.map(([x,y])=>`<a href="${y}">${x}</a>`).join(', ')}</p></div></article>`).join('')}</div>`:''}).join('');document.querySelectorAll('#homes .flt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t))};
+document.querySelector('#homes .flt').addEventListener('click',e=>{const b=e.target.closest('button');if(b)sites(b.dataset.t)});sites('');
+const isH=h=>h==='homes'||/^site-\d+$/.test(h);
+const route=e=>{const h=location.hash.slice(1),v=isH(h),was=!$('homes').hidden;$('homes').hidden=!v;$('home').hidden=v;document.title=v?'Housing sites | Shape Chatham':'Shape Chatham';if(h!=='homes'&&h&&$(h)){$(h).scrollIntoView();if(v&&e){const t=$(h).querySelector('h3');if(t){t.tabIndex=-1;t.focus({preventScroll:true})}}}else if(v){scrollTo(0,0);if(e&&!was)$('hhh').focus({preventScroll:true})}};addEventListener('hashchange',e=>{route(e);spy()});
+const bar=document.querySelector('.bar'),nav=bar.querySelector('nav'),links=[...nav.children];let cur,SEC;
+const mnu=o=>{bar.classList.toggle('open',o);$('mn').setAttribute('aria-expanded',o)};
+$('mn').addEventListener('click',()=>mnu(!bar.classList.contains('open')));nav.addEventListener('click',e=>{if(e.target.closest('a'))mnu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('open')){mnu(false);$('mn').focus()}});
+document.addEventListener('pointerdown',e=>{if(!bar.contains(e.target))mnu(false)});bar.addEventListener('focusout',e=>{if(e.relatedTarget&&!bar.contains(e.relatedTarget))mnu(false)});
+$('sk').addEventListener('click',e=>{e.preventDefault();const m=$('homes').hidden?$('home'):$('homes');m.tabIndex=-1;m.focus({preventScroll:true});m.scrollIntoView()});
 const spy=()=>{bar.classList.toggle('on',scrollY>60);
-const line=bar.getBoundingClientRect().bottom+120,end=innerHeight+scrollY>=document.documentElement.scrollHeight-4;
-let k='';if(!$('homes').hidden)k='homes';else if(end&&scrollY>60)k='people';else for(const i of['vote','news','weather','travel','taxes','housing','dates','people'])if($(i).getBoundingClientRect().top<=line)k=i==='housing'?'homes':i;
-if(scrollY<60&&k!=='homes')k='';if(k===cur)return;cur=k;
+const line=bar.getBoundingClientRect().bottom+120;
+let k='';if(!$('homes').hidden)k='homes';else if($('about').getBoundingClientRect().top<=line)k='';else for(const i of SEC??=[...document.querySelectorAll('#home section[id]')].map(x=>x.id))if($(i).getBoundingClientRect().top<=line)k=i==='housing'?'homes':i;
+if(scrollY<60&&k!=='homes')k='';if(k===cur)return;cur=k;bar.classList.toggle('at',!!k);$('cs').textContent=links.find(a=>a.hash==='#'+k)?.textContent||'';
 for(const a of links){const y=a.hash==='#'+k;y?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(y)nav.scrollLeft=a.offsetLeft-nav.offsetLeft-(nav.clientWidth-a.offsetWidth)/2}if(!k)nav.scrollLeft=0};
 addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);
 $('up').addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
@@ -415,24 +464,39 @@ const D=[/*auto:dates*/
 [1,9,'Township watershed comments due','Email the public works department'],
 [1,22,'Borough Council meeting','7:30 p.m.'],
 [2,8,'Borough Council meeting','7:30 p.m.']
-/*end:dates*/].filter(d=>new Date(2027,d[0],d[1])>=day).slice(0,12);
-$('dl').innerHTML=D.map(([m,d,a,b,k,u])=>`<li class="${k?'k':''}"><time datetime="2027-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}">${M[m]} ${d}<small>${W[new Date(2027,m,d).getDay()]}</small></time><div><h3>${a}</h3><p>${b}${u?` <a href="${u}">Official notice</a>`:''}</p></div></li>`).join('')||'<li><p>No dates listed right now.</p></li>';
-fill('nw',[/*auto:news*/
+/*end:dates*/].filter(d=>new Date(2027,d[0],d[1])>=day);
+const NWS=[/*auto:news*/
 ['Banner program for local veterans opens','https://patch.com/new-jersey/chatham/chatham-opens-2027-hometown-heroes-banner-submissions','It’s open to veterans from both towns and their relatives. Forms are due March 5, with a $150 payment.','Dec. 29, Patch'],
 ['Borough police force could reach 28 officers','https://www.tapinto.net/towns/chatham/sections/police-and-fire/articles/chatham-borough-beefs-up-police-dept-with-promotions-new-hires-4-more-officers-in-2027-will-put-force-at-all-time-high-of-28','Four more officers in 2027 would bring the department to its largest size yet.','Dec. 15, TAPinto'],
 ['Township asks for comments on flooding and water','https://patch.com/new-jersey/chatham/chatham-township-seeks-public-input-watershed-report','Its watershed report will guide future projects. Comments are due February 9.','Dec. 4, Patch'],
 ['State gives the towns $530,000 for road work','https://patch.com/new-jersey/chatham/chatham-borough-township-awarded-more-530k-road-improvements','The grants cover Washington Avenue in the Borough and Lafayette Avenue in the Township.','Nov. 19, Patch'],
 ['Library still has $4.25 million to raise','https://chathamlibraryfoundation.org/wp-content/uploads/2026/06/LibraryRenovationProject.html','The renovation would cost about $12 million. Both towns have pledged money from their 2027 budgets, which aren’t adopted yet.','August 2026, Chatham Library Foundation']
-/*end:news*/],([t,h,b,m])=>`<li><a href="${h}">${t}</a><p>${b}</p><small>${m}</small></li>`);
-const due=a=>a.filter(x=>!x[3]||new Date(...x[3])>=day),alr=([t,b,g,,u])=>`<li><h4>${t}</h4><p>${b}${u?` <a href="${u}">Official notice</a>`:''}</p>${g?`<span class="flag">${g}</span>`:''}</li>`;
-fill('tr',due([/*auto:trains*/
+/*end:news*/];
+const due=a=>a.filter(x=>!x[3]||new Date(...x[3])>=day),alr=([t,b,g,,u])=>`<li><h4>${tag(t)}${t}</h4><p>${b}${u?` <a href="${u}">Official notice</a>`:''}</p>${g?`<span class="flag">${g}</span>`:''}</li>`;
+const TRS=due([/*auto:trains*/
 ['January 9 to 11: no trains between Newark Broad Street and Hoboken','Bridge repairs run from 5 a.m. Saturday to 3 a.m. Monday. Going to Hoboken? Change at Secaucus instead, at no extra cost. Trains between Dover and New York keep their normal times, except one that leaves six minutes late, at 1:25 a.m.','',[2027,0,11]],
 ['Direct weekday trains to Penn Station are back','Regular service returned on November 16, when the new Portal North Bridge fully opened. During the work, weekday trains had gone to Hoboken instead.']
-/*end:trains*/]),alr);
-fill('ar',due([/*auto:airport*/
+/*end:trains*/]);
+const ARS=due([/*auto:airport*/
 ['Meeting the train? AirTrain shutdowns may return after January 15','Construction paused for the holidays. In 2026, weekday work cut the AirTrain off from the airport’s train station from 5 a.m. to 3 p.m., with shuttle buses instead. Allow at least 15 extra minutes.','Reported, 2027 hours not announced'],
 ['Taking the train to the airport?','The AirTrain costs $8.75 if you don’t already have an NJ Transit or Amtrak ticket. It doesn’t reach Terminal A directly, so allow for a 15-minute walk or a short shuttle ride.']
-/*end:airport*/]),alr);
+/*end:airport*/]);
+// "New" marks: remembers on this device which items were shown before. A visit counts as new after 30 minutes.
+const dk=d=>d.slice(0,3).join('|'),ALL=[...NWS.map(x=>[x[0],x[0],'news']),...TRS.map(x=>[x[0],x[0],'travel']),...ARS.map(x=>[x[0],x[0],'travel']),...D.map(x=>[dk(x),x[2],'dates'])];let OLD=null;
+try{const k='seen-items',m=JSON.parse(localStorage.getItem(k)||'null'),ids=ALL.map(x=>x[0]),t=Date.now();if(m&&Array.isArray(m.seen)&&Array.isArray(m.prev)){const p=t-m.at>18e5?m.seen:m.prev;OLD=new Set(p);localStorage.setItem(k,JSON.stringify({at:t,prev:p,seen:ids}))}else localStorage.setItem(k,JSON.stringify({at:t,prev:ids,seen:ids}))}catch{}
+const tag=k=>OLD&&!OLD.has(k)?'<span class="new">New</span>':'';
+fill('nw',NWS,([t,h,b,m])=>`<li><a href="${h}">${tag(t)}${t}</a><p>${b}</p><small>${m}</small></li>`);fill('tr',TRS,alr);fill('ar',ARS,alr);
+// Dates: the first SHOW dates, then a button for the rest. Titles that start with a town name belong to that town.
+const SHOW=12;let dt='',all=false;
+const dates=()=>{const L=D.filter(d=>!dt||!/^(Borough|Township)\b/.test(d[2])||d[2].startsWith(dt)),x=L.length-SHOW;
+$('dl').innerHTML=(all?L:L.slice(0,SHOW)).map(d=>{const[m,n,a,b,k,u]=d;return`<li class="${k?'k':''}"><time datetime="2027-${String(m+1).padStart(2,'0')}-${String(n).padStart(2,'0')}">${M[m]} ${n}<small>${W[new Date(2027,m,n).getDay()]}</small></time><div><h3>${tag(dk(d))}${a}</h3><p>${b}${u?` <a href="${u}">Official notice</a>`:''}</p></div></li>`}).join('')||'<li><p>No dates listed right now.</p></li>';
+$('dm').hidden=x<1||all;$('dm').textContent=`Show ${x} more date${x===1?'':'s'}`;document.querySelectorAll('#df button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===dt))};dates();
+$('df').addEventListener('click',e=>{const b=e.target.closest('button');if(b){dt=b.dataset.t;all=false;dates()}});
+$('dm').addEventListener('click',()=>{all=true;dates();const h=$('dl').children[SHOW]?.querySelector('h3');if(h){h.tabIndex=-1;h.focus()}});
+// Today strip: reads the same lists
+$('tt').textContent=TRS.find(x=>x[3])?.[0]||'No planned train changes listed';
+{const d=D[0],n=d&&Math.round((new Date(2027,d[0],d[1])-day)/864e5);$('tx').textContent=d?`${n===0?'Today':n===1?'Tomorrow':`${W[new Date(2027,d[0],d[1]).getDay()]}, ${M[d[0]]} ${d[1]}`}: ${d[2]}${/^\d/.test(d[3])?', '+d[3].split(',')[0].replace(/\.$/,'.'):''}${(c=>c?` (and ${c} more that day)`:'')(D.filter(x=>x[0]===d[0]&&x[1]===d[1]).length-1)}`:'No dates listed right now'}
+const nw=ALL.filter(x=>OLD&&!OLD.has(x[0]));if(nw.length){$('tn').innerHTML=`New since your last visit: <a href="#${nw[0][2]}">${nw[0][1]}</a>${nw.length>1?` and ${nw.length-1} more`:''}`;$('tn').hidden=false}
 const pt=(a,b)=>({location:{latLng:{latitude:a,longitude:b}}}),CH=pt(40.740137,-74.384812),AP=pt(40.6906,-74.1776),dv=$('dv');let key='',seen=0,last=0,busy=0;
 const trip=async()=>{const q=await fetch('https://routes.googleapis.com/directions/v2:computeRoutes?key='+key,{method:'POST',headers:{'Content-Type':'application/json','X-Goog-FieldMask':'routes.legs.duration,routes.legs.staticDuration'},body:JSON.stringify({origin:CH,intermediates:[AP],destination:CH,travelMode:'DRIVE',routingPreference:'TRAFFIC_AWARE'})});if(!q.ok)throw 0;
 const l=(await q.json()).routes[0].legs.map(m=>{const t=Math.round(parseInt(m.duration)/60),c=Math.round(parseInt(m.staticDuration)/60);if(!(t>0&&c>0))throw 0;return{t,x:Math.max(0,t-c)}});if(l.length!==2)throw 0;return l};
@@ -488,38 +552,50 @@ if(at<0){const s=P.find(p=>pop(p)>=20),e=wd(key(P.at(-1)));H=`<b>${s?`Only a sli
 else{let z=at;while(z+1<P.length&&pop(P[z+1])>=30)z++;const E=P.slice(at,z+1),n=E.length,[hd,shown]=head(E,nm);H=`<b>${esc(hd)}</b>`+E.slice(0,2).map(p=>`<p>${n>1?`${cap(nm(p))}: `:''}${esc(says(p)||dot(p.detailedForecast))}</p>`).join('');
 const X=extra(E);if(X&&!shown.includes(X[1]))H+=`<p><strong>${esc(X[0])} ${nm(X[1])}.</strong></p>`;
 const cold=p=>pop(p)>=30&&kinds(p).some(k=>/snow|sleet|freezing|mix/.test(k));if(!E.some(cold)){const c=P.slice(z+1).find(cold);if(c)H+=`<p><strong>Then ${esc(like([c]).replace(/^./,m=>m.toLowerCase()))} ${nm(c)}.</strong></p>`}}
-$('nx').innerHTML=H+`<p class="acts"><a class="go" href="${FP}">See the full forecast</a></p>`;
+$('nx').innerHTML=H+`<p class="acts"><a class="go" href="${FP}">See the full forecast</a></p>`;$('tw').textContent=$('nx').querySelector('b').textContent;
 const G=[];for(const p of P){const k=key(p);G.at(-1)?.k===k?G.at(-1).p.push(p):G.push({k,p:[p]})}
 $('wk').innerHTML=G.slice(0,7).map(({k,p})=>{const d=p.find(x=>x.isDaytime),n=p.find(x=>!x.isDaytime),m=Math.max(...p.map(pop)),wet=m>=20?p.filter(x=>pop(x)>=(m>=30?30:20)):null,only=wet&&d&&wet.every(x=>!x.isDaytime),a=p.flatMap(x=>{const y=amt(x);return y.map(t=>dot(p.filter(z=>amt(z).length).length>1?`${x.isDaytime?'Day':'Night'}: ${t.charAt(0).toLowerCase()+t.slice(1)}`:t))}),g=p.map(gust).filter(Boolean).sort().at(-1);
-const nmz=k<T?'<i class="lg">Overnight</i><i class="sh">Now</i>':k===T?d?'Today':'Tonight':`<i class="lg">${wd(k)}</i><i class="sh">${wd(k,{weekday:'short'})}</i>`,ex=wet&&extra(wet),more=[wet?`${m}% chance.`:'',ex?`${ex[0]}${d&&!ex[1].isDaytime?' at night':''}.`:'',...a,g?g+'.':''].filter(Boolean).join(' ');
+const nmz=k<T?'<i class="lg">Overnight</i><i class="wd">Now</i>':k===T?d?'Today':'Tonight':`<i class="lg">${wd(k)}</i><i class="wd">${wd(k,{weekday:'short'})}</i>`,ex=wet&&extra(wet),more=[wet?`${m}% chance.`:'',ex?`${ex[0]}${d&&!ex[1].isDaytime?' at night':''}.`:'',...a,g?g+'.':''].filter(Boolean).join(' ');
 return`<li><strong>${nmz}<small>${wd(k,{month:'short',day:'numeric'})}</small></strong><svg aria-hidden="true"><use href="#w-${icon(p[0],wet)}"/></svg><div><p${wet&&m>=30?' class="wet"':''}>${esc(wet?like(wet)+(only?k===T?' tonight':' at night':''):cap(p[0].shortForecast.toLowerCase()))}</p>${more?`<p>${esc(more)}</p>`:''}</div><div class="hl">${d?`<b><span class="vh">High </span>${+d.temperature}°</b>`:''}${n?`<small>Low ${+n.temperature}°</small>`:''}</div></li>`}).join('')};
-const fail=()=>{$('wk').innerHTML='';$('wk').style.minHeight='0';$('nx').innerHTML=`<b>The forecast isn’t loading right now</b><p>You can still read it on the National Weather Service’s page for Chatham.</p><p class="acts"><a class="go" href="${FP}">See the full forecast</a></p>`};
+const fail=()=>{$('tw').textContent='The forecast isn’t loading right now.';$('wk').innerHTML='';$('wk').style.minHeight='0';$('nx').innerHTML=`<b>The forecast isn’t loading right now</b><p>You can still read it on the National Weather Service’s page for Chatham.</p><p class="acts"><a class="go" href="${FP}">See the full forecast</a></p>`};
 const forecast=async()=>{if(document.hidden||Date.now()-tf0<18e5)return;tf0=Date.now();try{let j;try{j=await get(NW+'gridpoints/PHI/71,118/forecast')}catch{j=await get((await get(NW+'points/40.7401,-74.3848')).properties.forecast)}
 const q=j.properties,P=q.periods.filter(p=>Date.parse(p.endTime)>Date.now()&&Number.isFinite(p.temperature));if(P.length<4||Date.now()-Date.parse(q.updateTime)>1296e5)throw 0;$('wk').style.minHeight='';showF(P,today())}catch{fail();tf0=Date.now()-15e5}settle()};
 // If the page opened at a section, stay there when weather above it changes height
 let moved=0;for(const e of['wheel','touchstart','keydown','pointerdown'])addEventListener(e,()=>moved=1,{once:true,passive:true});
-const settle=()=>{const h=location.hash.slice(1);if(!moved&&h&&h!=='homes'&&$(h))$(h).scrollIntoView()};
+const settle=()=>{const h=location.hash.slice(1);if(!moved&&h&&!isH(h)&&$(h))$(h).scrollIntoView()};
 const wxs=()=>{alerts();forecast()};wxs();setInterval(wxs,6e4);document.addEventListener('visibilitychange',wxs);
-fill('gv',[['Borough Council',[['Carolyn Dempsey, mayor',2027],['Nicholas C. Eck',2029],['Miles Gilmore',2028],['Katherine Hay',2027],['Arianna “Sophia” Hull',2029],['Karen Koronkiewicz',2028],['Jocelyn Mathiasen',2027]],'Eck and Hull won seats in November.'],['Township Committee',[['Craig Alperowitz',2027],['Michael Choi',2028],['Stacey Ewald',2028],['Martin McHugh',2029],['Jennifer Rowland',2029]],'Rowland was mayor in 2026. The 2027 mayor isn’t confirmed yet.'],['School board',[['Sally Allen, Township',2027],['Ann Ciccarelli, Borough',2027],['Chris Delsandro, Borough',2028],['Katherine Peck, Township',2027],['Susan Ross, Township',2028],['Michael Ryan, Borough',2029],['Bradley Smith, Township',2029],['Jill Critchley Weber, Borough',2029],['Yinglu Zhang, Township',2028]],'Ryan, Smith and Weber won new terms in November. The district lists Ciccarelli as president and Ross as vice president. We haven’t confirmed the 2027 officers.']],([t,l,n])=>`<div><h3>${t}</h3><ul>${l.map(([a,b])=>`<li>${a}<span>${b}</span></li>`).join('')}</ul><p style="font-size:15px;margin-top:12px;color:var(--soft)">${n}</p></div>`);
+fill('gv',[['Borough Council',[['Carolyn Dempsey, mayor',2027],['Nicholas C. Eck',2029],['Miles Gilmore',2028],['Katherine Hay',2027],['Arianna “Sophia” Hull',2029],['Karen Koronkiewicz',2028],['Jocelyn Mathiasen',2027]],'Eck and Hull won seats in November.'],['Township Committee',[['Craig Alperowitz',2027],['Michael Choi',2028],['Stacey Ewald',2028],['Martin McHugh',2029],['Jennifer Rowland',2029]],'Rowland was mayor in 2026. The 2027 mayor isn’t confirmed yet.'],['School board',[['Sally Allen, Township',2027],['Ann Ciccarelli, Borough',2027],['Chris Delsandro, Borough',2028],['Katherine Peck, Township',2027],['Susan Ross, Township',2028],['Michael Ryan, Borough',2029],['Bradley Smith, Township',2029],['Jill Critchley Weber, Borough',2029],['Yinglu Zhang, Township',2028]],'Ryan, Smith and Weber won new terms in November. The district lists Ciccarelli as president and Ross as vice president. We haven’t confirmed the 2027 officers.']],([t,l,n])=>`<div><h3>${t}</h3><ul>${l.map(([a,b])=>`<li>${a}<span>${b}</span></li>`).join('')}</ul><p style="font-size:.9375rem;margin-top:12px;color:var(--soft)">${n}</p></div>`);
 const V0=3513808400,V1=6064565000,K=V0/V1,mu=13208490.46/V0*100,lib=1577786.55/V0*100;
 const T={b:{r:[['Schools',1.112,'s'],['Borough government',.323,'t'],['County',.27,'c'],['Library',.039]],bond:.045,k:1},t:{r:[['Schools and county',2.173-mu-lib-.015,'s'],['Township government',mu,'t'],['Library',lib],['Open space',.015]],bond:.056,k:K}};
-const usd=n=>'$'+Math.round(n).toLocaleString('en-US'),num=e=>+e.value.replace(/[^\d.]/g,'')||0,pc=n=>(n>0?'+':n<0?'−':'')+Math.abs(n)+'%';
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US'),num=e=>{const m=/^\s*\$?\s*([\d,]+(?:\.\d*)?|\.\d+)\s*(k|m|thousand|mil|million)?\s*$/i.exec(e.value);if(!m)return 0;const n=+m[1].replace(/,/g,'')*(!m[2]?1:/^(k|th)/i.test(m[2])?1e3:1e6);return n<=1e8?n:0},pc=n=>(n>0?'+':n<0?'−':'')+Math.abs(n)+'%';
+let edited=false,st0=0;const say=()=>{clearTimeout(st0);st0=setTimeout(()=>$('say').textContent=`Estimated 2027 bill ${$('n1').textContent}. ${$('v1').textContent}.`,900)};
 const calc=()=>{const b=$('town-borough').checked,t=T[b?'b':'t'],o=num($('val-2026')),n=b?o:num($('val-2027')),c={s:+$('chg-school').value,t:+$('chg-town').value,c:+$('chg-county').value};
 $('nw27').hidden=b;$('cw').hidden=!b;$('ls').textContent=b?'Schools':'Schools and county';$('lt').textContent=b?'Borough government':'Township government';
 $('os').textContent=pc(c.s);$('ot').textContent=pc(c.t);$('oc').textContent=pc(c.c);
-const ok=o>=1000&&n>=1000;for(const i of['cm'])$(i).hidden=!ok;document.querySelector('.pt').hidden=!ok;
+const ok=o>=1000&&n>=1000;$('ex').hidden=edited;$('ex').textContent=b?'Example: $800,000 home':'Example: $800,000 home, new value $1.3 million';$('bd').hidden=!ok||!$('add-bond').checked;for(const i of['cm'])$(i).hidden=!ok;document.querySelector('.pt').hidden=!ok;
 if(!ok){$('n1').textContent='–';$('v1').textContent=b?'Enter your assessed value to see an estimate.':'Enter both assessed values to see an estimate.';$('nt').textContent='';return}
-const P=t.r.map(([l,q,g])=>[l,o*q/100,n*q*t.k*(1+(g?c[g]:0)/100)/100]);if($('add-bond').checked)P.push(['School bond',0,n*t.bond*t.k/100]);
+const P=t.r.map(([l,q,g])=>[l,o*q/100,n*q*t.k*(1+(g?c[g]:0)/100)/100]);const bc=n*t.bond*t.k/100;if($('add-bond').checked)P.push(['School bond',0,bc]);$('bd').textContent=`That includes the school bond estimate: about ${usd(bc/12)} a month (${usd(bc)} a year).`;
 const A=P.reduce((x,y)=>x+y[1],0),B=P.reduce((x,y)=>x+y[2],0),d=Math.round(B)-Math.round(A),mx=Math.max(A,B);
 $('n1').textContent=usd(B);$('v1').textContent=Math.abs(d)<A*.0015?'About the same as your 2026 bill':`${usd(Math.abs(d))} ${d>0?'more':'less'} than 2026, or ${usd(Math.abs(d)/12)} a month`;
-$('cm').innerHTML=`<div>2026<i class="y" style="width:${A/mx*100}%"></i><b>${usd(A)}</b></div><div>2027<i style="width:${B/mx*100}%"></i><b>${usd(B)}</b></div>`;
+$('cm').innerHTML=`<div>2026<span><i class="y" style="width:${A/mx*100}%"></i></span><b>${usd(A)}</b></div><div>2027<span><i style="width:${B/mx*100}%"></i></span><b>${usd(B)}</b></div>`;
 $('pt').innerHTML=P.map(([l,x,y])=>`<tr><td>${l}</td><td>${usd(x)}</td><td>${usd(y)}</td></tr>`).join('');
-$('nt').textContent=b?'With no changes, the 2027 estimate matches 2026, because the new rates aren’t set.':`Your value rose ${Math.round((n/o-1)*100)}%. With no tax changes, your bill would stay the same at a new value of about ${usd(Math.round(o/K/1000)*1000)}.`};
-const tf=$('tf');tf.addEventListener('input',calc);tf.addEventListener('change',calc);tf.addEventListener('submit',e=>e.preventDefault());
-for(const i of['val-2026','val-2027'])$(i).addEventListener('blur',e=>{const n=num(e.target);if(n)e.target.value=Math.round(n).toLocaleString('en-US')});
-$('rs').addEventListener('click',()=>{tf.reset();calc()});calc();
-const left=Math.round((new Date(2027,0,26)-day)/864e5);
-if(left>0){$('cd').textContent=left+(left===1?' day':' days');$('cdt').textContent='to go. Tuesday, January 26, 7 a.m. to 8 p.m.'}else if(left===0){$('cd').textContent='Today';$('cdt').textContent='Polls are open 7 a.m. to 8 p.m.'}else{$('ap').hidden=true;$('cdt').textContent='Voting has ended. Check the county for results.';$('hh').textContent='Every home in Chatham Township is getting a new tax value';$('hp').textContent='The estimated tax rate falls from 2.173 to about 1.259 in 2027. That doesn’t mean your bill will fall. It depends on how much your own value rose.';$('hg').textContent='Estimate your tax bill';$('hg').href='#taxes';$('ha').textContent='School vote details';$('ha').href='#vote'}
+$('nt').textContent=b?'With no changes, the 2027 estimate matches 2026, because the new rates aren’t set.':`Your value ${(p=>p>0?`rose ${p}%`:p<0?`fell ${-p}%`:'stayed about the same')(Math.round((n/o-1)*100))}. With no tax changes, your bill would stay the same at a new value of about ${usd(Math.round(o/K/1000)*1000)}.`};
+const tf=$('tf'),err=(e,t)=>{const x=$(e.id==='val-2026'?'e26':'e27');x.textContent=t;x.hidden=!t;t?e.setAttribute('aria-invalid','true'):e.removeAttribute('aria-invalid')};tf.addEventListener('input',e=>{if(/^val/.test(e.target.id)){edited=true;if(num(e.target)>=1000)err(e.target,'')}calc();say()});tf.addEventListener('change',()=>{calc();say()});tf.addEventListener('submit',e=>e.preventDefault());
+for(const i of['val-2026','val-2027'])$(i).addEventListener('blur',e=>{const n=num(e.target);if(n>=1000){e.target.value=Math.round(n).toLocaleString('en-US');err(e.target,'')}else err(e.target,e.target.value.trim()?(/^[\s$]*[\d,]{9,}/.test(e.target.value)?'Check this number. It looks too high.':'Enter the full number, like 800,000.'):'Enter your home’s assessed value.')});
+$('rs').addEventListener('click',()=>{tf.reset();edited=false;for(const i of['val-2026','val-2027'])err($(i),'');calc();say()});calc();
+for(const a of document.querySelectorAll('.wc'))a.addEventListener('click',()=>{$('add-bond').checked=true;calc()});
+// School vote: before, on the day, after polls close, and from the next day on. Uses New York time.
+const RES='https://www.morriscountynj.gov/Government/Voting-and-Elections';let vs='';
+const vote=()=>{const t=today(),h=+new Date().toLocaleTimeString('en-GB',{hour:'2-digit',timeZone:NY}).slice(0,2),n=Math.round((Date.parse('2027-01-26')-Date.parse(t))/864e5),g=n>0?'before'+n:n<0?'after':h<7?'early':h<20?'open':'closed';if(g===vs)return;vs=g;
+for(const x of document.querySelectorAll('.hw [data-end]'))x.hidden=t>x.dataset.end;
+if(n>0){$('cd').textContent=n+(n===1?' day':' days');$('cdt').textContent='to go. Tuesday, January 26, 7 a.m. to 8 p.m.';return}
+if(n===0&&h<20){$('cd').textContent='Today';$('cdt').textContent=h<7?'Polls open at 7 a.m. and close at 8 p.m.':'Polls are open until 8 p.m.';return}
+$('how').hidden=true;$('ap').hidden=true;$('cd').textContent=n?'Jan. 26':'Closed';$('cdt').innerHTML=`${n?'Voting has ended.':'Polls have closed.'} Results will come from <a href="${RES}">Morris County</a>.`;
+$('bl').textContent='Add the district’s cost estimate for the school bond, in case voters approved it';links.find(a=>a.hash==='#vote').textContent='Vote results';$('ha').textContent='School vote details';$('ha').href='#vote';
+if(!n){$('hh').textContent='Polls have closed on Chatham’s $54.2 million school vote';$('hg').textContent='Check for results';$('hg').href=RES;$('hp').textContent='The three questions covered school repairs, new turf and a field house. Results will come from Morris County.';$('ha').textContent='See the questions';$('ha').href='#questions';$('hc').hidden=true;return}
+$('dates').after($('vote'));const a=links.find(a=>a.hash==='#vote');links.find(a=>a.hash==='#dates').after(a);SEC=null;
+$('hh').textContent='Every home in Chatham Township is getting a new tax value';$('hp').textContent='The estimated tax rate falls from 2.173 to about 1.259 in 2027. That doesn’t mean your bill will fall. It depends on how much your own value rose.';$('hg').textContent='Estimate your tax bill';$('hg').href='#taxes';$('hc').hidden=true};
+vote();setInterval(vote,6e4);
 route();spy();
 // Home Screen app: saved copy for no signal, install tip for iPhone, and a refresh when reopened after an hour
 const LIVE=location.hostname==='marino35.github.io',APP=navigator.standalone===true||matchMedia('(display-mode:standalone)').matches,UA=navigator.userAgent,T0=Date.now();
